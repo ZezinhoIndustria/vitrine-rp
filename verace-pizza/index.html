@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Verace Pizza | Pizzaria em Ribeirão Preto, delivery e salão</title>
+<meta name="description" content="Pizzas da Verace em Ribeirão Preto: massa de receita própria, molho de tomates frescos e 64 sabores de pizza. Peça online ou ligue (16) 3441-1102. Quatro unidades na cidade.">
+<meta name="theme-color" content="#A3231B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23A3231B'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23F7EFE3' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/topo-margherita-480.webp" imagesrcset="img/topo-margherita-480.webp 480w, img/topo-margherita-776.webp 776w" imagesizes="(min-width:900px) 46vw, 92vw" fetchpriority="high">
+<style>
+@font-face{font-family:"Young Serif";src:url(fonts/young-serif.woff2) format("woff2");font-weight:400;font-display:swap}
+:root{
+  --pomodoro:#A3231B;--pomodoro-2:#8A1C15;--pomodoro-3:#6F150F;
+  --massa:#F7EFE3;--massa-2:#EFE4D3;--massa-3:#E5D6C0;
+  --forno:#1F1714;--forno-2:#2B211D;--forno-3:#3A2D27;
+  --ocra:#EDB23A;--ocra-2:#F5C35E;
+  --tinta:#231A16;--tinta-2:#5C4A41;--claro-2:#D9C9B6;
+  --serif:"Young Serif","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --texto:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--ease-2:cubic-bezier(.65,0,.35,1)
+}
+*{box-sizing:border-box;margin:0}
+html{overflow-x:hidden;overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:12px}
+body{overflow-x:hidden;overflow-x:clip;background:var(--massa);color:var(--tinta);font:400 1.0625rem/1.6 var(--texto);-webkit-font-smoothing:antialiased;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+@media (min-width:900px){body{padding-bottom:0}}
+::selection{background:var(--ocra);color:var(--forno)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ocra);outline-offset:3px;border-radius:10px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.04;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(2.3rem,7.4vw,4rem)}
+.olho{font-size:.875rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+svg.i{width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border:0;border-radius:999px;font:700 1.0625rem/1.2 var(--texto);text-decoration:none;cursor:pointer;transition:transform .25s var(--ease),background-color .2s,box-shadow .25s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn-ocra{background:var(--ocra);color:var(--forno);box-shadow:0 14px 30px -14px rgba(0,0,0,.55)}
+.btn-ocra:hover{background:var(--ocra-2);transform:translateY(-2px)}
+.btn-linha{background:rgba(255,255,255,.1);color:#fff;box-shadow:inset 0 0 0 2px rgba(247,239,227,.45)}
+.btn-linha:hover{background:rgba(255,255,255,.18)}
+.btn-escuro{background:var(--forno);color:var(--massa)}
+.btn-escuro:hover{background:var(--forno-3)}
+
+/* Topo */
+.topo{background:var(--pomodoro);color:var(--massa);position:relative;overflow:hidden;isolation:isolate}
+.topo::before{content:"";position:absolute;inset:-20%;z-index:-1;background:radial-gradient(60% 50% at 78% 62%,rgba(255,170,90,.22),transparent 70%),radial-gradient(50% 40% at 10% 0%,rgba(0,0,0,.25),transparent 70%);animation:brasa 18s var(--ease-2) infinite alternate}
+@keyframes brasa{to{transform:translate3d(-3%,2%,0) scale(1.06)}}
+.barra{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px}
+.marca{font-family:var(--serif);font-size:1.75rem;line-height:1;text-decoration:none;color:var(--massa);display:inline-flex;align-items:baseline;gap:8px}
+.marca small{font:700 .75rem var(--texto);letter-spacing:.14em;text-transform:uppercase;color:var(--claro-2)}
+.barra nav{display:none;gap:26px;font-weight:600}
+.barra nav a{text-decoration:none;opacity:.88;padding-block:10px}
+.barra nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.barra .tel{white-space:nowrap;font-size:.9375rem;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:rgba(0,0,0,.18);text-decoration:none;font-weight:700;font-variant-numeric:tabular-nums}
+.abertura{display:grid;gap:8px;padding-block:clamp(20px,5vw,56px) 0}
+.abertura .olho{color:var(--ocra-2)}
+h1{font-size:clamp(2.2rem,10.1vw,4.75rem);margin-top:14px}
+h1 span{display:block;color:var(--ocra)}
+.chamada{margin-top:20px;max-width:34ch;font-size:clamp(1.125rem,2.3vw,1.3rem);color:#F3E3D3}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.fatos{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding:0;list-style:none}
+.fatos li{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;background:rgba(0,0,0,.18);font-size:.875rem;font-weight:600}
+@media (min-width:900px){.fatos li{gap:8px;padding:8px 14px;font-size:.9375rem}}
+.palco{position:relative;margin-top:34px;margin-right:-28%;margin-bottom:-26%;justify-self:end;width:118%;max-width:640px}
+.palco img{width:100%;filter:drop-shadow(0 50px 50px rgba(40,6,3,.55));will-change:transform;animation:chega 1.4s var(--ease) both}
+@keyframes chega{from{opacity:0;transform:translateY(60px) rotate(-40deg) scale(.9)}to{opacity:1;transform:none}}
+.palco .nota{position:absolute;left:4px;top:-24px;font-size:.75rem;color:rgba(247,239,227,.75);letter-spacing:.02em}
+@media (min-width:900px){
+  .barra nav{display:flex}
+  .abertura{grid-template-columns:1.2fr .9fr;align-items:center;padding-bottom:clamp(40px,6vw,90px)}
+  .palco{margin:0 -22% -30% 0;width:auto;max-width:none}
+  .palco .nota{left:auto;right:12%;top:-2px}
+  .destaques{padding-top:clamp(90px,9vw,130px)}
+}
+
+/* Destaques */
+.destaques{background:var(--forno);color:var(--massa);padding-block:clamp(110px,20vw,170px) clamp(70px,10vw,120px);position:relative}
+.cab{display:grid;gap:14px;margin-bottom:34px}
+.cab .olho{color:var(--ocra)}
+.cab p{max-width:46ch;color:var(--claro-2)}
+@media (min-width:900px){.cab{grid-template-columns:1fr 1fr;align-items:end;column-gap:48px}.cab .olho{grid-column:1/-1}}
+.vitrine{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 20px 22px;margin-inline:-20px;scrollbar-width:none}
+.vitrine::-webkit-scrollbar{display:none}
+.sabor{flex:0 0 76%;max-width:300px;scroll-snap-align:center;background:var(--forno-2);border-radius:24px;padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;transition:transform .4s var(--ease),background-color .3s}
+.sabor:hover{transform:translateY(-6px);background:var(--forno-3)}
+.sabor img{width:74%;margin:-4px auto 6px;transition:transform 1.2s var(--ease)}
+.sabor:hover img{transform:rotate(28deg) scale(1.04)}
+.sabor h3{font-size:1.65rem;color:#fff}
+.sabor p{font-size:.9375rem;color:var(--claro-2);line-height:1.5}
+@media (min-width:900px){.vitrine{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible;margin:0;padding:0}.sabor{max-width:none}}
+.sabor-todos{justify-content:center;background:var(--pomodoro)}
+.sabor-todos:hover{background:var(--pomodoro-2)}
+.sabor-todos p{color:#F3E3D3}
+.foto-real{margin-top:12px;font-size:.875rem;color:#A8988A}
+
+/* Cardápio */
+.cardapio{padding-block:clamp(72px,11vw,130px)}
+.cardapio .cab .olho{color:var(--pomodoro)}
+.cardapio .cab p{color:var(--tinta-2)}
+.busca{position:sticky;top:0;z-index:5;background:var(--massa);padding-block:12px 14px;margin-bottom:10px}
+.campo-busca{display:flex;align-items:center;gap:10px;background:#fff;border-radius:16px;padding:0 16px;box-shadow:inset 0 0 0 2px var(--massa-3);transition:box-shadow .2s}
+.campo-busca:focus-within{box-shadow:inset 0 0 0 2px var(--pomodoro)}
+.campo-busca svg{color:var(--tinta-2)}
+.campo-busca input{flex:1;min-width:0;min-height:54px;border:0;background:none;font:500 1.0625rem var(--texto);color:var(--tinta);outline:none}
+.campo-busca input::placeholder{color:#8A776C}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:12px -20px 0;padding-inline:20px}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:0;background:var(--massa-2);color:var(--tinta);font:600 .9375rem var(--texto);cursor:pointer;transition:background-color .2s,color .2s}
+.chips button:hover{background:var(--massa-3)}
+.chips button[aria-pressed=true]{background:var(--pomodoro);color:#fff}
+.resultado{min-height:1.6em;margin-top:10px;font-size:.9375rem;color:var(--tinta-2)}
+.grupo{border-radius:20px;background:#FCF8F1;margin-top:14px;box-shadow:0 14px 30px -26px rgba(35,26,22,.6)}
+.grupo summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;padding:12px 22px;cursor:pointer;list-style:none}
+.grupo summary::-webkit-details-marker{display:none}
+.g-t{font-family:var(--serif);font-size:1.5rem}
+.g-n{display:inline-flex;align-items:center;gap:10px;font-weight:700;color:var(--tinta-2);font-variant-numeric:tabular-nums}
+.g-n::after{content:"";width:12px;height:12px;border-right:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:rotate(45deg) translateY(-3px);transition:transform .3s var(--ease)}
+.grupo[open] .g-n::after{transform:rotate(225deg) translate(-2px,-2px)}
+.g-sub{padding:0 22px 6px;color:var(--tinta-2);font-size:.9375rem}
+.sabores{list-style:none;padding:4px 22px 18px;display:grid;gap:0}
+.sabores li{padding:14px 0;border-top:1px solid var(--massa-2)}
+.sabores li:first-child{border-top:0}
+.sabores h4{font-family:var(--serif);font-weight:400;font-size:1.2rem;line-height:1.25}
+.sabores p{font-size:.9375rem;color:var(--tinta-2);margin-top:2px}
+.sabores li[hidden],.grupo[hidden]{display:none}
+@media (min-width:900px){.sabores{grid-template-columns:1fr 1fr;column-gap:40px}.sabores li:nth-child(2){border-top:0}}
+.nada{display:none;padding:28px 22px;border-radius:20px;background:var(--massa-2);margin-top:14px}
+.nada.ver{display:block}
+.rodape-cardapio{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:30px}
+.rodape-cardapio p{color:var(--tinta-2);font-size:.9375rem;max-width:52ch}
+
+/* Casa */
+.casa{background:var(--pomodoro-3);color:var(--massa);overflow:hidden}
+.casa .wrap{display:grid;gap:36px;padding-block:clamp(72px,11vw,130px)}
+.casa figure{position:relative}
+.casa figure img{border-radius:26px;width:100%;aspect-ratio:6/5;object-fit:cover}
+.casa figcaption{margin-top:10px;font-size:.875rem;color:var(--claro-2)}
+.casa .olho{color:var(--ocra)}
+.casa h2{margin-top:12px}
+.casa p.texto{margin-top:18px;max-width:46ch;color:#F0DFCF}
+.pilares{display:grid;gap:12px;margin-top:28px;padding:0;list-style:none}
+.pilares li{background:rgba(0,0,0,.2);border-radius:18px;padding:16px 18px}
+.pilares b{display:block;font-family:var(--serif);font-weight:400;font-size:1.25rem;color:#fff}
+.pilares span{font-size:.9375rem;color:var(--claro-2)}
+@media (min-width:900px){.casa .wrap{grid-template-columns:1fr 1fr;align-items:center;gap:64px}.pilares{grid-template-columns:1fr 1fr}}
+
+/* Doces */
+.doces{padding-block:clamp(72px,11vw,130px)}
+.doces .cab .olho{color:var(--pomodoro)}
+.doces .cab p{color:var(--tinta-2)}
+.trio{display:grid;gap:16px}
+.trio figure{border-radius:22px;overflow:hidden;background:var(--massa-2)}
+.trio img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform 1s var(--ease)}
+.trio figure:hover img{transform:scale(1.04)}
+.trio figcaption{padding:14px 18px 18px}
+.trio figcaption b{display:block;font-family:var(--serif);font-weight:400;font-size:1.3rem}
+.trio figcaption span{font-size:.9375rem;color:var(--tinta-2)}
+@media (min-width:760px){.trio{grid-template-columns:repeat(3,1fr)}}
+
+/* Unidades */
+.unidades{background:var(--massa-2);padding-block:clamp(72px,11vw,130px)}
+.unidades .cab .olho{color:var(--pomodoro)}
+.unidades .cab p{color:var(--tinta-2)}
+.lista-u{display:grid;gap:16px}
+.saloes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+.saloes img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px}
+.saloes figcaption{grid-column:1/-1;font-size:.875rem;color:var(--tinta-2)}
+@media (min-width:760px){.saloes img{aspect-ratio:16/9}}
+.u{background:#FCF8F1;border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.u img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.u .corpo{padding:20px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.u .num{font-weight:700;font-size:.8125rem;letter-spacing:.1em;text-transform:uppercase;color:var(--pomodoro)}
+.u h3{font-size:1.55rem}
+.u address{font-style:normal;color:var(--tinta-2)}
+.u .extra{font-size:.9375rem;color:var(--tinta-2)}
+.u .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:12px}
+.u .links a{flex:1 1 auto;justify-content:center;display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 16px;border-radius:999px;background:var(--massa-2);text-decoration:none;font-weight:700;font-size:.9375rem;font-variant-numeric:tabular-nums;transition:background-color .2s}
+.u .links a:hover{background:var(--massa-3)}
+.u .links a.forte{background:var(--forno);color:var(--massa)}
+.u .links a.forte:hover{background:var(--forno-3)}
+@media (min-width:760px){.lista-u{grid-template-columns:1fr 1fr}}
+@media (min-width:1100px){.lista-u{grid-template-columns:repeat(4,1fr)}}
+.horario{margin-top:22px;font-size:.9375rem;color:var(--tinta-2)}
+
+/* Festa */
+.festa{background:var(--forno);color:var(--massa);position:relative;overflow:hidden}
+.festa .wrap{display:grid;gap:34px;padding-block:clamp(72px,11vw,130px)}
+.festa .olho{color:var(--ocra)}
+.festa h2{margin-top:12px}
+.festa p.texto{margin-top:18px;max-width:46ch;color:var(--claro-2)}
+.opcoes-festa{display:grid;gap:14px;margin-top:26px}
+.opcoes-festa div{background:var(--forno-2);border-radius:20px;padding:18px 20px}
+.opcoes-festa b{display:block;font-family:var(--serif);font-weight:400;font-size:1.3rem;color:#fff}
+.opcoes-festa span{font-size:.9375rem;color:var(--claro-2)}
+.festa .fotos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.festa .fotos img{border-radius:20px;width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
+.festa .fotos img:first-child{grid-column:1/-1;aspect-ratio:16/9}
+@media (min-width:900px){.festa .wrap{grid-template-columns:1.05fr 1fr;align-items:center;gap:64px}}
+
+/* Rodapé */
+footer{background:var(--forno);color:#B9A897;font-size:.9375rem;border-top:1px solid var(--forno-3)}
+footer .wrap{display:grid;gap:18px;padding-block:34px calc(30px + env(safe-area-inset-bottom))}
+footer .marca{font-size:1.5rem}
+footer a{color:var(--massa);text-underline-offset:4px}
+footer .linha{display:flex;flex-wrap:wrap;gap:8px 22px}
+footer .linha a{display:inline-flex;align-items:center;min-height:44px}
+@media (min-width:900px){footer .wrap{grid-template-columns:1.2fr 1fr 1fr;align-items:start}}
+
+/* Barra fixa do celular */
+.fixa{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(31,23,20,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transform:translateY(0);transition:transform .4s var(--ease)}
+.fixa .btn{min-height:54px}
+.fixa .btn-ocra{flex:1}
+.fixa .btn-linha{width:56px;padding:0}
+@media (min-width:900px){.fixa{display:none}}
+
+/* Entradas */
+.revela{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.revela.in{opacity:1;transform:none}
+.vitrine .sabor.revela:nth-child(2){transition-delay:.08s}
+.vitrine .sabor.revela:nth-child(3){transition-delay:.16s}
+.vitrine .sabor.revela:nth-child(4){transition-delay:.24s}
+.vitrine .sabor.revela.in.feito{transition-delay:0s}
+body.pausa *,body.pausa *::before,body.pausa *::after{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .revela{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.pular{position:absolute;left:12px;top:-60px;z-index:30;background:var(--ocra);color:var(--forno);padding:12px 18px;border-radius:12px;font-weight:700;text-decoration:none}
+.pular:focus{top:12px}
+</style>
+</head>
+<body>
+<a class="pular" href="#main">Pular para o conteúdo</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-tel" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 10.2c.3 1.6 2.4 3.9 4.8 4.6l1-1.1 1.9.9c-.3 1.2-1.3 1.9-2.4 1.7-3.1-.6-5.9-3.4-6.5-6.5-.2-1.1.5-2.1 1.7-2.4l.9 1.9z"/></symbol>
+  <symbol id="i-pedido" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol>
+  <symbol id="i-mapa" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-busca" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-folha" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.4 5.1-6"/></symbol>
+  <symbol id="i-casa" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></symbol>
+</svg>
+
+<header class="topo">
+  <div class="wrap barra">
+    <a class="marca" href="#main" aria-label="Verace Pizza, início">Verace <small>Pizza</small></a>
+    <nav aria-label="Seções">
+      <a href="#cardapio">Cardápio</a>
+      <a href="#unidades">Unidades</a>
+      <a href="#festa">Festas e eventos</a>
+    </nav>
+    <a class="tel" href="tel:+551634411102" data-ev="ligar"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg>(16) 3441-1102</a>
+  </div>
+  <div class="wrap abertura">
+    <div>
+      <p class="olho">Pizzaria em Ribeirão Preto desde 2012</p>
+      <h1>Verdadeiramente <span>gostosa.</span></h1>
+      <p class="chamada">Massa de receita própria, molho de tomates frescos e 64 sabores de pizza no cardápio. Peça para chegar em casa ou venha a uma das quatro casas.</p>
+      <div class="acoes">
+        <a class="btn btn-ocra" href="https://www.xmenu.com.br/pedidos/index.html?loja=1102&amp;inicio=1&amp;camp=SITE" target="_blank" rel="noopener" data-ev="pedido"><svg class="i" aria-hidden="true"><use href="#i-pedido"/></svg>Fazer pedido online</a>
+        <a class="btn btn-linha" href="#cardapio">Ver o cardápio</a>
+      </div>
+      <ul class="fatos">
+        <li><svg class="i" aria-hidden="true"><use href="#i-relogio"/></svg>Abre às 18h</li>
+        <li><svg class="i" aria-hidden="true"><use href="#i-casa"/></svg>4 unidades na cidade</li>
+        <li><svg class="i" aria-hidden="true"><use href="#i-folha"/></svg>Opções veganas</li>
+      </ul>
+    </div>
+    <div class="palco">
+      <img id="pizza-topo" src="img/topo-margherita-480.webp" srcset="img/topo-margherita-480.webp 480w, img/topo-margherita-776.webp 776w" sizes="(min-width:900px) 46vw, 92vw" width="776" height="776" alt="Pizza margherita vista de cima, com manjericão fresco e borda tostada">
+      <span class="nota">Imagem ilustrativa</span>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="destaques" aria-labelledby="t-destaques">
+    <div class="wrap">
+      <div class="cab">
+        <p class="olho">Criações da casa</p>
+        <h2 id="t-destaques">Comece pelos clássicos da casa.</h2>
+        <p>Salmão defumado com alho-poró, mortadela italiana com pesto, brie com palmito e mel. Combinações criadas na Verace, como a Ômega e a Sensazione, dois sabores consagrados da casa.</p>
+      </div>
+      <div class="vitrine">
+        <article class="sabor revela"><img src="img/omega-400.webp" width="400" height="400" loading="lazy" alt="Pizza Ômega vista de cima"><h3>Ômega</h3><p>Cream cheese, salmão defumado, alho-poró salteado na manteiga e limão-siciliano.</p></article>
+        <article class="sabor revela"><img src="img/sensazione-400.webp" width="400" height="400" loading="lazy" alt="Pizza Sensazione vista de cima"><h3>Sensazione</h3><p>Gorgonzola, pepperoni, tomate-cereja marinado na sálvia e gotas de cream cheese.</p></article>
+        <article class="sabor revela"><img src="img/italiana-400.webp" width="400" height="400" loading="lazy" alt="Pizza A Italiana vista de cima"><h3>A Italiana</h3><p>Mortadela italiana Marba, tomate-cereja, manjericão e molho pesto.</p></article>
+        <article class="sabor revela"><img src="img/viena-400.webp" width="400" height="400" loading="lazy" alt="Pizza Viena vista de cima"><h3>Viena</h3><p>Queijo brie, palmito, alface americana, mostarda dijon, mel e balsâmico.</p></article>
+        <article class="sabor revela"><img src="img/emiliana-400.webp" width="400" height="400" loading="lazy" alt="Pizza Emiliana vista de cima"><h3>Emiliana</h3><p>Mozzarella, gorgonzola, presunto e geleia de pimenta.</p></article>
+        <article class="sabor revela"><img src="img/grana-padano-400.webp" width="400" height="400" loading="lazy" alt="Pizza Grana Padano vista de cima"><h3>Grana Padano</h3><p>Camada de grana padano finalizada com azeite trufado.</p></article>
+        <article class="sabor revela"><img src="img/reali-400.webp" width="400" height="400" loading="lazy" alt="Pizza Reali vista de cima"><h3>Reali</h3><p>Disco recheado com cream cheese, azeite trufado, alecrim e sal marinho.</p></article>
+        <article class="sabor sabor-todos revela"><h3>Ver todos</h3><p>As 80 opções do cardápio: pizzas salgadas e doces, calzones, crostinis e sobremesas.</p><a class="btn btn-ocra" href="#cardapio" style="margin-top:auto">Abrir o cardápio</a></article>
+      </div>
+      <p class="foto-real">Fotos de pizzas da própria Verace.</p>
+    </div>
+  </section>
+
+  <section class="cardapio" id="cardapio" aria-labelledby="t-cardapio">
+    <div class="wrap">
+      <div class="cab">
+        <p class="olho">Cardápio</p>
+        <h2 id="t-cardapio">O que vai na sua hoje?</h2>
+        <p>Digite um ingrediente e o cardápio mostra só os sabores com esse ingrediente. Preços e disponibilidade de cada unidade aparecem no pedido online.</p>
+      </div>
+      <div class="busca">
+        <label class="sr" for="q">Buscar sabor ou ingrediente</label>
+        <div class="campo-busca"><svg class="i" aria-hidden="true"><use href="#i-busca"/></svg><input id="q" type="search" placeholder="Ex.: gorgonzola, brie, bacon" autocomplete="off" enterkeyhint="search"></div>
+        <div class="chips" role="group" aria-label="Ingredientes mais buscados">
+          <button type="button" data-q="gorgonzola" aria-pressed="false">Gorgonzola</button>
+          <button type="button" data-q="catupiry" aria-pressed="false">Catupiry</button>
+          <button type="button" data-q="brie" aria-pressed="false">Brie</button>
+          <button type="button" data-q="bacon" aria-pressed="false">Bacon</button>
+          <button type="button" data-q="file-mignon" aria-pressed="false">Filé-mignon</button>
+          <button type="button" data-q="rucula" aria-pressed="false">Rúcula</button>
+          <button type="button" data-q="cream cheese" aria-pressed="false">Cream cheese</button>
+          <button type="button" data-q="chocolate" aria-pressed="false">Chocolate</button>
+        </div>
+        <p class="resultado" id="resultado" aria-live="polite"></p>
+      </div>
+<details class="grupo" id="g-especiais">
+<summary><span class="g-t">Especiais da casa</span><span class="g-n">15</span></summary>
+<p class="g-sub">Combinações criadas na Verace.</p>
+<ul class="sabores">
+<li data-busca="omega camada generosa de cream cheese, salmao defumado, alho-poro salteado na manteiga e um toque de limao-siciliano."><h4>Ômega</h4><p>Camada generosa de cream cheese, salmão defumado, alho-poró salteado na manteiga e um toque de limão-siciliano.</p></li>
+<li data-busca="sensazione molho de tomates frescos, mozzarella, gorgonzola, pepperoni, tomate-cereja marinado na salvia, manjericao, azeitonas verdes recheadas e gotas de cream cheese."><h4>Sensazione</h4><p>Molho de tomates frescos, mozzarella, gorgonzola, pepperoni, tomate-cereja marinado na sálvia, manjericão, azeitonas verdes recheadas e gotas de cream cheese.</p></li>
+<li data-busca="a italiana molho de tomates frescos, oregano, leve camada de mozzarella especial, fatias de mortadela italiana marba, tomate-cereja, manjericao e molho pesto."><h4>A Italiana</h4><p>Molho de tomates frescos, orégano, leve camada de mozzarella especial, fatias de mortadela italiana Marba, tomate-cereja, manjericão e molho pesto.</p></li>
+<li data-busca="emiliana molho de tomates frescos, mozzarella, gorgonzola, presunto e geleia de pimenta."><h4>Emiliana</h4><p>Molho de tomates frescos, mozzarella, gorgonzola, presunto e geleia de pimenta.</p></li>
+<li data-busca="viena delicada camada de queijo brie, rodelas de palmito, alface americana picada, gotas de mostarda dijon, mel, balsamico e tomate-cereja."><h4>Viena</h4><p>Delicada camada de queijo brie, rodelas de palmito, alface americana picada, gotas de mostarda dijon, mel, balsâmico e tomate-cereja.</p></li>
+<li data-busca="grana padano molho de tomates frescos, camada de grana padano, finalizada com azeite trufado."><h4>Grana Padano</h4><p>Molho de tomates frescos, camada de grana padano, finalizada com azeite trufado.</p></li>
+<li data-busca="reali alecrim disco de pizza recheado com cream cheese, azeite trufado, alecrim e sal marinho."><h4>Reali Alecrim</h4><p>Disco de pizza recheado com cream cheese, azeite trufado, alecrim e sal marinho.</p></li>
+<li data-busca="reali papoula disco de pizza recheado com cream cheese, azeite trufado, sementes de papoula e sal marinho."><h4>Reali Papoula</h4><p>Disco de pizza recheado com cream cheese, azeite trufado, sementes de papoula e sal marinho.</p></li>
+<li data-busca="perla camada de cream cheese, molho de tomates frescos, manjericao, pepperoni, tomates em rodelas e azeitonas pretas."><h4>Perla</h4><p>Camada de cream cheese, molho de tomates frescos, manjericão, pepperoni, tomates em rodelas e azeitonas pretas.</p></li>
+<li data-busca="divina molho de tomates frescos, oregano, mozzarella, fatias de presunto alemao defumado, champignon e molho a base de mostarda."><h4>Divina</h4><p>Molho de tomates frescos, orégano, mozzarella, fatias de presunto alemão defumado, champignon e molho à base de mostarda.</p></li>
+<li data-busca="melanzana molho de tomates frescos, mozzarella, berinjela fatiada, queijo brie e um toque de parmesao."><h4>Melanzana</h4><p>Molho de tomates frescos, mozzarella, berinjela fatiada, queijo brie e um toque de parmesão.</p></li>
+<li data-busca="brie com amendoas molho de tomates frescos, mozzarella, queijo brie, leve camada de amendoas laminadas e um fio de mel."><h4>Brie com Amêndoas</h4><p>Molho de tomates frescos, mozzarella, queijo brie, leve camada de amêndoas laminadas e um fio de mel.</p></li>
+<li data-busca="piacentina molho de tomates frescos, mozzarella scala, escarola salpicada com parmesao e cubos de pancetta polegatto regados ao limao-siciliano."><h4>Piacentina</h4><p>Molho de tomates frescos, mozzarella Scala, escarola salpicada com parmesão e cubos de pancetta Polegatto regados ao limão-siciliano.</p></li>
+<li data-busca="imperial molho de tomates frescos, camada fina de mozzarella, fatias de presunto alemao defumado, queijo brie e um toque de limao-siciliano."><h4>Imperial</h4><p>Molho de tomates frescos, camada fina de mozzarella, fatias de presunto alemão defumado, queijo brie e um toque de limão-siciliano.</p></li>
+<li data-busca="ravenna molho de tomates frescos, fina camada de mozzarella scala, fatias de pera caramelizadas na manteiga, parmesao e um toque de gorgonzola, finalizada com mel."><h4>Ravenna</h4><p>Molho de tomates frescos, fina camada de mozzarella Scala, fatias de pera caramelizadas na manteiga, parmesão e um toque de gorgonzola, finalizada com mel.</p></li>
+</ul>
+</details>
+<details class="grupo" id="g-salgadas">
+<summary><span class="g-t">Pizzas salgadas</span><span class="g-n">42</span></summary>
+<p class="g-sub">Do clássico ao da casa, sempre com molho de tomates frescos.</p>
+<ul class="sabores">
+<li data-busca="mozzarella molho de tomates frescos, oregano e mozzarella."><h4>Mozzarella</h4><p>Molho de tomates frescos, orégano e mozzarella.</p></li>
+<li data-busca="margherita molho de tomates frescos, manjericao, parmesao, mozzarella e rodelas de tomate."><h4>Margherita</h4><p>Molho de tomates frescos, manjericão, parmesão, mozzarella e rodelas de tomate.</p></li>
+<li data-busca="4 queijos molho de tomates frescos, oregano, mozzarella, catupiry, gorgonzola e parmesao scala."><h4>4 Queijos</h4><p>Molho de tomates frescos, orégano, mozzarella, catupiry, gorgonzola e parmesão Scala.</p></li>
+<li data-busca="alho molho de tomates frescos, alho, oregano, mozzarella e parmesao."><h4>Alho</h4><p>Molho de tomates frescos, alho, orégano, mozzarella e parmesão.</p></li>
+<li data-busca="alho-poro camada generosa de cream cheese e alho-poro puxado na manteiga com um toque de vinho branco."><h4>Alho-Poró</h4><p>Camada generosa de cream cheese e alho-poró puxado na manteiga com um toque de vinho branco.</p></li>
+<li data-busca="anchovas com tomate seco oregano, files de anchovas importadas, tomate seco, mozzarella e parmesao."><h4>Anchovas com Tomate Seco</h4><p>Orégano, filés de anchovas importadas, tomate seco, mozzarella e parmesão.</p></li>
+<li data-busca="atum especial pasta de azeitonas pretas com alcaparras, lascas de atum, cebola, tomate em rodelas e mozzarella scala."><h4>Atum Especial</h4><p>Pasta de azeitonas pretas com alcaparras, lascas de atum, cebola, tomate em rodelas e mozzarella Scala.</p></li>
+<li data-busca="bacalhau molho de tomates frescos, oregano, bacalhau desfiado e marinado em azeite, mix de pimentoes, cebola, azeitonas pretas e mozzarella."><h4>Bacalhau</h4><p>Molho de tomates frescos, orégano, bacalhau desfiado e marinado em azeite, mix de pimentões, cebola, azeitonas pretas e mozzarella.</p></li>
+<li data-busca="baiana molho de tomates frescos, calabresa defumada, cebola, tomate em rodelas, mix de pimentoes, ovo, pimenta dedo-de-moca e mozzarella scala."><h4>Baiana</h4><p>Molho de tomates frescos, calabresa defumada, cebola, tomate em rodelas, mix de pimentões, ovo, pimenta dedo-de-moça e mozzarella Scala.</p></li>
+<li data-busca="bella molho de tomates frescos, oregano, catupiry, brocolis, palmito, tomate seco artesanal e mozzarella scala."><h4>Bella</h4><p>Molho de tomates frescos, orégano, catupiry, brócolis, palmito, tomate seco artesanal e mozzarella Scala.</p></li>
+<li data-busca="berinjela molho de tomates frescos, oregano, berinjela em cubos, pimentao em tres cores, uva-passa branca e preta, mozzarella e castanha de caju."><h4>Berinjela</h4><p>Molho de tomates frescos, orégano, berinjela em cubos, pimentão em três cores, uva-passa branca e preta, mozzarella e castanha de caju.</p></li>
+<li data-busca="brocolis com bacon molho de tomates frescos, oregano, brocolis, bacon em cubos, requeijao e mozzarella."><h4>Brócolis com Bacon</h4><p>Molho de tomates frescos, orégano, brócolis, bacon em cubos, requeijão e mozzarella.</p></li>
+<li data-busca="bufala com anchovas molho de tomates frescos, oregano, manjericao, mozzarella de bufala, files de anchovas importadas e rodelas de tomate."><h4>Búfala com Anchovas</h4><p>Molho de tomates frescos, orégano, manjericão, mozzarella de búfala, filés de anchovas importadas e rodelas de tomate.</p></li>
+<li data-busca="calabresa molho de tomates frescos, oregano, mozzarella, calabresa defumada e parmesao."><h4>Calabresa</h4><p>Molho de tomates frescos, orégano, mozzarella, calabresa defumada e parmesão.</p></li>
+<li data-busca="calabresa com catupiry molho de tomates frescos, oregano, requeijao, mozzarella, calabresa defumada e parmesao."><h4>Calabresa com Catupiry</h4><p>Molho de tomates frescos, orégano, requeijão, mozzarella, calabresa defumada e parmesão.</p></li>
+<li data-busca="california presunto, mozzarella, pessego, figo e abacaxi em compota, cobertos por requeijao cremoso."><h4>Califórnia</h4><p>Presunto, mozzarella, pêssego, figo e abacaxi em compota, cobertos por requeijão cremoso.</p></li>
+<li data-busca="carne seca molho de tomates frescos, oregano, catupiry, carne-seca e mozzarella."><h4>Carne Seca</h4><p>Molho de tomates frescos, orégano, catupiry, carne-seca e mozzarella.</p></li>
+<li data-busca="catupiry molho de tomates frescos, oregano, mozzarella e generosa camada de catupiry."><h4>Catupiry</h4><p>Molho de tomates frescos, orégano, mozzarella e generosa camada de catupiry.</p></li>
+<li data-busca="crema di palma base de creme de palmito, frango desfiado, mozzarella e oregano."><h4>Crema di Palma</h4><p>Base de creme de palmito, frango desfiado, mozzarella e orégano.</p></li>
+<li data-busca="escarola molho de tomates frescos, oregano, mozzarella e escarola puxada no azeite."><h4>Escarola</h4><p>Molho de tomates frescos, orégano, mozzarella e escarola puxada no azeite.</p></li>
+<li data-busca="escarola com aliche molho de tomates frescos, oregano, files de anchovas importadas, mozzarella e escarola."><h4>Escarola com Aliche</h4><p>Molho de tomates frescos, orégano, filés de anchovas importadas, mozzarella e escarola.</p></li>
+<li data-busca="file mignon molho de tomates frescos, oregano, file-mignon em cubos e catupiry."><h4>Filé Mignon</h4><p>Molho de tomates frescos, orégano, filé-mignon em cubos e catupiry.</p></li>
+<li data-busca="frango com catupiry molho de tomates frescos, mozzarella, frango desfiado e camada de catupiry."><h4>Frango com Catupiry</h4><p>Molho de tomates frescos, mozzarella, frango desfiado e camada de catupiry.</p></li>
+<li data-busca="jessica molho de tomates frescos, oregano, catupiry, shimeji, brocolis e bacon, coberta com mozzarella scala."><h4>Jéssica</h4><p>Molho de tomates frescos, orégano, catupiry, shimeji, brócolis e bacon, coberta com mozzarella Scala.</p></li>
+<li data-busca="lenheira molho de tomates frescos, oregano, lascas de atum, ervilha fresca, palmito, ovo, cebola e mozzarella."><h4>Lenheira</h4><p>Molho de tomates frescos, orégano, lascas de atum, ervilha fresca, palmito, ovo, cebola e mozzarella.</p></li>
+<li data-busca="lombinho canadense com catupiry molho de tomates frescos, oregano, mozzarella, lombinho canadense e catupiry."><h4>Lombinho Canadense com Catupiry</h4><p>Molho de tomates frescos, orégano, mozzarella, lombinho canadense e catupiry.</p></li>
+<li data-busca="milho verde molho de tomates frescos, oregano, milho-verde, catupiry e bacon em cubinhos."><h4>Milho Verde</h4><p>Molho de tomates frescos, orégano, milho-verde, catupiry e bacon em cubinhos.</p></li>
+<li data-busca="olivia molho de tomates frescos, oregano, mozzarella de bufala, fatias de peito de peru e tomate-cereja, salpicada de alho-poro."><h4>Olivia</h4><p>Molho de tomates frescos, orégano, mozzarella de búfala, fatias de peito de peru e tomate-cereja, salpicada de alho-poró.</p></li>
+<li data-busca="palmito molho de tomates frescos, oregano, mozzarella, requeijao cremoso e rodelas de palmito."><h4>Palmito</h4><p>Molho de tomates frescos, orégano, mozzarella, requeijão cremoso e rodelas de palmito.</p></li>
+<li data-busca="pepperoni molho de tomates frescos, oregano, pepperoni e mozzarella."><h4>Pepperoni</h4><p>Molho de tomates frescos, orégano, pepperoni e mozzarella.</p></li>
+<li data-busca="pimenta dedo-de-moca molho de tomates frescos, oregano, mozzarella e fatias de pimenta dedo-de-moca."><h4>Pimenta Dedo-de-Moça</h4><p>Molho de tomates frescos, orégano, mozzarella e fatias de pimenta dedo-de-moça.</p></li>
+<li data-busca="portuguesa molho de tomates frescos, oregano, presunto, ovo, palmito, ervilha fresca, tomate em rodelas, cebola temperada, azeitonas pretas e mozzarella."><h4>Portuguesa</h4><p>Molho de tomates frescos, orégano, presunto, ovo, palmito, ervilha fresca, tomate em rodelas, cebola temperada, azeitonas pretas e mozzarella.</p></li>
+<li data-busca="presunto molho de tomates frescos, oregano, mozzarella, presunto magro e azeitonas verdes recheadas com pimentao."><h4>Presunto</h4><p>Molho de tomates frescos, orégano, mozzarella, presunto magro e azeitonas verdes recheadas com pimentão.</p></li>
+<li data-busca="presunto parma molho de tomates frescos, oregano, tomate em rodelas, mozzarella scala, fatias de presunto parma e rucula."><h4>Presunto Parma</h4><p>Molho de tomates frescos, orégano, tomate em rodelas, mozzarella Scala, fatias de presunto Parma e rúcula.</p></li>
+<li data-busca="rucula molho de tomates frescos, oregano, mozzarella, tomate seco, queijo cottage e rucula com molho de mostarda dijon, aceto balsamico e mel."><h4>Rúcula</h4><p>Molho de tomates frescos, orégano, mozzarella, tomate seco, queijo cottage e rúcula com molho de mostarda dijon, aceto balsâmico e mel.</p></li>
+<li data-busca="senhor filetto molho de tomates frescos, oregano, mozzarella, catupiry, lombinho canadense e cubos de abacaxi."><h4>Senhor Filetto</h4><p>Molho de tomates frescos, orégano, mozzarella, catupiry, lombinho canadense e cubos de abacaxi.</p></li>
+<li data-busca="siciliana molho de tomates frescos, manjericao, mozzarella scala, champignon fatiado, bacon em cubos e alho frito crocante."><h4>Siciliana</h4><p>Molho de tomates frescos, manjericão, mozzarella Scala, champignon fatiado, bacon em cubos e alho frito crocante.</p></li>
+<li data-busca="shimeji molho de tomates frescos, oregano, shimeji puxado na manteiga e mozzarella."><h4>Shimeji</h4><p>Molho de tomates frescos, orégano, shimeji puxado na manteiga e mozzarella.</p></li>
+<li data-busca="speciale molho de tomates frescos, oregano, mozzarella, lombinho canadense, milho-verde, bacon em cubos e requeijao."><h4>Speciale</h4><p>Molho de tomates frescos, orégano, mozzarella, lombinho canadense, milho-verde, bacon em cubos e requeijão.</p></li>
+<li data-busca="strogonoff molho de tomates frescos, oregano, fios de catupiry e cubos de file-mignon com champignon ao molho rose."><h4>Strogonoff</h4><p>Molho de tomates frescos, orégano, fios de catupiry e cubos de filé-mignon com champignon ao molho rosé.</p></li>
+<li data-busca="tonno formaggio molho de tomates frescos, oregano, atum em lascas, cebola, mozzarella, catupiry e gorgonzola."><h4>Tonno Formaggio</h4><p>Molho de tomates frescos, orégano, atum em lascas, cebola, mozzarella, catupiry e gorgonzola.</p></li>
+<li data-busca="zuchini molho de tomates frescos, oregano, mozzarella, rodelas de abobrinha italiana temperada e um toque de parmesao."><h4>Zuchini</h4><p>Molho de tomates frescos, orégano, mozzarella, rodelas de abobrinha italiana temperada e um toque de parmesão.</p></li>
+</ul>
+</details>
+<details class="grupo" id="g-doces">
+<summary><span class="g-t">Pizzas doces</span><span class="g-n">7</span></summary>
+<p class="g-sub">Para fechar a noite.</p>
+<ul class="sabores">
+<li data-busca="churros acucar e canela na massa, doce de leite e amendoim crocante."><h4>Churros</h4><p>Açúcar e canela na massa, doce de leite e amendoim crocante.</p></li>
+<li data-busca="chocolate de avela com morango chocolate de avela, fios de creme de leite e morangos."><h4>Chocolate de Avelã com Morango</h4><p>Chocolate de avelã, fios de creme de leite e morangos.</p></li>
+<li data-busca="banana acucar, canela e rodelas de banana caramelizada com nevoa de rum."><h4>Banana</h4><p>Açúcar, canela e rodelas de banana caramelizada com névoa de rum.</p></li>
+<li data-busca="framboesa cream cheese com geleia de framboesa."><h4>Framboesa</h4><p>Cream cheese com geleia de framboesa.</p></li>
+<li data-busca="romeu e julieta mozzarella, requeijao e goiabada."><h4>Romeu e Julieta</h4><p>Mozzarella, requeijão e goiabada.</p></li>
+<li data-busca="marshlove chocolate cacau show, marshmallow gratinado, farofa de bolacha e ganache de nutella."><h4>Marshlove</h4><p>Chocolate Cacau Show, marshmallow gratinado, farofa de bolacha e ganache de Nutella.</p></li>
+<li data-busca="cacau show chocolate ao leite cacau show com 34% de cacau, mesclado com chocolate branco."><h4>Cacau Show</h4><p>Chocolate ao leite Cacau Show com 34% de cacau, mesclado com chocolate branco.</p></li>
+</ul>
+</details>
+<details class="grupo" id="g-calzones">
+<summary><span class="g-t">Calzones</span><span class="g-n">3</span></summary>
+<ul class="sabores">
+<li data-busca="strogonoff molho de tomates frescos, oregano, catupiry, mozzarella e strogonoff de file-mignon."><h4>Strogonoff</h4><p>Molho de tomates frescos, orégano, catupiry, mozzarella e strogonoff de filé-mignon.</p></li>
+<li data-busca="belfort molho de tomates frescos, oregano, file-mignon, brocolis, mozzarella e catupiry."><h4>Belfort</h4><p>Molho de tomates frescos, orégano, filé-mignon, brócolis, mozzarella e catupiry.</p></li>
+<li data-busca="verace molho de tomates frescos, oregano, tomate em rodelas, calabresa, catupiry, ervilha, azeitona preta, palmito, ovo e mozzarella."><h4>Verace</h4><p>Molho de tomates frescos, orégano, tomate em rodelas, calabresa, catupiry, ervilha, azeitona preta, palmito, ovo e mozzarella.</p></li>
+</ul>
+</details>
+<details class="grupo" id="g-crostinis">
+<summary><span class="g-t">Crostinis</span><span class="g-n">6</span></summary>
+<p class="g-sub">A massa da casa, assada para beliscar.</p>
+<ul class="sabores">
+<li data-busca="alecrim massa regada no azeite, parmesao ralado, alecrim e uma pitada de sal grosso."><h4>Alecrim</h4><p>Massa regada no azeite, parmesão ralado, alecrim e uma pitada de sal grosso.</p></li>
+<li data-busca="aliche azeite, oregano, fina camada de mozzarella, aliche e parmesao."><h4>Aliche</h4><p>Azeite, orégano, fina camada de mozzarella, aliche e parmesão.</p></li>
+<li data-busca="picante azeite de oliva, gotas de pimenta tabasco, parmesao e oregano."><h4>Picante</h4><p>Azeite de oliva, gotas de pimenta tabasco, parmesão e orégano.</p></li>
+<li data-busca="lemon azeite de oliva e ervas finas com limao."><h4>Lemon</h4><p>Azeite de oliva e ervas finas com limão.</p></li>
+<li data-busca="parmesao azeite de oliva e queijo parmesao."><h4>Parmesão</h4><p>Azeite de oliva e queijo parmesão.</p></li>
+<li data-busca="premium azeite, fina camada de mozzarella, parmesao, gorgonzola e cubinhos de bacon."><h4>Premium</h4><p>Azeite, fina camada de mozzarella, parmesão, gorgonzola e cubinhos de bacon.</p></li>
+</ul>
+</details>
+<details class="grupo" id="g-sobremesas">
+<summary><span class="g-t">Sobremesas e saladas</span><span class="g-n">7</span></summary>
+<p class="g-sub">Saladas servidas só na Unidade II.</p>
+<ul class="sabores">
+<li data-busca="grand gateau bolo de chocolate, calda de chocolate de avela, morangos, leite condensado, amendoim crocante, farofa de pacoca e um picole a escolha."><h4>Grand Gateau</h4><p>Bolo de chocolate, calda de chocolate de avelã, morangos, leite condensado, amendoim crocante, farofa de paçoca e um picolé à escolha.</p></li>
+<li data-busca="banana caramelada ao forno banana caramelada, sorvete de baunilha, calda de chocolate e farofa de amendoim."><h4>Banana Caramelada ao Forno</h4><p>Banana caramelada, sorvete de baunilha, calda de chocolate e farofa de amendoim.</p></li>
+<li data-busca="torta holandesa especial da verace, servida na taca."><h4>Torta Holandesa</h4><p>Especial da Verace, servida na taça.</p></li>
+<li data-busca="sorvetes ice by nice picoles, taca de 1 bola ou de 2 bolas."><h4>Sorvetes Ice by Nice</h4><p>Picolés, taça de 1 bola ou de 2 bolas.</p></li>
+<li data-busca="salada caesar so na unidade ii."><h4>Salada Caesar</h4><p>Só na Unidade II.</p></li>
+<li data-busca="caprese com rucula so na unidade ii."><h4>Caprese com Rúcula</h4><p>Só na Unidade II.</p></li>
+<li data-busca="salada egg so na unidade ii."><h4>Salada Egg</h4><p>Só na Unidade II.</p></li>
+</ul>
+</details>
+      <div class="nada" id="nada"><p>Nenhum sabor com esse ingrediente no cardápio do site. Vale perguntar para a casa: <a href="tel:+551634411102">(16) 3441-1102</a>.</p></div>
+      <div class="rodape-cardapio">
+        <a class="btn btn-escuro" href="https://www.xmenu.com.br/pedidos/index.html?loja=1102&amp;inicio=1&amp;camp=SITE" target="_blank" rel="noopener" data-ev="pedido"><svg class="i" aria-hidden="true"><use href="#i-pedido"/></svg>Escolhi, quero pedir</a>
+        <p>O pedido online é o cardápio oficial da Verace, com preço, tamanho e taxa de entrega antes de você confirmar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="casa" aria-labelledby="t-casa">
+    <div class="wrap">
+      <figure class="revela">
+        <img src="img/forno-640.webp" srcset="img/forno-640.webp 640w, img/forno-1200.webp 1200w" sizes="(min-width:900px) 45vw, 92vw" width="1200" height="1000" loading="lazy" alt="Fornos da Verace revestidos de pastilhas amarelas, com lenha empilhada embaixo">
+        <figcaption>Os fornos da Verace.</figcaption>
+      </figure>
+      <div class="revela">
+        <p class="olho">A casa</p>
+        <h2 id="t-casa">Pizza napolitana, do jeito de Ribeirão.</h2>
+        <p class="texto">A Verace abriu em 2012 para fazer pizza na forma napolitana, com ingredientes escolhidos e cuidado em cada etapa. A massa segue uma receita própria, o molho é de tomates frescos e os sabores combinam o clássico italiano com criações da casa.</p>
+        <ul class="pilares">
+          <li><b>Delivery</b><span>Entrega própria nas unidades, com pedido online ou por telefone.</span></li>
+          <li><b>Salão</b><span>Espaço para jantar com calma, carta de vinhos e drinks da casa.</span></li>
+          <li><b>Espaço Kids</b><span>Na Unidade II, com brinquedos, videogames e monitores.</span></li>
+          <li><b>Festa da Pizza</b><span>A estrutura da pizzaria levada até a sua casa.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="doces" aria-labelledby="t-doces">
+    <div class="wrap">
+      <div class="cab">
+        <p class="olho">Sobremesa</p>
+        <h2 id="t-doces">Guarde espaço para a pizza doce.</h2>
+        <p>Pizza de churros com doce de leite, chocolate de avelã com morango e o Grand Gateau, que fecha a mesa com sorvete.</p>
+      </div>
+      <div class="trio">
+        <figure class="revela"><img src="img/churros-640.webp" srcset="img/churros-640.webp 640w, img/churros-1200.webp 1200w" sizes="(min-width:760px) 31vw, 92vw" width="1200" height="800" loading="lazy" alt="Pizza de churros com doce de leite e amendoim"><figcaption><b>Churros</b><span>Açúcar e canela na massa, doce de leite e amendoim crocante.</span></figcaption></figure>
+        <figure class="revela"><img src="img/avela-morango-640.webp" srcset="img/avela-morango-640.webp 640w, img/avela-morango-1200.webp 1200w" sizes="(min-width:760px) 31vw, 92vw" width="1200" height="800" loading="lazy" alt="Pizza de chocolate de avelã com morangos"><figcaption><b>Avelã com morango</b><span>Chocolate de avelã, fios de creme de leite e morangos.</span></figcaption></figure>
+        <figure class="revela"><img src="img/grand-gateau-640.webp" srcset="img/grand-gateau-640.webp 640w, img/grand-gateau-1200.webp 1200w" sizes="(min-width:760px) 31vw, 92vw" width="1200" height="938" loading="lazy" alt="Grand Gateau com calda de chocolate e morangos"><figcaption><b>Grand Gateau</b><span>Bolo de chocolate, calda de avelã, morangos e picolé à escolha.</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="unidades" id="unidades" aria-labelledby="t-unidades">
+    <div class="wrap">
+      <div class="cab">
+        <p class="olho">Unidades</p>
+        <h2 id="t-unidades">Quatro casas em Ribeirão Preto.</h2>
+        <p>Escolha a mais perto. Cada unidade tem o próprio telefone para pedido e retirada.</p>
+      </div>
+      <figure class="saloes revela">
+        <img src="img/salao-640.webp" srcset="img/salao-640.webp 640w, img/salao-1200.webp 1200w" sizes="(min-width:760px) 45vw, 46vw" width="1200" height="800" loading="lazy" alt="Salão da Verace visto do alto, com mesas e jardim interno">
+        <img src="img/kids-640.webp" srcset="img/kids-640.webp 640w, img/kids-1200.webp 1200w" sizes="(min-width:760px) 45vw, 46vw" width="1200" height="1000" loading="lazy" alt="Espaço Kids da Unidade II com brinquedos e pufes coloridos">
+        <figcaption>Salão da Verace e o Espaço Kids da Unidade II.</figcaption>
+      </figure>
+      <div class="lista-u">
+        <article class="u revela">
+          <div class="corpo">
+            <p class="num">Unidade I</p>
+            <h3>Jardim Iguatemi</h3>
+            <address>Rua Alfredo Benzoni, 61<br>Jardim Iguatemi</address>
+            <p class="extra">Delivery e retirada no balcão.</p>
+            <div class="links">
+              <a class="forte" href="tel:+551634411102" data-ev="ligar"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg>(16) 3441-1102</a>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Verace+Pizza+Rua+Alfredo+Benzoni+61+Ribeir%C3%A3o+Preto" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-mapa"/></svg>Como chegar</a>
+            </div>
+          </div>
+        </article>
+        <article class="u revela">
+          <div class="corpo">
+            <p class="num">Unidade II</p>
+            <h3>Nova Aliança</h3>
+            <address>Av. Braz Olaia Acosta, 2240<br>Jardim Nova Aliança</address>
+            <p class="extra">Espaço Kids com monitores e salão reservado para festas de até 130 pessoas.</p>
+            <div class="links">
+              <a class="forte" href="tel:+551640421777" data-ev="ligar"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg>(16) 4042-1777</a>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Verace+Pizza+Av+Braz+Olaia+Acosta+2240+Ribeir%C3%A3o+Preto" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-mapa"/></svg>Como chegar</a>
+            </div>
+          </div>
+        </article>
+        <article class="u revela">
+          <div class="corpo">
+            <p class="num">Unidade III</p>
+            <h3>Campos Elíseos</h3>
+            <address>Rua Capitão Salomão, 2306<br>Campos Elíseos</address>
+            <p class="extra">Pedido também pelo WhatsApp da unidade.</p>
+            <div class="links">
+              <a class="forte" href="https://wa.me/5516997677108?text=Ol%C3%A1%2C%20Verace!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener" data-ev="whatsapp"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg>WhatsApp</a>
+              <a href="tel:+551631000200" data-ev="ligar"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg>(16) 3100-0200</a>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Verace+Pizza+Rua+Capit%C3%A3o+Salom%C3%A3o+2306+Ribeir%C3%A3o+Preto" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-mapa"/></svg>Como chegar</a>
+            </div>
+          </div>
+        </article>
+        <article class="u revela">
+          <div class="corpo">
+            <p class="num">Unidade IV</p>
+            <h3>Recreio das Acácias</h3>
+            <address>Av. José Herbert Faleiros, 230<br>Recreio das Acácias</address>
+            <p class="extra">Verace Pizza &amp; Pasta.</p>
+            <div class="links">
+              <a class="forte" href="tel:+551631000230" data-ev="ligar"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg>(16) 3100-0230</a>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Verace+Pizza+Av+Jos%C3%A9+Herbert+Faleiros+230+Ribeir%C3%A3o+Preto" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-mapa"/></svg>Como chegar</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="horario">Abrimos a partir das 18h. O horário de cada unidade aparece no pedido online e no Google.</p>
+    </div>
+  </section>
+
+  <section class="festa" id="festa" aria-labelledby="t-festa">
+    <div class="wrap">
+      <div class="revela">
+        <p class="olho">Festas e eventos</p>
+        <h2 id="t-festa">Uma pizzaria inteira na sua festa.</h2>
+        <p class="texto">Aniversário, confraternização ou jantar de família: a Verace monta a festa na sua casa ou recebe você no salão reservado da Unidade II.</p>
+        <div class="opcoes-festa">
+          <div><b>Festa em casa</b><span>Forno, pizzaiolos e garçons no seu endereço. A massa é aberta e assada na hora, com 4 horas de pizzas à vontade.</span></div>
+          <div><b>Salão na Unidade II</b><span>Espaço reservado para até 130 pessoas, com pacotes de entradas, pizzas salgadas, pizzas doces e bebidas.</span></div>
+        </div>
+        <div class="acoes">
+          <a class="btn btn-ocra" href="https://wa.me/5516997898516?text=Ol%C3%A1%2C%20Verace!%20Quero%20um%20or%C3%A7amento%20para%20uma%20festa." target="_blank" rel="noopener" data-ev="whatsapp-festa"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg>Pedir orçamento no WhatsApp</a>
+        </div>
+      </div>
+      <div class="fotos revela">
+        <img src="img/salao-festa-640.webp" srcset="img/salao-festa-640.webp 640w, img/salao-festa-1200.webp 1200w" sizes="(min-width:900px) 44vw, 92vw" width="1200" height="800" loading="lazy" alt="Salão da Verace decorado para uma festa">
+        <img src="img/festa-brinde-640.webp" width="640" height="300" loading="lazy" alt="Mesa de festa com taças de vinho erguidas num brinde">
+        <img src="img/salao-festa2-640.webp" width="640" height="427" loading="lazy" alt="Mesas da Verace arrumadas com flores para um evento">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="marca" href="#main">Verace <small>Pizza</small></a>
+      <p style="margin-top:10px">Ribeirão Preto, SP. CNPJ a confirmar com a casa.</p>
+    </div>
+    <div class="linha">
+      <a href="https://www.instagram.com/veracepizza/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true" style="margin-right:8px"><use href="#i-insta"/></svg>@veracepizza</a>
+      <a href="tel:+551634411102">(16) 3441-1102</a>
+    </div>
+    <div class="linha">
+      <a href="privacidade.html">Privacidade e termos</a>
+      <span style="display:inline-flex;align-items:center;min-height:44px">Site de demonstração feito pela Lince Digital</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fixa" role="region" aria-label="Pedido rápido">
+  <a class="btn btn-ocra" href="https://www.xmenu.com.br/pedidos/index.html?loja=1102&amp;inicio=1&amp;camp=SITE" target="_blank" rel="noopener" data-ev="pedido"><svg class="i" aria-hidden="true"><use href="#i-pedido"/></svg>Fazer pedido online</a>
+  <a class="btn btn-linha" href="tel:+551634411102" aria-label="Ligar para a Verace, (16) 3441-1102" data-ev="ligar"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg></a>
+</div>
+
+<script>
+(function(){
+  var SLUG = 'verace-pizza';
+  var ev = function(e){ if (/github\.io$|\.com\.br$/.test(location.hostname)) { var i = new Image(); i.src = 'https://n8n-felc.srv2128402.hstgr.cloud/webhook/lince-sites-evento?s=' + SLUG + '&e=' + e + '&t=' + Date.now(); } };
+  ev('visita');
+  document.querySelectorAll('[data-ev]').forEach(function(a){ a.addEventListener('click', function(){ ev(a.dataset.ev); }); });
+
+  var reduz = matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* Entradas */
+  var io = 'IntersectionObserver' in window ? new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); setTimeout(function(){ e.target.classList.add('feito'); }, 1200); io.unobserve(e.target); } });
+  }, {rootMargin:'0px 0px -8% 0px'}) : null;
+  document.querySelectorAll('.revela').forEach(function(el){ if (io && !reduz.matches) io.observe(el); else el.classList.add('in'); });
+
+  /* A pizza do topo gira com a rolagem */
+  var pizza = document.getElementById('pizza-topo'), topo = document.querySelector('.topo'), raf = null, ultimo = -1;
+  function gira(){
+    raf = null;
+    var y = Math.min(window.scrollY, topo.offsetHeight * 1.2);
+    var a = Math.round(y * 0.18 * 10) / 10;
+    if (a !== ultimo){ ultimo = a; pizza.style.transform = 'rotate(' + a + 'deg)'; }
+  }
+  function aoRolar(){ if (!reduz.matches && raf === null) raf = requestAnimationFrame(gira); }
+  pizza.addEventListener('animationend', function(){ pizza.style.animation = 'none'; addEventListener('scroll', aoRolar, {passive:true}); gira(); }, {once:true});
+  reduz.addEventListener && reduz.addEventListener('change', function(e){ if (e.matches){ pizza.style.transform = ''; document.querySelectorAll('.revela').forEach(function(el){ el.classList.add('in'); }); } else { gira(); } });
+  if (reduz.matches) { pizza.style.animation = 'none'; }
+
+  document.addEventListener('visibilitychange', function(){ document.body.classList.toggle('pausa', document.hidden); });
+
+  /* Busca no cardápio */
+  var q = document.getElementById('q'), chips = document.querySelectorAll('.chips button'), grupos = document.querySelectorAll('.grupo'), res = document.getElementById('resultado'), nada = document.getElementById('nada');
+  var abertos = Array.prototype.map.call(grupos, function(g){ return g.open; });
+  function norm(s){ return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/-/g, ' ').trim(); }
+  function filtra(){
+    var termo = norm(q.value), total = 0;
+    grupos.forEach(function(g, gi){
+      var n = 0;
+      g.querySelectorAll('li').forEach(function(li){
+        var ok = !termo || norm(li.dataset.busca).indexOf(termo) > -1;
+        li.hidden = !ok; if (ok) n++;
+      });
+      g.hidden = n === 0;
+      g.open = termo ? n > 0 : abertos[gi];
+      total += n;
+    });
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', norm(c.dataset.q) === termo ? 'true' : 'false'); });
+    res.textContent = termo ? (total === 0 ? '' : total + (total === 1 ? ' sabor leva ' : ' sabores levam ') + '“' + q.value.trim() + '”.') : '';
+    nada.classList.toggle('ver', !!termo && total === 0);
+  }
+  q.addEventListener('input', filtra);
+  chips.forEach(function(c){ c.addEventListener('click', function(){
+    var ativo = c.getAttribute('aria-pressed') === 'true';
+    q.value = ativo ? '' : c.textContent; filtra();
+  }); });
+  grupos.forEach(function(g, gi){ g.addEventListener('toggle', function(){ if (!q.value) abertos[gi] = g.open; }); });
+})();
+</script>
+</body>
+</html>

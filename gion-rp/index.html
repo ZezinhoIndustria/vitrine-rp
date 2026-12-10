@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.className+=' js'</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Gion Culinária Japonesa | Buffet à vontade e delivery no Jardim Sumaré, Ribeirão Preto</title>
+<meta name="description" content="Buffet japonês à vontade com mais de 60 opções, rodízio e delivery no Jardim Sumaré, Ribeirão Preto. Veja quanto fica sua visita e reserve pelo WhatsApp (16) 99994-2553.">
+<meta name="theme-color" content="#1B2140">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23F6F4EF'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%23D98A35'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fonts/bricolage-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/buffet-640.webp" imagesrcset="img/buffet-640.webp 640w, img/buffet-1200.webp 1200w" imagesizes="(min-width:960px) 48vw, 100vw" fetchpriority="high">
+<!-- DEPLOY STEP: og:image e og:url com o endereço publicado -->
+<style>
+@font-face{font-family:"Bricolage";src:url(fonts/bricolage-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{
+  --arroz:#F6F4EF;--arroz-2:#ECE9E1;--papel:#FFFFFF;
+  --noite:#1B2140;--noite-2:#272E52;--noite-3:#353D66;
+  --tinta:#1B2140;--tinta-2:#4F5573;
+  --acafrao:#E39A45;--acafrao-forte:#F0AE5E;--acafrao-texto:#9A5412;
+  --display:"Bricolage","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --texto:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1)
+}
+*{box-sizing:border-box;margin:0}
+html{overflow-x:hidden;overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:12px}
+body{overflow-x:hidden;overflow-x:clip;background:var(--arroz);color:var(--tinta);font:400 1.0625rem/1.6 var(--texto);-webkit-font-smoothing:antialiased;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+::selection{background:var(--acafrao);color:var(--noite)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acafrao);outline-offset:3px;border-radius:10px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.04;letter-spacing:-.025em;text-wrap:balance}
+p{text-wrap:pretty}
+svg.i{width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pular{position:absolute;left:12px;top:-60px;background:var(--acafrao);color:var(--noite);padding:12px 16px;border-radius:10px;font-weight:700;z-index:50}
+.pular:focus{top:12px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:0;border-radius:14px;font:700 1.0625rem/1.2 var(--texto);text-decoration:none;cursor:pointer;transition:transform .2s var(--ease),background-color .2s,box-shadow .2s;text-align:center}
+.btn:active{transform:scale(.97)}
+.btn-acafrao{background:var(--acafrao);color:var(--noite);box-shadow:0 14px 30px -14px rgba(227,154,69,.8)}
+.btn-acafrao:hover{background:var(--acafrao-forte)}
+.btn-vazado{background:rgba(255,255,255,.08);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}
+.btn-vazado:hover{background:rgba(255,255,255,.14)}
+.btn-noite{background:var(--noite);color:#fff}
+.btn-noite:hover{background:var(--noite-3)}
+
+/* Topo */
+.topo{background:var(--noite);color:#fff;position:relative;isolation:isolate;overflow:hidden}
+.topo::before{content:"";position:absolute;z-index:-1;width:900px;height:900px;right:-360px;top:-420px;border-radius:50%;background:radial-gradient(circle,rgba(227,154,69,.22),rgba(227,154,69,0) 62%);animation:lanterna 14s ease-in-out -4s infinite alternate}
+@keyframes lanterna{from{transform:translate(0,0) scale(1)}to{transform:translate(-60px,40px) scale(1.08)}}
+.barra{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px}
+.marca{display:flex;align-items:baseline;gap:10px;text-decoration:none;min-height:44px;padding-top:6px}
+.marca b{font-family:var(--display);font-size:2rem;line-height:1;color:var(--acafrao);letter-spacing:-.03em}
+.marca span{font-size:1rem;letter-spacing:.08em;text-transform:uppercase;color:#C9CCE0}
+.barra .tel{display:inline-flex;align-items:center;gap:8px;min-height:44px;text-decoration:none;font-weight:600;font-variant-numeric:tabular-nums;color:#fff}
+.barra .tel span{display:none}
+.abertura{display:grid;gap:24px;padding-block:clamp(16px,5vw,56px) clamp(48px,8vw,96px)}
+.selo-casa{display:inline-flex;align-items:center;gap:8px;font-size:1rem;color:#D7D9EA}
+.selo-casa b{color:var(--acafrao);font-weight:700}
+h1{font-size:clamp(2.35rem,10vw,4.9rem);margin-top:12px;color:#fff}
+h1 em{font-style:normal;color:var(--acafrao)}
+.chamada{margin-top:0;max-width:40ch;font-size:clamp(1.0625rem,2.2vw,1.25rem);color:#D7D9EA}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.acoes .btn{flex:1 1 220px}
+.fatos{list-style:none;padding:0;display:grid;gap:10px;margin-top:28px;color:#D7D9EA;font-size:1rem}
+.fatos li{display:flex;gap:10px;align-items:flex-start}
+.fatos svg{margin-top:3px;color:var(--acafrao)}
+.foto-topo{position:relative;margin-inline:-20px}
+.foto-topo img{width:100%;aspect-ratio:3/2;object-fit:cover;animation:revela 1.2s var(--ease) both}
+@keyframes revela{from{clip-path:inset(12% 8% 12% 8% round 28px);opacity:.4}to{clip-path:inset(0 0 0 0 round 0);opacity:1}}
+.ilustrativa{position:absolute;right:10px;bottom:10px;background:rgba(27,33,64,.72);color:#E8E9F2;font-size:.75rem;line-height:1;padding:7px 10px;border-radius:999px;backdrop-filter:blur(6px)}
+
+/* Seções */
+section{padding-block:clamp(64px,10vw,120px)}
+.kicker{font-size:1rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--acafrao-texto)}
+.cab h2{font-size:clamp(2.1rem,7vw,3.6rem);margin-top:10px}
+.cab p{margin-top:14px;max-width:52ch;color:var(--tinta-2);font-size:1.0625rem}
+
+/* Calculadora */
+.calc-grade{display:grid;gap:28px;margin-top:36px}
+.controles{display:grid;gap:22px}
+fieldset{border:0;padding:0;min-width:0}
+legend,.rotulo{font-weight:700;font-size:1rem;margin-bottom:10px;display:block}
+.turnos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.turnos label{position:relative;display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:64px;padding:12px 14px;background:var(--papel);border-radius:14px;box-shadow:inset 0 0 0 1.5px var(--arroz-2);cursor:pointer;transition:box-shadow .2s,background-color .2s;font-weight:700;line-height:1.25}
+.turnos label small{font-weight:400;font-size:1rem;color:var(--tinta-2)}
+.turnos input{position:absolute;opacity:0;pointer-events:none}
+.turnos label:has(input:checked){background:var(--noite);color:#fff;box-shadow:none}
+.turnos label:has(input:checked) small{color:#C9CCE0}
+.turnos label:has(input:focus-visible){outline:3px solid var(--acafrao);outline-offset:3px}
+.chave{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;padding:10px 14px 10px 16px;background:var(--papel);border-radius:14px;box-shadow:inset 0 0 0 1.5px var(--arroz-2);cursor:pointer}
+.chave span{display:flex;flex-direction:column;line-height:1.3;font-weight:700}
+.chave small{font-weight:400;font-size:1rem;color:var(--tinta-2)}
+.chave input{appearance:none;flex:none;width:52px;height:32px;border-radius:999px;background:#C7C9D6;position:relative;cursor:pointer;transition:background-color .2s}
+.chave input::after{content:"";position:absolute;top:4px;left:4px;width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.2);transition:transform .25s var(--ease)}
+.chave input:checked{background:var(--noite)}
+.chave input:checked::after{transform:translateX(20px)}
+.chave input:disabled{opacity:.5}
+.chave[hidden]{display:none}
+.pessoas{display:grid;gap:10px}
+.contador{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 8px 8px 16px;background:var(--papel);border-radius:14px;box-shadow:inset 0 0 0 1.5px var(--arroz-2)}
+.contador span{display:flex;flex-direction:column;line-height:1.3;font-weight:700}
+.contador small{font-weight:400;font-size:1rem;color:var(--tinta-2)}
+.passos{display:flex;align-items:center;gap:4px}
+.passos button{width:44px;height:44px;border-radius:12px;border:0;background:var(--arroz-2);color:var(--tinta);font:700 1.4rem/1 var(--texto);cursor:pointer;display:grid;place-items:center;transition:background-color .2s,transform .15s}
+.passos button:hover{background:#DFDBD0}
+.passos button:active{transform:scale(.92)}
+.passos output{min-width:2ch;text-align:center;font-weight:700;font-size:1.15rem;font-variant-numeric:tabular-nums}
+
+.prato-conta{background:var(--noite);color:#fff;border-radius:24px;padding:28px 22px 24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px;position:relative;overflow:hidden}
+.prato{width:min(260px,72vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 50%,#FBFAF7 0 54%,#EDEBE4 55% 61%,#FBFAF7 62% 100%);box-shadow:0 30px 60px -28px rgba(0,0,0,.7),inset 0 -6px 14px rgba(27,33,64,.08);display:grid;place-items:center;color:var(--noite);position:relative}
+.prato::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 34% 40%,rgba(227,154,69,.55) 0 7%,transparent 8%),radial-gradient(circle at 64% 34%,rgba(227,154,69,.45) 0 5%,transparent 6%),radial-gradient(circle at 60% 66%,rgba(27,33,64,.25) 0 4%,transparent 5%);opacity:0;transition:opacity .5s var(--ease)}
+.prato.sobrou::after{opacity:1}
+.prato-txt{display:flex;flex-direction:column;align-items:center;gap:2px;position:relative;z-index:1}
+.prato-txt small{font-size:1rem;font-weight:600;color:var(--tinta-2)}
+.preco{font-family:var(--display);font-size:clamp(2.4rem,9vw,3rem);line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.preco.pulsa{animation:pulsa .45s var(--ease)}
+@keyframes pulsa{from{transform:scale(.94);opacity:.6}to{transform:none;opacity:1}}
+.resumo-conta{display:grid;gap:6px;width:100%;max-width:380px}
+.linha-conta{display:flex;justify-content:space-between;align-items:baseline;gap:12px;text-align:left;font-variant-numeric:tabular-nums;color:#D7D9EA}
+.linha-conta.total{font-size:1.15rem;color:#fff;font-weight:700}
+.linha-conta.pix{color:var(--acafrao)}
+.linha-conta span:last-child{white-space:nowrap}
+.nw{white-space:nowrap}
+.nota-conta{font-size:1rem;color:#C9CCE0;max-width:40ch}
+.prato-conta .btn{width:100%;max-width:380px}
+.fonte{margin-top:18px;font-size:1rem;color:var(--tinta-2)}
+
+/* Como funciona */
+.regras{background:var(--papel)}
+.regras-grade{display:grid;gap:16px;margin-top:36px}
+.cartao{background:var(--arroz);border-radius:20px;padding:24px}
+.cartao h3{font-size:1.5rem}
+.cartao p,.cartao li{color:var(--tinta-2)}
+.cartao p{margin-top:8px}
+.cartao ul{list-style:none;padding:0;margin-top:12px;display:grid;gap:8px}
+.cartao li{display:flex;justify-content:space-between;gap:12px;font-variant-numeric:tabular-nums}
+.cartao li b{color:var(--tinta);white-space:nowrap}
+.cartao.destaque{background:var(--noite);color:#fff}
+.cartao.destaque p,.cartao.destaque li{color:#D7D9EA}
+.cartao.destaque li b{color:#fff}
+.cartao.destaque h3{color:var(--acafrao)}
+
+/* Delivery */
+.delivery-topo{display:grid;gap:28px;align-items:center}
+.foto-delivery{position:relative;border-radius:22px;overflow:hidden}
+.foto-delivery img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips span{background:var(--papel);border-radius:999px;padding:8px 14px;font-size:1rem;font-weight:600;box-shadow:inset 0 0 0 1.5px var(--arroz-2)}
+.pratos{display:grid;gap:12px;margin-top:36px}
+.item{display:grid;grid-template-columns:1fr auto;gap:6px 16px;align-items:baseline;background:var(--papel);border-radius:16px;padding:16px 18px;text-decoration:none;transition:transform .25s var(--ease),box-shadow .25s}
+.item:hover{transform:translateY(-2px);box-shadow:0 16px 30px -22px rgba(27,33,64,.5)}
+.item h3{font-family:var(--display);font-size:1.2rem;line-height:1.2;letter-spacing:-.01em}
+.item .valor{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.item p{grid-column:1/-1;font-size:1rem;color:var(--tinta-2)}
+.delivery-acao{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;align-items:center}
+.delivery-acao p{font-size:1rem;color:var(--tinta-2);flex:1 1 260px}
+
+/* Fim de ano */
+.fim-ano{background:var(--noite);color:#fff}
+.fim-ano .kicker{color:var(--acafrao)}
+.fim-ano .cab p{color:#D7D9EA}
+.datas{display:grid;gap:14px;margin-top:32px}
+.datas .bloco{background:var(--noite-2);border-radius:18px;padding:22px}
+.datas h3{font-size:1.3rem;color:var(--acafrao)}
+.datas p{margin-top:8px;color:#E3E4EF;font-variant-numeric:tabular-nums}
+
+/* Onde */
+.onde-grade{display:grid;gap:28px}
+.onde address{font-style:normal;margin-top:16px;font-size:1.125rem;color:var(--tinta-2)}
+.onde address strong{display:block;color:var(--tinta);font-size:1.3rem}
+.horarios{display:grid;gap:14px;margin-top:22px}
+.horarios div{background:var(--papel);border-radius:16px;padding:16px 18px}
+.horarios strong{display:block}
+.horarios span{color:var(--tinta-2)}
+.links{display:grid;gap:12px;align-content:start}
+
+/* Final */
+.final{text-align:center;padding-block:clamp(56px,9vw,100px) clamp(72px,10vw,120px)}
+.final h2{font-size:clamp(2.3rem,8vw,4.2rem)}
+.final p{margin:14px auto 0;max-width:36ch;color:var(--tinta-2);font-size:1.125rem}
+.final .acoes{justify-content:center;max-width:560px;margin-inline:auto}
+footer{background:var(--noite);color:#C9CCE0;padding-block:32px calc(32px + env(safe-area-inset-bottom));font-size:1rem}
+footer .wrap{display:grid;gap:14px}
+footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
+.pendente{background:#FFF3C4;color:#5B4300;border-radius:6px;padding:1px 6px;font-size:.9em}
+
+/* Barra fixa do celular */
+.barra-fixa{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(246,244,239,.94);backdrop-filter:blur(10px);box-shadow:0 -10px 30px -18px rgba(27,33,64,.45)}
+.barra-fixa .btn{min-height:54px;padding:0 12px;font-size:1rem}
+
+/* Entradas */
+.js .sobe{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js .sobe.in{opacity:1;transform:none}
+
+@media (min-width:600px){
+  .regras-grade{grid-template-columns:1fr 1fr}
+  .pratos{grid-template-columns:1fr 1fr}
+  .datas{grid-template-columns:repeat(3,1fr)}
+  .barra .tel span{display:inline}
+}
+@media (min-width:960px){
+  body{padding-bottom:0}
+  .barra-fixa{display:none}
+  .abertura{grid-template-columns:1fr 1fr;gap:28px 56px;padding-block:28px 96px}
+  .texto-a{grid-column:1;grid-row:1;align-self:end}
+  .texto-b{grid-column:1;grid-row:2}
+  .foto-topo{grid-column:2;grid-row:1/3;align-self:center}
+  h1{font-size:clamp(3rem,5vw,4.6rem)}
+  .foto-topo{margin-inline:0}
+  .foto-topo img{border-radius:24px;aspect-ratio:4/5;animation-name:revela-d}
+  @keyframes revela-d{from{clip-path:inset(10% 6% 10% 6% round 24px);opacity:.4}to{clip-path:inset(0 0 0 0 round 24px);opacity:1}}
+  .calc-grade{grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+  .prato-conta{position:sticky;top:24px;padding:36px 32px 32px}
+  .regras-grade{grid-template-columns:1.2fr 1fr 1fr}
+  .delivery-topo{grid-template-columns:1fr 1fr;gap:56px}
+  .pratos{grid-template-columns:repeat(3,1fr)}
+  .onde-grade{grid-template-columns:1.3fr 1fr;align-items:start}
+  .horarios{grid-template-columns:1fr 1fr}
+  footer .wrap{grid-template-columns:1fr auto;align-items:end}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .js .sobe{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="pular" href="#main">Pular para o conteúdo</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+  <symbol id="i-pino" viewBox="0 0 24 24"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-moto" viewBox="0 0 24 24"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6h2l3 7.5M5.5 17.5 9 10h6l3.5 7.5M9 10l-2-4H4"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+</svg>
+
+<header class="topo">
+  <div class="wrap">
+    <nav class="barra" aria-label="Contato">
+      <a class="marca" href="#"><b>Gion</b><span>Culinária japonesa</span></a>
+      <a class="tel" href="https://wa.me/5516999942553" data-ev="whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp (16) 99994-2553"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg><span>(16) 99994-2553</span></a>
+    </nav>
+    <div class="abertura">
+      <div class="texto-a">
+        <p class="selo-casa"><span><b>Há 18 anos</b> no Jardim Sumaré, Ribeirão Preto</span></p>
+        <h1>Buffet japonês à vontade com <em>mais de 60 opções</em></h1>
+      </div>
+      <figure class="foto-topo">
+        <img src="img/buffet-640.webp" srcset="img/buffet-640.webp 640w, img/buffet-1200.webp 1200w" sizes="(min-width:960px) 48vw, 100vw" width="1200" height="800" fetchpriority="high" alt="Travessa de buffet com fileiras de niguiris e joes de salmão, uramakis, hot rolls com tarê e sashimis de salmão sobre madeira escura">
+        <figcaption class="ilustrativa">Imagem ilustrativa</figcaption>
+      </figure>
+      <div class="texto-b">
+        <p class="chamada">Sushis, saladas, frituras e pratos quentes para você se servir quantas vezes quiser. Comendo tudo o que pegar, você paga menos com o Prato Limpo.</p>
+        <div class="acoes">
+          <a class="btn btn-acafrao" href="#conta">Ver quanto fica</a>
+          <a class="btn btn-vazado" href="https://wa.me/5516999942553?text=Ol%C3%A1%2C%20Gion!%20Quero%20reservar%20uma%20mesa." data-ev="reserva" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg>Reservar no WhatsApp</a>
+        </div>
+        <ul class="fatos">
+          <li><svg class="i" aria-hidden="true"><use href="#i-relogio"/></svg>Almoço e jantar, de terça a sábado</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-pino"/></svg>R. Júlio Prestes, 1045, Jardim Sumaré</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-moto"/></svg>Delivery com cardápio online e pedido mínimo de R$ 30</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section id="conta" aria-labelledby="t-conta">
+    <div class="wrap">
+      <div class="cab sobe">
+        <p class="kicker">Antes de sair de casa</p>
+        <h2 id="t-conta">Quanto fica o seu buffet</h2>
+        <p>Escolha o turno, quem vai e se vai de Prato Limpo. A conta aparece na hora, e a reserva sai pronta no WhatsApp.</p>
+      </div>
+      <div class="calc-grade">
+        <form class="controles sobe" id="calc" onsubmit="return false">
+          <fieldset>
+            <legend>Quando você vem?</legend>
+            <div class="turnos">
+              <label><input type="radio" name="turno" value="alm-sem" checked>Almoço<small>terça a sexta</small></label>
+              <label><input type="radio" name="turno" value="alm-sab">Almoço<small>sábado ou feriado</small></label>
+              <label><input type="radio" name="turno" value="jan-sem">Jantar<small>terça a quinta</small></label>
+              <label><input type="radio" name="turno" value="jan-fds">Jantar<small>sexta, sábado ou feriado</small></label>
+            </div>
+          </fieldset>
+          <label class="chave"><span>Prato Limpo<small>Comer tudo o que se serviu</small></span><input type="checkbox" id="c-limpo" checked></label>
+          <label class="chave"><span>Bebida à vontade<small id="txt-bebida">Refrigerante e água no copo</small></span><input type="checkbox" id="c-bebida" checked></label>
+          <label class="chave" id="chave-cedo"><span>Chegar cedo<small id="txt-cedo">Até as 12h</small></span><input type="checkbox" id="c-cedo"></label>
+          <div class="pessoas">
+            <span class="rotulo">Quem vai</span>
+            <div class="contador"><span>Adultos<small>A partir de 10 anos</small></span><div class="passos"><button type="button" data-q="adultos" data-d="-1" aria-label="Menos um adulto">−</button><output id="q-adultos" aria-live="polite">2</output><button type="button" data-q="adultos" data-d="1" aria-label="Mais um adulto">+</button></div></div>
+            <div class="contador"><span>Crianças de 5 a 9 anos<small>Pagam metade</small></span><div class="passos"><button type="button" data-q="criancas" data-d="-1" aria-label="Menos uma criança de 5 a 9 anos">−</button><output id="q-criancas" aria-live="polite">0</output><button type="button" data-q="criancas" data-d="1" aria-label="Mais uma criança de 5 a 9 anos">+</button></div></div>
+            <div class="contador"><span>Crianças até 4 anos<small>Não pagam</small></span><div class="passos"><button type="button" data-q="bebes" data-d="-1" aria-label="Menos uma criança até 4 anos">−</button><output id="q-bebes" aria-live="polite">0</output><button type="button" data-q="bebes" data-d="1" aria-label="Mais uma criança até 4 anos">+</button></div></div>
+          </div>
+        </form>
+
+        <div class="prato-conta sobe" aria-live="polite">
+          <div class="prato" id="prato">
+            <div class="prato-txt"><small>por adulto</small><span class="preco" id="preco">R$ 74,90</span><small id="modo">Prato Limpo com bebida</small></div>
+          </div>
+          <div class="resumo-conta">
+            <div class="linha-conta total"><span id="t-quem">2 adultos</span><span id="total">R$ 149,80</span></div>
+            <div class="linha-conta pix"><span>Pix ou dinheiro (5% a menos)</span><span id="pix">R$ 142,31</span></div>
+          </div>
+          <p class="nota-conta" id="nota">Se sobrar comida no prato, vale o valor normal de R$ 99,90 por adulto. A casa não cobra multa.</p>
+          <a class="btn btn-acafrao" id="reservar" href="https://wa.me/5516999942553" data-ev="reserva" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg>Reservar esta mesa</a>
+        </div>
+      </div>
+      <p class="fonte">Valores de dezembro de 2026, divulgados pelo Gion no Instagram e válidos até 31/12/2026. Promoções de chegar cedo não valem em feriados. A conta final é feita no caixa.</p>
+    </div>
+  </section>
+
+  <section class="regras" aria-labelledby="t-regras">
+    <div class="wrap">
+      <div class="cab sobe">
+        <p class="kicker">Do jeito que você preferir</p>
+        <h2 id="t-regras">Buffet, rodízio ou por quilo</h2>
+      </div>
+      <div class="regras-grade">
+        <article class="cartao destaque sobe">
+          <h3>Como funciona o Prato Limpo</h3>
+          <p>Sirva-se quantas vezes quiser. Comeu tudo o que colocou no prato, paga o valor com desconto. Se sobrar, vale o valor normal do buffet, sem taxa e sem multa.</p>
+          <p>Nas opções com bebida, refrigerante e água são servidos no copo e repostos à vontade: Coca-Cola, Coca-Cola Zero, Guaraná, Guaraná Zero e água com ou sem gás.</p>
+        </article>
+        <article class="cartao sobe">
+          <h3>Rodízio tradicional</h3>
+          <ul>
+            <li>Individual <b>R$ 164,90</b></li>
+            <li>Individual, Prato Limpo <b>R$ 129,90</b></li>
+            <li>Casal <b>R$ 269,90</b></li>
+            <li>Casal, Prato Limpo <b>R$ 229,90</b></li>
+          </ul>
+        </article>
+        <article class="cartao sobe">
+          <h3>Buffet por quilo</h3>
+          <ul>
+            <li>Almoço, terça a sexta <b>R$ 149,90/kg</b></li>
+            <li>Jantar, terça a quinta <b>R$ 159,90/kg</b></li>
+            <li>Jantar de sexta <b>R$ 169,90/kg</b></li>
+            <li>Sábados e feriados <b>R$ 169,90/kg</b></li>
+            <li>Proteínas <b>R$ 199,90/kg</b></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="delivery" aria-labelledby="t-delivery">
+    <div class="wrap">
+      <div class="delivery-topo">
+        <div class="cab sobe">
+          <p class="kicker">Delivery e retirada</p>
+          <h2 id="t-delivery">O Gion também vai até a sua casa</h2>
+          <p>Combinados, hot rolls, temakis, teppan e pokes no cardápio online da casa. Você monta o pedido e envia por lá.</p>
+          <div class="chips"><span>Entrega em cerca de 90 min</span><span>Retirada em cerca de 50 min</span><span>Pedido mínimo R$ 30</span></div>
+        </div>
+        <figure class="foto-delivery sobe" id="foto-delivery">
+          <img src="img/delivery-640.webp" srcset="img/delivery-640.webp 640w, img/delivery-1200.webp 1200w" sizes="(min-width:960px) 48vw, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="Embalagem de delivery aberta com fatias de salmão com alho poró frito, niguiris de peixe branco e hot rolls, ao lado de hashis e shoyu">
+          <figcaption class="ilustrativa">Imagem ilustrativa</figcaption>
+        </figure>
+      </div>
+
+      <div class="pratos">
+        <a class="item sobe" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><h3>Combinado 01, 16 peças</h3><span class="valor">R$ 50,90</span><p>2 niguiris de salmão, 2 de peixe branco, 4 uramakis de salmão grelhado, 4 skin rolls e 4 hot rolls</p></a>
+        <a class="item sobe" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><h3>Combinado de salmão Júnior, 19 peças</h3><span class="valor">R$ 79,90</span><p>5 sashimis, 2 niguiris, 2 joes, 5 hot rolls e 5 uramakis, tudo de salmão</p></a>
+        <a class="item sobe" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><h3>Combinado 40 peças</h3><span class="valor">R$ 72,00</span><p>10 hot couve, 10 hot rolls, 5 uramakis biquinho, 5 skin rolls, 5 tomato rolls e 5 califórnias</p></a>
+        <a class="item sobe" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><h3>Combinado de joe, 10 peças</h3><span class="valor">R$ 49,90</span><p>Joes de salmão com alho poró, grelhado e tradicional, joe kiure e 2 joes de geleia de frutas vermelhas</p></a>
+        <a class="item sobe" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><h3>Hot roll de salmão, 10 unidades</h3><span class="valor">R$ 26,90</span><p>Salmão e cream cheese, empanado e finalizado com tarê</p></a>
+        <a class="item sobe" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><h3>Temaki de salmão, 100 g</h3><span class="valor">R$ 24,90</span><p>Salmão picadinho com cebolinha, gergelim e azeite; maionese ou cream cheese opcional</p></a>
+        <a class="item sobe" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><h3>Teppan de salmão, 100 g</h3><span class="valor">R$ 34,90</span><p>Salmão grelhado com legumes na manteiga</p></a>
+        <a class="item sobe" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><h3>Baterá de alho, 5 unidades</h3><span class="valor">R$ 19,90</span><p>Prensado de arroz e salmão com alho frito</p></a>
+        <a class="item sobe" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><h3>Poke vegetariano</h3><span class="valor">R$ 36,90</span><p>Tofu, shimeji ou shiitake com manga, krispie de couve, amendoim, shari e molho ponzu</p></a>
+      </div>
+      <div class="delivery-acao">
+        <a class="btn btn-noite" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-moto"/></svg>Abrir o cardápio de delivery</a>
+        <p>Preços do cardápio online do Gion em 10/12/2026. Delivery de segunda a sábado, das 10h30 às 14h45 e das 17h45 às 21h45.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="fim-ano" aria-labelledby="t-fim">
+    <div class="wrap">
+      <div class="cab sobe">
+        <p class="kicker">Fim de ano</p>
+        <h2 id="t-fim">Horário especial de dezembro e janeiro</h2>
+        <p>Programe sua confraternização com calma. Datas divulgadas pelo Gion no Instagram.</p>
+      </div>
+      <div class="datas">
+        <div class="bloco sobe"><h3>Segundas abertas</h3><p>21/12, 28/12 e 04/01</p></div>
+        <div class="bloco sobe"><h3>Só almoço</h3><p>24/12 e 31/12</p></div>
+        <div class="bloco sobe"><h3>Fechado</h3><p>25, 26 e 27/12<br>01, 02 e 03/01</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="onde" aria-labelledby="t-onde">
+    <div class="wrap onde-grade">
+      <div class="sobe">
+        <p class="kicker">Onde fica</p>
+        <h2 id="t-onde" style="font-size:clamp(2.1rem,7vw,3.4rem);margin-top:10px">No Jardim Sumaré</h2>
+        <address><strong>R. Júlio Prestes, 1045</strong>Jardim Sumaré, Ribeirão Preto, SP</address>
+        <div class="horarios">
+          <div><strong>Salão</strong><span>Terça a sábado, almoço e jantar. Às segundas, fechado, exceto nas datas especiais de fim de ano.</span> <!-- PENDENTE JOSÉ: confirmar horário exato do salão e se abre aos domingos --></div>
+          <div><strong>Delivery</strong><span>Segunda a sábado, das 10h30 às 14h45 e das 17h45 às 21h45</span></div>
+        </div>
+      </div>
+      <div class="links sobe">
+        <a class="btn btn-noite" href="https://www.google.com/maps/search/?api=1&query=Rua+J%C3%BAlio+Prestes+1045+Jardim+Sumar%C3%A9+Ribeir%C3%A3o+Preto" data-ev="rota" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-pino"/></svg>Como chegar</a>
+        <a class="btn btn-acafrao" href="https://wa.me/5516999942553" data-ev="whatsapp" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg>(16) 99994-2553</a>
+        <a class="btn" style="background:var(--arroz-2)" href="https://www.instagram.com/gionrp/" data-ev="instagram" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-insta"/></svg>@gionrp</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="final" aria-labelledby="t-final">
+    <div class="wrap">
+      <h2 id="t-final" class="sobe">Venha com fome e saia de Prato Limpo</h2>
+      <p class="sobe">Reserve a mesa no WhatsApp ou peça o delivery pelo cardápio online.</p>
+      <div class="acoes sobe">
+        <a class="btn btn-acafrao" href="https://wa.me/5516999942553?text=Ol%C3%A1%2C%20Gion!%20Quero%20reservar%20uma%20mesa." data-ev="reserva" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg>Reservar mesa</a>
+        <a class="btn btn-noite" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-moto"/></svg>Pedir delivery</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p><strong style="color:#fff">Gion Culinária Japonesa</strong> · R. Júlio Prestes, 1045, Jardim Sumaré, Ribeirão Preto, SP · <span class="nw">(16) 99994-2553</span></p>
+      <p>Razão social e CNPJ: <span class="pendente">[pendente: José confirmar com o Gion]</span></p>
+      <p>Fotos de pratos neste site são imagens ilustrativas. Valores e horários conforme divulgados pela casa; confirme no WhatsApp.</p>
+    </div>
+    <div>
+      <p><a href="privacidade.html">Privacidade</a></p>
+      <p>Site de demonstração feito pela Lince Digital</p>
+    </div>
+  </div>
+</footer>
+
+<nav class="barra-fixa" aria-label="Ações rápidas">
+  <a class="btn btn-acafrao" href="https://wa.me/5516999942553?text=Ol%C3%A1%2C%20Gion!%20Quero%20reservar%20uma%20mesa." data-ev="reserva" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg>Reservar</a>
+  <a class="btn btn-noite" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-moto"/></svg>Delivery</a>
+</nav>
+
+<script>
+(function(){
+  var NUM = '5516999942553', SLUG = 'gion-rp';
+  var ev = function(e){ if (/github\.io$|\.com\.br$/.test(location.hostname)) { var i = new Image(); i.src = 'https://n8n-felc.srv2128402.hstgr.cloud/webhook/lince-sites-evento?s=' + SLUG + '&e=' + e + '&t=' + Date.now(); } };
+  ev('visita');
+  document.querySelectorAll('[data-ev]').forEach(function(a){ a.addEventListener('click', function(){ ev(a.dataset.ev); }); });
+
+  // Entradas ao rolar
+  var sobe = document.querySelectorAll('.sobe');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -8% 0px' });
+    sobe.forEach(function(el){ io.observe(el); });
+  } else { sobe.forEach(function(el){ el.classList.add('in'); }); }
+
+  // Foto do delivery: se faltar, some o quadro sem deixar buraco
+  var fd = document.querySelector('#foto-delivery img');
+  fd.addEventListener('error', function(){ document.getElementById('foto-delivery').hidden = true; });
+
+  // Calculadora do buffet (valores de dezembro de 2026)
+  var T = {
+    'alm-sem': { nome: 'almoço de terça a sexta', normal: 99.90, plc: 74.90, pls: 69.90, cedo: 69.90, cedoTxt: 'Até as 12h, com bebida' },
+    'alm-sab': { nome: 'almoço de sábado ou feriado', normal: 114.90, plc: 89.90, pls: 84.90 },
+    'jan-sem': { nome: 'jantar de terça a quinta', normal: 104.90, plc: 84.90, pls: 79.90, cedo: 79.90, cedoTxt: 'Até as 19h, com bebida' },
+    'jan-fds': { nome: 'jantar de sexta, sábado ou feriado', normal: 114.90, plc: 89.90, pls: 84.90 }
+  };
+  var q = { adultos: 2, criancas: 0, bebes: 0 };
+  var f = document.getElementById('calc'), limpo = document.getElementById('c-limpo'), bebida = document.getElementById('c-bebida'), cedo = document.getElementById('c-cedo'), chaveCedo = document.getElementById('chave-cedo');
+  var $ = function(id){ return document.getElementById(id); };
+  var brl = function(v){ return 'R$ ' + v.toFixed(2).replace('.', ',').replace(/\B(?=(\d{3})+(?!\d))/g, '.'); };
+  var plural = function(n, um, varios){ return n + ' ' + (n === 1 ? um : varios); };
+  var ultimo = '';
+
+  function calcula(){
+    var t = T[f.turno.value];
+    if (!limpo.checked) bebida.checked = true;
+    bebida.disabled = !limpo.checked;
+    $('txt-bebida').textContent = limpo.checked ? 'Refrigerante e água no copo' : 'O valor normal já inclui bebida';
+    var podeCedo = !!t.cedo && limpo.checked && bebida.checked;
+    chaveCedo.hidden = !t.cedo;
+    cedo.disabled = !podeCedo;
+    if (!podeCedo) cedo.checked = false;
+    if (t.cedo) $('txt-cedo').textContent = podeCedo ? t.cedoTxt : 'Só com Prato Limpo e bebida';
+
+    var preco, modo;
+    if (!limpo.checked) { preco = t.normal; modo = 'Valor normal com bebida'; }
+    else if (cedo.checked) { preco = t.cedo; modo = 'Chegando cedo, Prato Limpo'; }
+    else if (bebida.checked) { preco = t.plc; modo = 'Prato Limpo com bebida'; }
+    else { preco = t.pls; modo = 'Prato Limpo sem bebida'; }
+
+    var total = q.adultos * preco + q.criancas * preco / 2;
+    var p = $('preco'), txt = brl(preco);
+    if (txt !== ultimo) { p.textContent = txt; p.classList.remove('pulsa'); void p.offsetWidth; p.classList.add('pulsa'); ultimo = txt; }
+    $('modo').textContent = modo;
+    $('prato').classList.toggle('sobrou', !limpo.checked);
+
+    var quem = [plural(q.adultos, 'adulto', 'adultos')];
+    if (q.criancas) quem.push(plural(q.criancas, 'criança', 'crianças') + ' de 5 a 9 anos');
+    if (q.bebes) quem.push(plural(q.bebes, 'criança', 'crianças') + ' até 4 anos');
+    $('t-quem').textContent = quem.join(', ');
+    $('total').textContent = brl(total);
+    $('pix').textContent = brl(Math.round(total * 95) / 100);
+    $('nota').textContent = limpo.checked
+      ? 'Se sobrar comida no prato, vale o valor normal de ' + brl(t.normal) + ' por adulto. A casa não cobra multa.'
+      : 'Comendo tudo o que pegar, o valor cai para ' + brl(t.plc) + ' por adulto com bebida.';
+
+    var msg = 'Olá, Gion! Quero reservar uma mesa no buffet para o ' + t.nome + ': ' + quem.join(', ') + '.\nDia e horário: ';
+    $('reservar').href = 'https://wa.me/' + NUM + '?text=' + encodeURIComponent(msg);
+  }
+
+  f.addEventListener('change', calcula);
+  f.querySelectorAll('[data-q]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var k = b.dataset.q, min = k === 'adultos' ? 1 : 0;
+      q[k] = Math.min(30, Math.max(min, q[k] + Number(b.dataset.d)));
+      $('q-' + k).textContent = q[k];
+      calcula();
+    });
+  });
+  calcula();
+})();
+</script>
+</body>
+</html>

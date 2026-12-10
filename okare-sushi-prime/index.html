@@ -1,0 +1,630 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Okare Sushi Prime | Festival japonês no Jardim Sumaré, Ribeirão Preto</title>
+<meta name="description" content="Festival japonês no almoço e no jantar, delivery e a conta sem os 10%. Okare Sushi Prime, R. Altino Arantes, 1980, Jardim Sumaré, Ribeirão Preto. Reserve pelo WhatsApp (16) 99254-6087.">
+<meta name="theme-color" content="#0D1210">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D1210'/%3E%3Ccircle cx='32' cy='32' r='15' fill='none' stroke='%23F2EDE4' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23F07A45'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/josefin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" media="(max-width:899px)" href="img/hero-m-600.webp" imagesrcset="img/hero-m-480.webp 480w, img/hero-m-600.webp 600w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" media="(min-width:900px)" href="img/hero-1200.webp" imagesrcset="img/hero-640.webp 640w, img/hero-1200.webp 1200w, img/hero-1344.webp 1344w" imagesizes="100vw" fetchpriority="high">
+<style>
+@font-face{font-family:"Josefin";src:url(fonts/josefin.woff2) format("woff2");font-weight:100 700;font-display:swap}
+:root{
+  --fundo:#0D1210;--fundo-2:#131A17;--painel:#18211D;--painel-2:#1F2A25;
+  --texto:#F2EDE4;--texto-2:#B9B6AC;--texto-3:#8E8C84;
+  --salmao:#F07A45;--salmao-hover:#FF8C58;--salmao-suave:rgba(240,122,69,.14);
+  --ouro:#C9A462;
+  --titulo:"Josefin","Futura","Century Gothic",system-ui,sans-serif;
+  --corpo:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--ease-2:cubic-bezier(.65,0,.35,1)
+}
+*{box-sizing:border-box;margin:0}
+html{overflow-x:hidden;overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:84px;scrollbar-color:var(--painel-2) var(--fundo)}
+body{overflow-x:hidden;overflow-x:clip;background:var(--fundo);color:var(--texto);font:400 1.0625rem/1.6 var(--corpo);-webkit-font-smoothing:antialiased;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+::selection{background:var(--salmao);color:#140A05}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--salmao);outline-offset:3px;border-radius:10px}
+.pular{position:absolute;left:12px;top:-60px;z-index:50;background:var(--salmao);color:#140A05;padding:12px 16px;border-radius:10px;font-weight:700;text-decoration:none}
+.pular:focus{top:12px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--titulo);font-weight:300;line-height:1.05;letter-spacing:.01em;text-wrap:balance}
+.rotulo{font-family:var(--titulo);font-weight:600;font-size:1rem;letter-spacing:.16em;text-transform:uppercase;color:var(--salmao)}
+svg.i{width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:0;border-radius:999px;font:700 1.0625rem/1.1 var(--corpo);text-decoration:none;cursor:pointer;transition:transform .25s var(--ease),background-color .25s,color .25s}
+.btn:active{transform:scale(.97)}
+.btn-salmao{background:var(--salmao);color:#140A05}
+.btn-salmao:hover{background:var(--salmao-hover)}
+.btn-vidro{background:rgba(242,237,228,.1);color:var(--texto);backdrop-filter:blur(8px)}
+.btn-vidro:hover{background:rgba(242,237,228,.18)}
+.btn-escuro{background:var(--painel-2);color:var(--texto)}
+.btn-escuro:hover{background:#28352F}
+
+/* Ambiente fixo: um brilho lento atrás de tudo */
+.ambiente{position:fixed;inset:-20%;z-index:-1;pointer-events:none;background:radial-gradient(40% 35% at 20% 30%,rgba(240,122,69,.07),transparent 70%),radial-gradient(45% 40% at 85% 75%,rgba(70,110,85,.12),transparent 70%);animation:deriva 70s ease-in-out -20s infinite alternate}
+@keyframes deriva{to{transform:translate3d(6%,-4%,0) scale(1.08)}}
+
+/* Topo */
+.topo{position:fixed;inset:0 0 auto;z-index:30;transition:background-color .35s,backdrop-filter .35s}
+.topo.rolou{background:rgba(13,18,16,.82);backdrop-filter:blur(14px)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.marca{display:flex;align-items:center;min-height:48px;width:132px}
+.marca img{width:100%}
+.menu{display:none;gap:6px;align-items:center}
+.menu a{text-decoration:none;color:var(--texto-2);font-weight:600;font-size:1rem;padding:12px 14px;border-radius:999px;transition:color .2s,background-color .2s}
+.menu a:hover{color:var(--texto);background:rgba(242,237,228,.06)}
+.topo .zap{min-height:48px;padding:0 16px;font-size:1rem}
+.topo .zap span{display:none}
+
+/* Abertura */
+.abertura{position:relative;min-height:100svh;display:grid;align-items:end;isolation:isolate;overflow:hidden}
+.abertura picture,.abertura picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.abertura picture img{object-position:50% 30%;animation:assenta 2.2s var(--ease) both}
+@keyframes assenta{from{transform:scale(1.08);opacity:.4}to{transform:none;opacity:1}}
+.abertura::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(13,18,16,.55) 0%,rgba(13,18,16,0) 22%,rgba(13,18,16,.55) 44%,rgba(13,18,16,.9) 60%,rgba(13,18,16,.96) 80%,var(--fundo) 100%)}
+.abertura .wrap{padding-block:120px 44px}
+.abertura .rotulo{display:block;margin-bottom:16px}
+h1{font-size:clamp(2.6rem,11vw,5.6rem);max-width:13ch;text-shadow:0 2px 24px rgba(0,0,0,.45)}
+h1 b{font-weight:600}
+.chamada{margin-top:20px;max-width:40ch;font-size:clamp(1.0625rem,2.3vw,1.25rem);color:#DCD8CF}
+.chamada strong{color:var(--texto);font-weight:600}
+.abertura .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.ilustrativa{position:absolute;right:14px;top:84px;font-size:1rem;color:rgba(242,237,228,.7);background:rgba(13,18,16,.5);padding:4px 10px;border-radius:999px}
+.entra{opacity:0;transform:translateY(18px);animation:entra .9s var(--ease) forwards}
+.entra.d1{animation-delay:.15s}.entra.d2{animation-delay:.3s}.entra.d3{animation-delay:.45s}.entra.d4{animation-delay:.6s}
+@keyframes entra{to{opacity:1;transform:none}}
+
+/* Selo sem 10% */
+.selo{position:absolute;right:0;bottom:calc(100% + 18px);width:112px;height:112px;border-radius:50%;background:var(--salmao);color:#140A05;display:grid;place-items:center;text-align:center;font-family:var(--titulo);line-height:1;transform:rotate(-8deg)}
+.selo b{display:block;font-size:2.2rem;font-weight:600}
+.selo span span{display:block;font-family:var(--corpo);font-size:1rem;font-weight:700;line-height:1.1;margin-top:2px}
+.selo{animation:gira 1s .8s var(--ease) both}
+@keyframes gira{from{opacity:0;transform:rotate(-40deg) scale(.6)}to{opacity:1;transform:rotate(-8deg)}}
+
+/* Festivais */
+.festivais{padding-block:clamp(72px,11vw,140px)}
+.cab{display:grid;gap:14px;margin-bottom:40px}
+.cab h2{font-size:clamp(2.2rem,7vw,3.8rem)}
+.cab p{max-width:52ch;color:var(--texto-2)}
+.precos{display:grid;gap:16px}
+.preco-card{position:relative;background:var(--painel);border-radius:22px;padding:26px 22px 22px;display:flex;flex-direction:column;gap:14px;overflow:hidden}
+.preco-card .quando{color:var(--texto-2);font-size:1rem}
+.preco-card h3{font-size:1.65rem;font-weight:400}
+.preco-card h3 small{display:block;font-family:var(--corpo);font-size:1rem;color:var(--texto-3);letter-spacing:0;margin-top:6px;font-weight:400}
+.valores{display:grid;gap:10px}
+.valor{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.valor .num{font-family:var(--titulo);font-weight:200;font-size:3.4rem;line-height:1;font-variant-numeric:lining-nums tabular-nums;color:var(--texto)}
+.valor .num sup{font-size:.36em;font-weight:400;vertical-align:.95em;margin-right:4px;color:var(--texto-2)}
+.valor .num .cent{font-size:.42em;font-weight:400}
+.valor .dias{color:var(--texto-2);font-size:1rem;text-align:right}
+.preco-card .linha{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.preco-card .linha .btn{flex:1 1 auto;min-height:48px;padding:0 18px;font-size:1rem}
+.preco-card.destaque{background:linear-gradient(160deg,#23312A,var(--painel) 70%)}
+.preco-card.destaque::before{content:"";position:absolute;width:220px;height:220px;right:-70px;top:-90px;border-radius:50%;background:radial-gradient(circle,rgba(240,122,69,.22),transparent 70%);animation:pulsa 6s ease-in-out -2s infinite}
+@keyframes pulsa{50%{opacity:.45;transform:scale(.9)}}
+.etiqueta{align-self:flex-start;background:var(--salmao-suave);color:var(--salmao);font-weight:700;font-size:1rem;padding:6px 14px;border-radius:999px}
+.nota-10{margin-top:22px;color:var(--texto-2);font-size:1rem}
+
+/* Cardápio */
+.cardapio{padding-block:clamp(72px,11vw,140px);background:var(--fundo-2)}
+.abas{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -20px 32px;padding:4px 20px}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:none;min-height:48px;padding:0 20px;border-radius:999px;border:0;background:var(--painel);color:var(--texto-2);font-weight:700;font-size:1rem;cursor:pointer;transition:background-color .25s,color .25s}
+.aba[aria-selected="true"]{background:var(--texto);color:var(--fundo)}
+.aba:hover:not([aria-selected="true"]){color:var(--texto)}
+.painel-menu[hidden]{display:none}
+.painel-menu .resumo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;background:var(--painel);border-radius:18px;padding:18px 20px;margin-bottom:28px}
+.painel-menu .resumo p{color:var(--texto-2)}
+.painel-menu .resumo p strong{color:var(--texto);font-weight:600}
+.grupos{columns:2;column-gap:20px}
+.grupo{break-inside:avoid;padding:0 0 26px}
+.grupo h3{font-family:var(--titulo);font-weight:600;font-size:1rem;letter-spacing:.1em;text-transform:uppercase;color:var(--texto)}
+.grupo .qtd{display:block;margin-top:4px;font-family:var(--corpo);font-size:1rem;letter-spacing:0;text-transform:none;font-weight:600;color:var(--salmao)}
+.grupo ul{list-style:none;padding:0;margin-top:10px;display:grid;gap:2px}
+.grupo li{color:var(--texto-2);padding:3px 0;line-height:1.35}
+.painel-menu.mostra .grupo{animation:sobe .6s var(--ease) both}
+.painel-menu.mostra .grupo:nth-child(2){animation-delay:.05s}.painel-menu.mostra .grupo:nth-child(3){animation-delay:.1s}.painel-menu.mostra .grupo:nth-child(4){animation-delay:.15s}.painel-menu.mostra .grupo:nth-child(5){animation-delay:.2s}.painel-menu.mostra .grupo:nth-child(n+6){animation-delay:.25s}
+@keyframes sobe{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.aviso-menu{margin-top:8px;color:var(--texto-2);font-size:1rem}
+
+/* Delivery */
+.delivery{padding-block:clamp(72px,11vw,140px)}
+.delivery .grade{display:grid;gap:28px;align-items:center}
+.delivery figure{position:relative;border-radius:24px;overflow:hidden}
+.delivery figure img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform 1.2s var(--ease)}
+.delivery figure:hover img{transform:scale(1.04)}
+.delivery h2{font-size:clamp(2.2rem,7vw,3.6rem)}
+.delivery p{margin-top:16px;max-width:44ch;color:var(--texto-2)}
+.delivery .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+
+/* Fotos */
+.fotos{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,74vw);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 8px;scrollbar-width:none}
+.fotos::-webkit-scrollbar{display:none}
+.fotos figure{scroll-snap-align:center;border-radius:20px;overflow:hidden;background:var(--painel)}
+.fotos img{width:100%;height:100%;aspect-ratio:4/5;object-fit:cover}
+
+/* Onde */
+.onde{padding-block:clamp(72px,11vw,140px)}
+.onde .grade{display:grid;gap:22px}
+.bloco{background:var(--painel);border-radius:22px;padding:clamp(24px,5vw,44px)}
+.onde h2{font-size:clamp(2.2rem,7vw,3.6rem)}
+.onde address{font-style:normal;margin-top:18px;color:var(--texto-2);font-size:1.0625rem}
+.onde address strong{display:block;color:var(--texto);font-size:1.3rem;font-weight:600}
+.horas{list-style:none;padding:0;margin-top:20px;display:grid;gap:10px}
+.horas li{display:grid;gap:0}
+.horas li span:first-child{color:var(--texto);font-weight:600}
+.horas li span:last-child{color:var(--texto-2);font-variant-numeric:tabular-nums}
+.onde .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.contatos{display:grid;gap:12px}
+.contato{display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 18px;border-radius:16px;background:var(--painel-2);text-decoration:none;transition:background-color .25s}
+.contato:hover{background:#28352F}
+.contato small{display:block;color:var(--texto-2);font-size:1rem}
+.contato b{font-weight:600}
+.contato .i{width:22px;height:22px;color:var(--salmao)}
+.google{margin-top:6px;color:var(--texto-2);font-size:1rem}
+.google svg.i{vertical-align:-.2em;margin-right:6px}
+.google svg{fill:var(--ouro);stroke:var(--ouro)}
+.google a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+
+/* Final */
+.final{padding-block:clamp(56px,9vw,110px) clamp(80px,12vw,140px);text-align:center}
+.final h2{font-size:clamp(2.4rem,9vw,4.8rem);max-width:14ch;margin-inline:auto}
+.final p{margin:16px auto 0;max-width:38ch;color:var(--texto-2);font-size:1.125rem}
+.final .acoes{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
+
+footer{padding-block:32px 28px;color:var(--texto-2);font-size:1rem;background:var(--fundo-2)}
+footer .wrap{display:grid;gap:14px}
+footer .linhas{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer button{background:none;border:0;padding:12px 0;color:var(--texto-2);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-size:1rem;min-height:44px}
+footer a{color:var(--texto-2)}
+
+/* Barra fixa do celular */
+.barra-fixa{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:25;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;border-radius:22px;background:rgba(24,33,29,.9);backdrop-filter:blur(14px);box-shadow:0 20px 40px -18px rgba(0,0,0,.8);transform:translateY(150%);transition:transform .5s var(--ease)}
+.barra-fixa.ve{transform:none}
+.barra-fixa .btn{min-height:52px;padding:0 12px;font-size:1rem}
+
+/* Janelas */
+dialog{margin:auto;border:0;padding:0;border-radius:24px;width:min(540px,100% - 20px);max-height:calc(100dvh - 20px);background:var(--fundo-2);color:var(--texto);box-shadow:0 40px 80px -30px rgba(0,0,0,.8)}
+dialog::backdrop{background:rgba(5,8,7,.7);backdrop-filter:blur(4px)}
+dialog[open]{animation:abre .4s var(--ease)}
+@keyframes abre{from{opacity:0;transform:translateY(24px) scale(.98)}to{opacity:1;transform:none}}
+.janela{padding:26px 22px 22px;display:flex;flex-direction:column;gap:16px}
+.janela header{display:flex;justify-content:space-between;align-items:start;gap:12px}
+.janela h2{font-size:1.9rem}
+.janela p{color:var(--texto-2);font-size:1rem}
+.fechar{width:44px;height:44px;border-radius:50%;border:0;background:var(--painel-2);cursor:pointer;display:grid;place-items:center;flex:none}
+.campo{display:grid;gap:6px}
+.campo label,.campo legend{font-weight:700;font-size:1rem}
+.campo input,.campo select{font:1rem var(--corpo);color:var(--texto);background:var(--painel);border:1px solid #34423B;border-radius:12px;padding:0 14px;min-height:50px;width:100%;color-scheme:dark}
+.campo input:focus,.campo select:focus{border-color:var(--salmao);outline:0}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.erro{color:#FF9C7A;font-size:1rem;min-height:1.2em}
+.privacidade h3{font-family:var(--titulo);font-weight:600;font-size:1.05rem;letter-spacing:.08em;text-transform:uppercase;margin-top:6px}
+.privacidade ul{padding-left:20px;color:var(--texto-2);font-size:1rem;display:grid;gap:6px}
+
+@media (min-width:560px){
+  .precos{grid-template-columns:1fr 1fr}
+  .grupos{column-gap:40px}
+  .fotos{grid-auto-columns:minmax(260px,46vw)}
+}
+@media (min-width:900px){
+  body{padding-bottom:0}
+  .barra-fixa{display:none}
+  .menu{display:flex}
+  .marca{width:150px}
+  .topo .zap span{display:inline}
+  .abertura{align-items:center}
+  .abertura .wrap{padding-block:140px 120px}
+  .abertura picture img{object-position:center}
+  .abertura::after{background:linear-gradient(90deg,rgba(13,18,16,.92) 0%,rgba(13,18,16,.7) 34%,rgba(13,18,16,0) 62%),linear-gradient(180deg,rgba(13,18,16,.5) 0%,transparent 22%,transparent 78%,var(--fundo) 100%)}
+  h1{font-size:clamp(3.6rem,6vw,5.6rem)}
+  .selo{position:static;margin-top:36px;width:118px;height:118px}
+  .ilustrativa{top:auto;bottom:18px;right:20px}
+  .cab{grid-template-columns:1fr 1fr;align-items:end;gap:40px}
+  .grupos{columns:3}
+  .delivery .grade{grid-template-columns:1.1fr .9fr;gap:72px}
+  .fotos{grid-auto-flow:initial;grid-template-columns:1fr 1fr;overflow:visible;width:min(1180px,100% - 40px);margin-inline:auto;padding:0}
+  .fotos img{aspect-ratio:4/3.4}
+  .onde .grade{grid-template-columns:1.25fr 1fr;align-items:stretch}
+  footer .wrap{grid-template-columns:1fr auto;align-items:center}
+}
+@media (pointer:coarse){.menu a,.aba,.btn{min-height:48px}}
+body.pausa *,body.pausa *::before,body.pausa *::after{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .entra{opacity:1;transform:none}
+  .selo{transform:rotate(-8deg)}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<a class="pular" href="#principal">Pular para o conteúdo</a>
+<div class="ambiente" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+  <symbol id="i-moto" viewBox="0 0 24 24"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6h3l3 7.5M9 17.5h5.5L12 10H6.5"/><path d="M12 10l3-4"/></symbol>
+  <symbol id="i-mesa" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-pino" viewBox="0 0 24 24"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-fone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-face" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+  <symbol id="i-estrela" viewBox="0 0 24 24"><path d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2.1 2.1 0 0 0 1.6 1.2l5.2.7a.5.5 0 0 1 .3.9l-3.7 3.7a2.1 2.1 0 0 0-.6 1.8l.9 5.2a.5.5 0 0 1-.8.5l-4.6-2.4a2.1 2.1 0 0 0-2 0L6.4 21a.5.5 0 0 1-.8-.5l.9-5.2a2.1 2.1 0 0 0-.6-1.8L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.7a2.1 2.1 0 0 0 1.6-1.2z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+</svg>
+
+<header class="topo" id="topo">
+  <div class="wrap">
+    <a class="marca" href="#principal" aria-label="Okare Sushi Prime, voltar ao início"><img src="img/logo-okare.webp" width="435" height="95" alt="Okare Sushi Prime"></a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#festivais">Festivais</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#delivery">Delivery</a>
+      <a href="#onde">Onde fica</a>
+    </nav>
+    <a class="btn btn-vidro zap" href="https://wa.me/5516992546087" data-ev="whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp (16) 99254-6087"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg><span>(16) 99254-6087</span></a>
+  </div>
+</header>
+
+<main id="principal" tabindex="-1">
+  <section class="abertura" aria-labelledby="t-abertura">
+    <picture>
+      <source media="(max-width:899px)" srcset="img/hero-m-480.webp 480w, img/hero-m-600.webp 600w" sizes="100vw" width="600" height="756">
+      <img src="img/hero-1200.webp" srcset="img/hero-640.webp 640w, img/hero-1200.webp 1200w, img/hero-1344.webp 1344w" sizes="100vw" width="1344" height="756" fetchpriority="high" alt="Joes de salmão flambados com cebolinha e niguiris com ovas pretas numa travessa escura">
+    </picture>
+    <span class="ilustrativa">Imagem ilustrativa</span>
+    <div class="wrap">
+      <div style="position:relative">
+        <span class="rotulo entra">Sushi prime · Jardim Sumaré</span>
+        <h1 id="t-abertura" class="entra d1">Festival japonês <b>sem os 10%</b> na conta</h1>
+        <p class="chamada entra d2">Almoço a partir de <strong>R$ 54,90</strong> por pessoa e jantar para dois a partir de <strong>R$ 180</strong>. Sashimi, joes, temaki e hots servidos na mesa, ou pelo delivery, em casa.</p>
+        <div class="acoes entra d3">
+          <button class="btn btn-salmao" type="button" data-reservar><svg class="i" aria-hidden="true"><use href="#i-mesa"/></svg>Reservar mesa</button>
+          <a class="btn btn-vidro" href="https://www.bigdim.com.br/wapp/okaresushi/store/#/delivery/loja/okaresushi" data-ev="delivery" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-moto"/></svg>Pedir delivery</a>
+        </div>
+        <p class="selo entra d4" aria-label="Não cobramos os 10% de serviço"><span aria-hidden="true"><b>0%</b><span>de serviço</span></span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="festivais" id="festivais" aria-labelledby="t-festivais">
+    <div class="wrap">
+      <div class="cab">
+        <div>
+          <span class="rotulo">Almoço e jantar</span>
+          <h2 id="t-festivais">Escolha o seu e reserve a mesa</h2>
+        </div>
+        <p>Preço fechado, com tudo servido na mesa. O valor muda conforme o dia da semana, e a casa não cobra os 10% de serviço.</p>
+      </div>
+      <div class="precos">
+        <article class="preco-card">
+          <span class="quando">Almoço · segunda a sábado</span>
+          <h3>Executivo<small>Individual</small></h3>
+          <div class="valores">
+            <div class="valor"><span class="num"><sup>R$</sup>54<span class="cent">,90</span></span><span class="dias">por pessoa</span></div>
+          </div>
+          <div class="linha">
+            <button class="btn btn-salmao" type="button" data-reservar="Almoço Executivo">Reservar</button>
+            <button class="btn btn-escuro" type="button" data-ver="executivo">Ver o que vem</button>
+          </div>
+        </article>
+        <article class="preco-card">
+          <span class="quando">Almoço · segunda a sábado</span>
+          <h3>Festival Almoço<small>Individual</small></h3>
+          <div class="valores">
+            <div class="valor"><span class="num"><sup>R$</sup>64<span class="cent">,90</span></span><span class="dias">por pessoa</span></div>
+          </div>
+          <div class="linha">
+            <button class="btn btn-salmao" type="button" data-reservar="Festival Almoço">Reservar</button>
+            <button class="btn btn-escuro" type="button" data-ver="almoco">Ver o que vem</button>
+          </div>
+        </article>
+        <article class="preco-card">
+          <span class="quando">Jantar · para o casal</span>
+          <h3>Festival Jantar<small>Para duas pessoas</small></h3>
+          <div class="valores">
+            <div class="valor"><span class="num"><sup>R$</sup>180</span><span class="dias">segunda a quarta</span></div>
+            <div class="valor"><span class="num"><sup>R$</sup>190</span><span class="dias">quinta a domingo</span></div>
+          </div>
+          <div class="linha">
+            <button class="btn btn-salmao" type="button" data-reservar="Festival Jantar">Reservar</button>
+            <button class="btn btn-escuro" type="button" data-ver="jantar">Ver o que vem</button>
+          </div>
+        </article>
+        <article class="preco-card destaque">
+          <span class="etiqueta">O mais completo</span>
+          <span class="quando">Jantar · para o casal</span>
+          <h3>Festival Jantar Completo<small>Para duas pessoas</small></h3>
+          <div class="valores">
+            <div class="valor"><span class="num"><sup>R$</sup>200</span><span class="dias">segunda a quarta</span></div>
+            <div class="valor"><span class="num"><sup>R$</sup>220</span><span class="dias">quinta a domingo</span></div>
+          </div>
+          <div class="linha">
+            <button class="btn btn-salmao" type="button" data-reservar="Festival Jantar Completo">Reservar</button>
+            <button class="btn btn-escuro" type="button" data-ver="completo">Ver o que vem</button>
+          </div>
+        </article>
+      </div>
+      <p class="nota-10">Valores divulgados pela casa. Confirme o valor do dia pelo WhatsApp.</p>
+    </div>
+  </section>
+
+  <section class="cardapio" id="cardapio" aria-labelledby="t-cardapio">
+    <div class="wrap">
+      <div class="cab">
+        <div>
+          <span class="rotulo">Cardápio</span>
+          <h2 id="t-cardapio">O que chega na mesa</h2>
+        </div>
+        <p>Em cada festival você escolhe entre as opções abaixo. Onde aparece a quantidade, ela vale por pessoa.</p>
+      </div>
+
+      <div class="abas" role="tablist" aria-label="Festivais">
+        <button class="aba" role="tab" id="aba-jantar" aria-controls="p-jantar" aria-selected="true">Festival Jantar</button>
+        <button class="aba" role="tab" id="aba-completo" aria-controls="p-completo" aria-selected="false" tabindex="-1">Jantar Completo</button>
+        <button class="aba" role="tab" id="aba-almoco" aria-controls="p-almoco" aria-selected="false" tabindex="-1">Festival Almoço</button>
+        <button class="aba" role="tab" id="aba-executivo" aria-controls="p-executivo" aria-selected="false" tabindex="-1">Executivo</button>
+      </div>
+
+      <div class="painel-menu" id="p-executivo" role="tabpanel" aria-labelledby="aba-executivo" hidden>
+        <div class="resumo"><p><strong>Almoço Executivo · R$ 54,90 por pessoa.</strong> Segunda a sábado.</p><button class="btn btn-salmao" type="button" data-reservar="Almoço Executivo">Reservar este</button></div>
+        <div class="grupos">
+          <div class="grupo"><h3>Entradas<span class="qtd">1 por pessoa</span></h3><ul><li>Sunomono</li><li>Ceviche</li></ul></div>
+          <div class="grupo"><h3>Sashimi<span class="qtd">5 fatias por pessoa</span></h3><ul><li>Salmão · Salmão especial</li><li>Atum · Atum especial</li><li>Peixe branco</li></ul></div>
+          <div class="grupo"><h3>Sushis especiais</h3><ul><li>Acelgamaki</li><li>Hot especial</li><li>Uramaki shimeji</li><li>Uramaki skin com chips de batata-doce</li></ul></div>
+          <div class="grupo"><h3>Hossomaki</h3><ul><li>Sakemaki</li><li>Kanimaki</li><li>Kappamaki</li><li>Doritos</li></ul></div>
+          <div class="grupo"><h3>Temaki<span class="qtd">1 por pessoa</span></h3><ul><li>Salmão</li><li>Salmão com cream cheese</li><li>Salmão grelhado</li><li>Shimeji</li></ul></div>
+          <div class="grupo"><h3>Hots</h3><ul><li>Hot salmão com arroz</li><li>Hot couve</li><li>Hot alho-poró</li><li>Fry cheese</li><li>Temaki frito</li></ul></div>
+        </div>
+      </div>
+
+      <div class="painel-menu" id="p-almoco" role="tabpanel" aria-labelledby="aba-almoco" hidden>
+        <div class="resumo"><p><strong>Festival Almoço · R$ 64,90 por pessoa.</strong> Segunda a sábado.</p><button class="btn btn-salmao" type="button" data-reservar="Festival Almoço">Reservar este</button></div>
+        <div class="grupos">
+          <div class="grupo"><h3>Entradas<span class="qtd">1 por pessoa</span></h3><ul><li>Sunomono</li><li>Ceviche</li><li>Carpaccio</li></ul></div>
+          <div class="grupo"><h3>Sashimi<span class="qtd">10 fatias por pessoa</span></h3><ul><li>Salmão · Salmão especial</li><li>Atum · Atum especial</li><li>Peixe branco</li></ul></div>
+          <div class="grupo"><h3>Joes<span class="qtd">8 por pessoa</span></h3><ul><li>Joe salmão</li><li>Joe amora</li><li>Joe shimeji</li><li>Joe alho-poró</li><li>Joe couve</li></ul></div>
+          <div class="grupo"><h3>Temaki<span class="qtd">1 por pessoa</span></h3><ul><li>Salmão</li><li>Salmão com cream cheese</li><li>Salmão grelhado</li><li>Shimeji</li></ul></div>
+          <div class="grupo"><h3>Hots</h3><ul><li>Hot salmão com arroz</li><li>Hot couve</li><li>Hot alho-poró</li><li>Fry cheese</li><li>Temaki frito</li></ul></div>
+          <div class="grupo"><h3>Pratos quentes</h3><ul><li>Shimeji</li><li>Guioza</li><li>Gohan</li><li>Yakissoba de frango</li><li>Harumaki de frango</li><li>Harumaki de queijo</li><li>Teppan de Saint Peter ou salmão</li></ul></div>
+          <div class="grupo"><h3>Sobremesas</h3><ul><li>Hot banana</li><li>Joe goiabada</li></ul></div>
+        </div>
+      </div>
+
+      <div class="painel-menu" id="p-jantar" role="tabpanel" aria-labelledby="aba-jantar">
+        <div class="resumo"><p><strong>Festival Jantar · para duas pessoas.</strong> R$ 180 de segunda a quarta, R$ 190 de quinta a domingo.</p><button class="btn btn-salmao" type="button" data-reservar="Festival Jantar">Reservar este</button></div>
+        <div class="grupos">
+          <div class="grupo"><h3>Entradas<span class="qtd">1 por pessoa</span></h3><ul><li>Sunomono · Ceviche</li><li>Carpaccio de salmão</li><li>Carpaccio de tentáculos de lula</li></ul></div>
+          <div class="grupo"><h3>Sashimi<span class="qtd">20 fatias por pessoa</span></h3><ul><li>Salmão · Atum</li><li>Peixe-prego</li><li>Tilápia</li><li>Tentáculos de lula</li></ul></div>
+          <div class="grupo"><h3>Niguiri</h3><ul><li>Salmão</li><li>Salmão flambado</li><li>Peixe branco</li></ul></div>
+          <div class="grupo"><h3>Joes<span class="qtd">8 por pessoa</span></h3><ul><li>Camarão</li><li>Lichia</li><li>Salmão roll chili</li><li>Polvo</li><li>Salmão</li><li>Shimeji</li><li>Amora</li><li>Alho-poró</li><li>Joe flambado com maracujá</li></ul></div>
+          <div class="grupo"><h3>Sushis</h3><ul><li>Baterá com cheese mel</li><li>Uramaki chili</li><li>Uramaki shake especial</li><li>Uramaki skin · Uramaki ovas</li><li>Sakemaki · Kanimaki</li></ul></div>
+          <div class="grupo"><h3>Opções vegetarianas</h3><ul><li>Tomato roll</li><li>Shimeji</li><li>Acelga</li><li>Kappamaki</li><li>Hot</li></ul></div>
+          <div class="grupo"><h3>Temaki</h3><ul><li>Salmão</li><li>Salmão com cream cheese</li><li>Salmão grelhado</li><li>Shimeji</li><li>Frito</li></ul></div>
+          <div class="grupo"><h3>Teppan</h3><ul><li>Salmão</li><li>Salmão com molho de maracujá</li><li>Tilápia</li></ul></div>
+          <div class="grupo"><h3>Pratos quentes</h3><ul><li>Shimeji</li><li>Guioza</li><li>Gohan</li><li>Yakissoba de frango</li><li>Harumaki de frango</li><li>Harumaki de queijo</li><li>Teppan de Saint Peter ou salmão</li></ul></div>
+          <div class="grupo"><h3>Hots</h3><ul><li>Hot salmão com arroz</li><li>Hot couve</li><li>Hot alho-poró</li><li>Fry cheese</li><li>Temaki frito</li></ul></div>
+          <div class="grupo"><h3>Sobremesas</h3><ul><li>Hot banana</li><li>Joe goiabada</li></ul></div>
+        </div>
+      </div>
+
+      <div class="painel-menu" id="p-completo" role="tabpanel" aria-labelledby="aba-completo" hidden>
+        <div class="resumo"><p><strong>Festival Jantar Completo · para duas pessoas.</strong> R$ 200 de segunda a quarta, R$ 220 de quinta a domingo.</p><button class="btn btn-salmao" type="button" data-reservar="Festival Jantar Completo">Reservar este</button></div>
+        <div class="grupos">
+          <div class="grupo"><h3>Entradas</h3><ul><li>Sunomono · Ceviche</li><li>1 carpaccio de salmão por pessoa</li><li>1 carpaccio de tentáculos de lula por pessoa</li></ul></div>
+          <div class="grupo"><h3>Sashimi<span class="qtd">20 fatias por pessoa</span></h3><ul><li>Salmão · Atum</li><li>Peixe-prego · Tilápia</li><li>Tentáculos de lula</li></ul></div>
+          <div class="grupo"><h3>Niguiri<span class="qtd">1 por pessoa</span></h3><ul><li>Salmão</li><li>Salmão flambado</li><li>Peixe branco</li></ul></div>
+          <div class="grupo"><h3>Sushis</h3><ul><li>Baterá com cheese mel</li><li>Uramaki chili</li><li>Uramaki shake especial</li><li>Uramaki skin · Uramaki ovas</li><li>Sakemaki · Kanimaki</li></ul></div>
+          <div class="grupo"><h3>Opções vegetarianas</h3><ul><li>Tomato roll · Shimeji</li><li>Acelga · Kappamaki</li><li>Hot</li></ul></div>
+          <div class="grupo"><h3>Sobremesas</h3><ul><li>Sorvete de creme com Oreo empanado e frito</li><li>Joe goiabada com chantilly</li><li>Hot banana</li><li>Harumaki de Nutella</li></ul></div>
+        </div>
+      </div>
+      <p class="aviso-menu">Cardápio conforme divulgado pela casa. As opções podem variar no dia; o garçom confirma na mesa.</p>
+    </div>
+  </section>
+
+  <section class="delivery" id="delivery" aria-labelledby="t-delivery">
+    <div class="wrap grade">
+      <figure><img src="img/combinado-590.webp" width="590" height="318" loading="lazy" decoding="async" alt="Combinado do Okare com sashimi de salmão, hossomaki, niguiris e pepino em leque"></figure>
+      <div>
+        <span class="rotulo">Delivery</span>
+        <h2 id="t-delivery">Prefere em casa? O Okare leva até você</h2>
+        <p>O cardápio de delivery fica na loja on-line da casa: você escolhe, paga e acompanha o pedido por lá. Se tiver dúvida sobre a entrega no seu bairro, é só chamar no WhatsApp.</p>
+        <div class="acoes">
+          <a class="btn btn-salmao" href="https://www.bigdim.com.br/wapp/okaresushi/store/#/delivery/loja/okaresushi" data-ev="delivery" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-moto"/></svg>Abrir o cardápio de delivery</a>
+          <a class="btn btn-escuro" href="https://wa.me/5516992546087?text=Ol%C3%A1%2C%20Okare!%20Voc%C3%AAs%20entregam%20no%20meu%20bairro%3F" data-ev="whatsapp" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg>Perguntar no WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Fotos do Okare">
+    <div class="fotos">
+      <figure><img src="img/joes-640.webp" srcset="img/joes-640.webp 640w, img/joes-800.webp 801w" sizes="(min-width:900px) 580px, 74vw" width="801" height="1125" loading="lazy" decoding="async" alt="Joes de salmão flambados com cebolinha numa travessa escura"></figure>
+      <figure><img src="img/niguiri-570.webp" width="572" height="495" loading="lazy" decoding="async" alt="Niguiris de salmão com maionese e ovas pretas sobre prato azul com alecrim"></figure>
+    </div>
+  </section>
+
+  <section class="onde" id="onde" aria-labelledby="t-onde">
+    <div class="wrap grade">
+      <div class="bloco">
+        <span class="rotulo">Onde fica</span>
+        <h2 id="t-onde">No Jardim Sumaré</h2>
+        <address><strong>R. Altino Arantes, 1980</strong>Jardim Sumaré, Ribeirão Preto, SP, 14020-200</address>
+        <ul class="horas" aria-label="Horário de funcionamento">
+          <li><span>Almoço</span><span>segunda a sábado, das 11h às 14h</span></li>
+          <li><span>Jantar</span><span>segunda a sábado, das 18h às 23h</span></li>
+          <li><span>Domingo</span><span>confirme pelo WhatsApp</span></li>
+        </ul>
+        <div class="acoes">
+          <a class="btn btn-salmao" href="https://www.google.com/maps/place/Okare+Sushi+Prime/@-21.1916141,-47.8038023,17z/data=!3m1!4b1!4m6!3m5!1s0x94b9bf04acd5a8a9:0xa0c63dc7299bf75c!8m2!3d-21.1916141!4d-47.8038023" data-ev="rota" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-pino"/></svg>Como chegar</a>
+          <button class="btn btn-escuro" type="button" data-reservar><svg class="i" aria-hidden="true"><use href="#i-mesa"/></svg>Reservar mesa</button>
+        </div>
+      </div>
+      <div class="bloco contatos">
+        <a class="contato" href="https://wa.me/5516992546087" data-ev="whatsapp" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg><span><small>WhatsApp</small><b>(16) 99254-6087</b></span></a>
+        <a class="contato" href="tel:+5516991994948" data-ev="telefone"><svg class="i" aria-hidden="true"><use href="#i-fone"/></svg><span><small>Telefone</small><b>(16) 99199-4948</b></span></a>
+        <a class="contato" href="https://www.instagram.com/okaresushiprime/" data-ev="instagram" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-insta"/></svg><span><small>Instagram</small><b>@okaresushiprime</b></span></a>
+        <a class="contato" href="https://www.facebook.com/people/Okare-Sushi-Prime/61556962414889/" data-ev="facebook" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-face"/></svg><span><small>Facebook</small><b>Okare Sushi Prime</b></span></a>
+        <p class="google"><svg class="i" aria-hidden="true"><use href="#i-estrela"/></svg>4,3 no Google, com 279 avaliações (dezembro de 2026). <a href="https://www.google.com/maps/place/data=!4m3!3m2!1s0x94b9bf04acd5a8a9:0xa0c63dc7299bf75c!12e1" data-ev="avaliar" target="_blank" rel="noopener">Deixe a sua</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="final" aria-labelledby="t-final">
+    <div class="wrap">
+      <h2 id="t-final">Hoje tem festival no Okare?</h2>
+      <p>Reserve a mesa em um minuto ou peça o delivery agora.</p>
+      <div class="acoes">
+        <button class="btn btn-salmao" type="button" data-reservar><svg class="i" aria-hidden="true"><use href="#i-mesa"/></svg>Reservar mesa</button>
+        <a class="btn btn-escuro" href="https://www.bigdim.com.br/wapp/okaresushi/store/#/delivery/loja/okaresushi" data-ev="delivery" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-moto"/></svg>Pedir delivery</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="linhas">
+      <span>Okare Sushi Prime · R. Altino Arantes, 1980, Jardim Sumaré, Ribeirão Preto, SP</span>
+      <span>CNPJ: [José, preencher]</span>
+      <span>Site de demonstração feito pela Lince Digital</span>
+    </div>
+    <button type="button" id="abre-privacidade">Privacidade</button>
+  </div>
+</footer>
+
+<nav class="barra-fixa" id="barra-fixa" aria-label="Ações rápidas">
+  <button class="btn btn-salmao" type="button" data-reservar><svg class="i" aria-hidden="true"><use href="#i-mesa"/></svg>Reservar</button>
+  <a class="btn btn-escuro" href="https://www.bigdim.com.br/wapp/okaresushi/store/#/delivery/loja/okaresushi" data-ev="delivery" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-moto"/></svg>Delivery</a>
+</nav>
+
+<dialog id="reserva" aria-labelledby="t-reserva">
+  <form class="janela" id="form-reserva" novalidate>
+    <header><h2 id="t-reserva">Reservar mesa</h2><button class="fechar" type="button" data-fecha aria-label="Fechar"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></header>
+    <p>A reserva abre no WhatsApp do Okare já escrita. A casa confirma a mesa por lá.</p>
+    <div class="campo"><label for="r-festival">Festival</label>
+      <select id="r-festival" name="festival">
+        <option>Festival Jantar</option>
+        <option>Festival Jantar Completo</option>
+        <option>Festival Almoço</option>
+        <option>Almoço Executivo</option>
+        <option>Ainda vou decidir</option>
+      </select>
+    </div>
+    <div class="duas">
+      <div class="campo"><label for="r-data">Dia</label><input id="r-data" name="data" type="date" required></div>
+      <div class="campo"><label for="r-hora">Horário</label><input id="r-hora" name="hora" type="time" step="900" required></div>
+    </div>
+    <div class="duas">
+      <div class="campo"><label for="r-pessoas">Pessoas</label><input id="r-pessoas" name="pessoas" type="number" inputmode="numeric" min="1" max="40" value="2" required></div>
+      <div class="campo"><label for="r-nome">Seu nome</label><input id="r-nome" name="nome" autocomplete="given-name" required></div>
+    </div>
+    <p class="erro" id="r-erro" role="alert"></p>
+    <button class="btn btn-salmao" type="submit"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg>Enviar reserva no WhatsApp</button>
+  </form>
+</dialog>
+
+<dialog id="privacidade" aria-labelledby="t-priv">
+  <div class="janela privacidade">
+    <header><h2 id="t-priv">Privacidade</h2><button class="fechar" type="button" data-fecha aria-label="Fechar"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button></header>
+    <p>Este site não usa cookies, não tem anúncios e não guarda os seus dados.</p>
+    <h3>O que acontece com o que você digita</h3>
+    <ul>
+      <li>O nome, o dia, o horário e o número de pessoas da reserva só servem para montar a mensagem que abre no WhatsApp do Okare. Nada é salvo neste site.</li>
+      <li>A conversa no WhatsApp segue as regras do próprio WhatsApp. O delivery é feito na loja on-line da casa (Bigdim), com a política dela.</li>
+      <li>Contamos visitas e cliques nos botões de forma anônima, sem cookies e sem identificar quem visita.</li>
+    </ul>
+    <h3>Fale com o Okare</h3>
+    <ul>
+      <li>Para qualquer pedido sobre seus dados: WhatsApp (16) 99254-6087.</li>
+      <li>Okare Sushi Prime, R. Altino Arantes, 1980, Jardim Sumaré, Ribeirão Preto, SP. CNPJ: [José, preencher].</li>
+    </ul>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var NUM = '5516992546087', SLUG = 'okare-sushi-prime';
+  var ev = function(e){ if (/github\.io$|\.com\.br$/.test(location.hostname)) { var i = new Image(); i.src = 'https://n8n-felc.srv2128402.hstgr.cloud/webhook/lince-sites-evento?s=' + SLUG + '&e=' + e + '&t=' + Date.now(); } };
+  ev('visita');
+  document.querySelectorAll('[data-ev]').forEach(function(a){ a.addEventListener('click', function(){ ev(a.dataset.ev); }); });
+
+  // Topo e barra fixa
+  var topo = document.getElementById('topo'), barra = document.getElementById('barra-fixa'), ultimo = -1;
+  function rolagem(){
+    var y = window.scrollY, s = y > 40, b = y > window.innerHeight * 0.55;
+    var estado = (s ? 1 : 0) + (b ? 2 : 0);
+    if (estado === ultimo) return; ultimo = estado;
+    topo.classList.toggle('rolou', s);
+    barra.classList.toggle('ve', b);
+  }
+  window.addEventListener('scroll', rolagem, { passive: true }); rolagem();
+
+  // Abas do cardápio
+  var abas = Array.prototype.slice.call(document.querySelectorAll('.aba'));
+  function mostra(id, foco){
+    abas.forEach(function(a){
+      var ativa = a.id === 'aba-' + id;
+      a.setAttribute('aria-selected', ativa); a.tabIndex = ativa ? 0 : -1;
+      var p = document.getElementById(a.getAttribute('aria-controls'));
+      p.hidden = !ativa; p.classList.toggle('mostra', ativa);
+      if (ativa && foco) a.focus();
+      if (ativa) a.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    });
+  }
+  abas.forEach(function(a, i){
+    a.addEventListener('click', function(){ mostra(a.id.slice(4)); });
+    a.addEventListener('keydown', function(e){
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!d) return; e.preventDefault();
+      mostra(abas[(i + d + abas.length) % abas.length].id.slice(4), true);
+    });
+  });
+  document.querySelectorAll('[data-ver]').forEach(function(b){
+    b.addEventListener('click', function(){ mostra(b.dataset.ver); document.getElementById('cardapio').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
+  });
+
+  // Janelas
+  var reserva = document.getElementById('reserva'), priv = document.getElementById('privacidade'), form = document.getElementById('form-reserva'), erro = document.getElementById('r-erro');
+  [reserva, priv].forEach(function(d){
+    d.addEventListener('click', function(e){ if (e.target === d) d.close(); });
+    d.querySelector('[data-fecha]').addEventListener('click', function(){ d.close(); });
+  });
+  document.getElementById('abre-privacidade').addEventListener('click', function(){ priv.showModal(); });
+  var hoje = new Date(); hoje.setMinutes(hoje.getMinutes() - hoje.getTimezoneOffset());
+  form.data.min = hoje.toISOString().slice(0, 10);
+  document.querySelectorAll('[data-reservar]').forEach(function(b){
+    b.addEventListener('click', function(){
+      if (b.dataset.reservar) form.festival.value = b.dataset.reservar;
+      if (!form.data.value) form.data.value = form.data.min;
+      if (!form.hora.value) form.hora.value = /Almoço|Executivo/.test(form.festival.value) ? '12:00' : '20:00';
+      erro.textContent = '';
+      ev('abre-reserva');
+      reserva.showModal();
+    });
+  });
+  form.festival.addEventListener('change', function(){ form.hora.value = /Almoço|Executivo/.test(form.festival.value) ? '12:00' : '20:00'; });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var falta = !form.data.value ? form.data : !form.hora.value ? form.hora : !(form.pessoas.value > 0) ? form.pessoas : !form.nome.value.trim() ? form.nome : null;
+    if (falta) { erro.textContent = 'Preencha o campo “' + form.querySelector('label[for="' + falta.id + '"]').textContent + '” para continuar.'; falta.focus(); return; }
+    var p = form.data.value.split('-'), dia = p[2] + '/' + p[1];
+    var n = form.pessoas.value, t = 'Olá, Okare! Quero reservar uma mesa pelo site:\n\n' +
+      'Festival: ' + form.festival.value + '\nDia: ' + dia + ', às ' + form.hora.value + '\nPessoas: ' + n + '\nNome: ' + form.nome.value.trim();
+    ev('reserva');
+    window.open('https://wa.me/' + NUM + '?text=' + encodeURIComponent(t), '_blank', 'noopener');
+    reserva.close();
+  });
+
+  // Pausa animações com a aba escondida
+  document.addEventListener('visibilitychange', function(){ document.body.classList.toggle('pausa', document.hidden); });
+})();
+</script>
+</body>
+</html>

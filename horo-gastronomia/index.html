@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Horo Gastronomia Japonesa | Rodízio e delivery em Ribeirão Preto</title>
+<meta name="description" content="Rodízio servido à mesa, combinados, joes, hot rolls e teppans na Av. Antônio Diederichsen, 911, em Ribeirão Preto. Peça pelo delivery da casa ou ligue (16) 3771-5411.">
+<meta name="theme-color" content="#141517">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23141517'/%3E%3Crect x='7' y='11' width='18' height='10' rx='3' fill='%23D19A7C'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/salmao58-640.webp" imagesrcset="img/salmao58-640.webp 640w, img/salmao58-700.webp 700w" imagesizes="(min-width:900px) 42vw, 88vw" fetchpriority="high">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+@font-face{font-family:"Unbounded";src:url(fonts/unbounded.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Figtree";src:url(fonts/figtree.woff2) format("woff2");font-weight:300 800;font-display:swap}
+:root{
+  --carvao:#141517;--ardosia:#1C1E21;--ardosia-2:#25282C;--ardosia-3:#30343A;
+  --papel:#EFE8DF;--cinza:#ABA49C;--cobre:#D19A7C;--cobre-claro:#E4B194;--cobre-escuro:#1C1210;
+  --display:"Unbounded","Arial Black",system-ui,sans-serif;--texto:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--ease-2:cubic-bezier(.65,0,.35,1)
+}
+*{box-sizing:border-box;margin:0}
+html{overflow-x:hidden;overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:84px;background:var(--carvao)}
+body{overflow-x:hidden;overflow-x:clip;background:var(--carvao);color:var(--papel);font:400 1.0625rem/1.6 var(--texto);-webkit-font-smoothing:antialiased;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+::selection{background:var(--cobre);color:var(--cobre-escuro)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cobre);outline-offset:3px;border-radius:10px}
+.pular{position:absolute;left:12px;top:-60px;z-index:60;background:var(--cobre);color:var(--cobre-escuro);padding:12px 18px;border-radius:12px;font-weight:700;text-decoration:none}
+.pular:focus{top:12px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
+p{text-wrap:pretty}
+svg.i{width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.rotulo{display:inline-flex;align-items:center;gap:10px;font:600 1rem/1.25 var(--texto);letter-spacing:.1em;text-transform:uppercase;color:var(--cobre)}
+.rotulo::before{content:"";width:18px;height:10px;border-radius:3px;background:currentColor;flex:none}
+
+/* Fundo vivo */
+.ambiente{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.ambiente::before{content:"";position:absolute;width:80vmax;height:80vmax;left:-20vmax;top:-30vmax;border-radius:50%;background:radial-gradient(circle,rgba(209,154,124,.10),rgba(209,154,124,0) 62%);animation:deriva 70s var(--ease-2) infinite alternate;animation-delay:-20s}
+@keyframes deriva{to{transform:translate(55vw,60vh)}}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:0;border-radius:16px;font:700 1.0625rem/1.1 var(--texto);text-decoration:none;cursor:pointer;transition:transform .25s var(--ease),background-color .25s,color .25s,box-shadow .25s}
+.btn:active{transform:scale(.97)}
+.btn-cobre{background:var(--cobre);color:var(--cobre-escuro);box-shadow:0 14px 34px -16px rgba(209,154,124,.75)}
+.btn-cobre:hover{background:var(--cobre-claro)}
+.btn-ardosia{background:var(--ardosia-2);color:var(--papel)}
+.btn-ardosia:hover{background:var(--ardosia-3)}
+
+/* Topo */
+.topo{position:sticky;top:0;z-index:30;background:rgba(20,21,23,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.marca{display:inline-flex;align-items:center;gap:3px;font:400 1.375rem/1 var(--display);letter-spacing:.12em;text-decoration:none;color:var(--papel);min-height:44px}
+.marca .o{display:inline-block;width:1.35em;height:.74em;border-radius:.2em;background:var(--cobre);margin-left:.1em}
+.marca small{font:600 .6875rem/1.25 var(--texto);letter-spacing:.16em;text-transform:uppercase;color:var(--cinza);margin-left:14px}
+.topo nav{display:none;gap:28px}
+.topo nav a{text-decoration:none;color:var(--cinza);font-weight:600;transition:color .2s;padding-block:12px}
+.topo nav a:hover{color:var(--papel)}
+.topo .btn{display:none;min-height:46px;padding:0 20px;font-size:1rem}
+.topo .tel-topo{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:14px;background:var(--ardosia-2);color:var(--papel)}
+
+/* Abertura */
+.abertura{display:grid;gap:34px;padding-block:28px 40px}
+.abertura h1{font-size:clamp(2.35rem,10.4vw,4.6rem);margin-top:18px}
+.abertura h1 em{font-style:normal;color:var(--cobre)}
+.chamada{margin-top:20px;max-width:38ch;font-size:clamp(1.0625rem,2.3vw,1.25rem);color:var(--cinza)}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.acoes .btn{flex:1 1 200px}
+.fatos{list-style:none;padding:0;display:grid;gap:10px;margin-top:28px;color:var(--cinza);font-size:1rem}
+.fatos li{display:flex;align-items:center;gap:10px}
+.fatos svg{color:var(--cobre)}
+.vitrine{position:relative;margin-inline:auto;width:min(100%,560px)}
+.vitrine .moldura{border-radius:44% 44% 28px 28px / 34% 34% 28px 28px;overflow:hidden;background:var(--ardosia);aspect-ratio:1;animation:revela 1.2s var(--ease) both}
+.vitrine .moldura img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);animation:assenta 1.6s var(--ease) both}
+@keyframes revela{from{clip-path:inset(18% 10% 18% 10% round 40px);opacity:0}to{clip-path:inset(0 0 0 0 round 0);opacity:1}}
+@keyframes assenta{from{transform:scale(1.18)}to{transform:scale(1.04)}}
+.etiqueta{position:absolute;right:-4px;bottom:22px;display:grid;gap:2px;background:var(--papel);color:var(--carvao);border-radius:18px;padding:14px 18px;box-shadow:0 24px 40px -22px rgba(0,0,0,.8);animation:sobe .9s .6s var(--ease) both;max-width:240px}
+.etiqueta span{font-size:1rem;line-height:1.3;color:#4A4540}
+.etiqueta b{font-family:var(--display);font-weight:500;font-size:1.125rem;line-height:1.2}
+.etiqueta s{color:#6B645D;font-size:1rem}
+@keyframes sobe{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+/* Rodízio */
+.rodizio{position:relative;padding-block:clamp(24px,4vw,40px) clamp(56px,9vw,110px)}
+.rodizio .faixa{position:relative;border-radius:28px;overflow:hidden;background:var(--ardosia)}
+.rodizio .faixa img{width:100%;height:clamp(180px,34vw,380px);object-fit:cover}
+.rodizio .corpo{display:grid;gap:26px;padding:28px 22px 30px}
+.rodizio h2{font-size:clamp(2rem,6.4vw,3.4rem)}
+.rodizio p{color:var(--cinza);max-width:52ch}
+.passos{list-style:none;padding:0;display:grid;gap:12px;counter-reset:p}
+.passos li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;background:var(--ardosia-2);border-radius:18px;padding:16px}
+.passos li::before{counter-increment:p;content:counter(p);display:grid;place-items:center;width:44px;height:30px;border-radius:9px;background:var(--cobre);color:var(--cobre-escuro);font:600 .95rem/1 var(--display)}
+.passos b{display:block;color:var(--papel);font-weight:700}
+.passos span{color:var(--cinza);font-size:1rem}
+
+.preco{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:10px}
+.preco b,.preco s{white-space:nowrap}
+.preco b{font:500 1.25rem/1 var(--display);color:var(--cobre);font-variant-numeric:tabular-nums}
+.preco s{color:var(--cinza);font-size:1rem}
+.preco .desc{background:var(--cobre);color:var(--cobre-escuro);font-weight:700;font-size:1rem;border-radius:8px;padding:2px 8px}
+
+/* Cardápio */
+.cardapio{padding-block:clamp(56px,9vw,110px)}
+.abas{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;margin:0 -20px 28px;padding:4px 20px 8px;scroll-snap-type:x proximity}
+.abas::-webkit-scrollbar{display:none}
+.abas button{flex:none;min-height:46px;padding:0 20px;border-radius:14px;border:0;background:var(--ardosia-2);color:var(--cinza);font:600 1rem var(--texto);cursor:pointer;scroll-snap-align:start;transition:background-color .25s,color .25s}
+.abas button:hover{color:var(--papel)}
+.abas button[aria-selected="true"]{background:var(--papel);color:var(--carvao)}
+.painel{display:grid;gap:14px}
+.painel[hidden]{display:none}
+.js .painel.entra .prato{animation:sobe .6s var(--ease) both}
+.js .painel.entra .prato:nth-child(2){animation-delay:.05s}
+.js .painel.entra .prato:nth-child(3){animation-delay:.1s}
+.js .painel.entra .prato:nth-child(4){animation-delay:.15s}
+.js .painel.entra .prato:nth-child(n+5){animation-delay:.2s}
+.prato{display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:center;background:var(--ardosia);border-radius:20px;padding:10px}
+.prato img{width:104px;height:104px;object-fit:cover;border-radius:14px}
+.prato h3{font:600 1.0625rem/1.25 var(--texto);letter-spacing:0}
+.prato p{color:var(--cinza);font-size:1rem;line-height:1.45;margin-top:4px}
+.prato .preco{margin-top:8px}
+.prato .preco b{font-size:1.0625rem}
+.aviso{margin-top:24px;color:var(--cinza);font-size:1rem}
+.ver-tudo{margin-top:22px}
+
+/* Teppan */
+.teppan{padding-block:clamp(56px,9vw,110px);background:var(--ardosia)}
+.teppan .grade{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chapa{position:relative;border-radius:22px;overflow:hidden;background:var(--carvao)}
+.chapa img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .9s var(--ease)}
+.chapa:hover img{transform:scale(1.05)}
+.chapa figcaption{position:absolute;left:10px;right:10px;bottom:10px;display:grid;gap:4px;background:rgba(20,21,23,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:14px;padding:12px 14px}
+.chapa figcaption span{font-weight:600;line-height:1.25}
+.chapa figcaption b{font:500 1.0625rem/1 var(--display);color:var(--cobre);white-space:nowrap}
+
+/* Onde */
+.onde{padding-block:clamp(64px,10vw,120px)}
+.onde .grade{display:grid;gap:30px}
+.onde h2{font-size:clamp(2rem,6.4vw,3.4rem)}
+.bloco{background:var(--ardosia);border-radius:24px;padding:24px}
+.bloco h3{font:600 1rem/1.2 var(--texto);letter-spacing:.1em;text-transform:uppercase;color:var(--cobre);margin-bottom:12px}
+.bloco address{font-style:normal;font-size:1.125rem}
+.bloco address strong{display:block;font-size:1.25rem;font-weight:700}
+.horas{display:grid;gap:10px;font-size:1.0625rem}
+.horas div{display:grid;gap:2px}
+.horas dt{color:var(--cinza)}
+.horas dd{font-weight:600;font-variant-numeric:tabular-nums}
+.onde .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.onde .links .btn{flex:1 1 180px}
+
+/* Final */
+.final{padding-block:clamp(40px,8vw,80px) clamp(72px,11vw,130px);text-align:center}
+.final .marca-grande{display:inline-block;width:92px;height:50px;border-radius:14px;background:var(--cobre);margin-bottom:28px;animation:respira 6s var(--ease-2) infinite;animation-delay:-2s}
+@keyframes respira{50%{transform:scale(1.06);box-shadow:0 0 60px 0 rgba(209,154,124,.35)}}
+.final h2{font-size:clamp(2.2rem,8vw,4.4rem)}
+.final p{margin:16px auto 0;max-width:36ch;color:var(--cinza);font-size:1.125rem}
+.final .acoes{justify-content:center;max-width:560px;margin-inline:auto}
+
+footer{background:#0F1012;color:var(--cinza);font-size:1rem;padding-block:34px 30px}
+footer .wrap{display:grid;gap:18px}
+footer strong{color:var(--papel)}
+footer details summary{cursor:pointer;font-weight:600;color:var(--papel);min-height:44px;display:inline-flex;align-items:center}
+footer details p{margin-top:6px;max-width:70ch}
+.pendente{color:var(--cobre)}
+
+/* Barra fixa do celular */
+.barra-pedido{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;display:flex;gap:10px;padding:8px;border-radius:22px;background:rgba(28,30,33,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 22px 44px -18px rgba(0,0,0,.85);max-width:560px;margin-inline:auto;animation:sobe .7s .9s var(--ease) both}
+.barra-pedido .btn-cobre{flex:1}
+.barra-pedido .btn-ardosia{width:56px;padding:0}
+
+/* Entradas */
+.js .surge{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .surge.dentro{opacity:1;transform:none}
+
+@media (min-width:640px){
+  .painel{grid-template-columns:1fr 1fr}
+}
+@media (min-width:900px){
+  body{padding-bottom:0}
+  .barra-pedido{display:none}
+  .topo nav{display:flex}
+  .topo .btn{display:inline-flex}
+  .topo .tel-topo{display:none}
+  .abertura{grid-template-columns:1.05fr .95fr;align-items:center;gap:64px;padding-block:48px 64px}
+  .abertura h1{font-size:clamp(3rem,4.9vw,4.6rem)}
+  .acoes .btn{flex:0 0 auto}
+  .fatos{grid-template-columns:auto auto;gap:12px 28px}
+  .rodizio .corpo{grid-template-columns:1fr 1fr;column-gap:56px;padding:48px 52px 52px;align-items:start}
+  .rodizio .corpo > .rotulo,.rodizio .corpo > h2,.rodizio .corpo > p{grid-column:1}
+  .rodizio .corpo > .passos{grid-column:2;grid-row:1 / span 4}
+  .rodizio .corpo > .btn{grid-column:1;justify-self:start}
+  .cab{grid-template-columns:1fr 1fr;align-items:end;gap:40px}
+  .cab p{justify-self:end}
+  .painel{grid-template-columns:repeat(4,1fr);gap:18px}
+  .prato{grid-template-columns:1fr;align-content:start;padding:10px 10px 16px}
+  .prato img{width:100%;height:auto;aspect-ratio:1}
+  .prato > div{padding-inline:6px}
+  .abas{margin-inline:0;padding-inline:0}
+  .teppan .grade{grid-template-columns:repeat(4,1fr)}
+  .onde .grade{grid-template-columns:.9fr 1.1fr;align-items:start}
+  .onde .infos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .onde .infos .bloco:last-child{grid-column:1/-1}
+  .horas div{display:flex;justify-content:space-between;gap:16px}
+  footer .wrap{grid-template-columns:1fr auto;align-items:start}
+}
+@media (pointer:coarse){.btn{min-height:52px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .js .surge{opacity:1;transform:none}
+  .vitrine .moldura img{transform:none}
+}
+</style>
+</head>
+<body>
+<a class="pular" href="#principal">Pular para o conteúdo</a>
+<div class="ambiente" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-tel" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-moto" viewBox="0 0 24 24"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6h2l3 7.5M5.5 17.5 9 10h6l3.5 7.5M9 10 7.5 6H5"/></symbol>
+  <symbol id="i-pino" viewBox="0 0 24 24"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-mesa" viewBox="0 0 24 24"><path d="M3 10h18M5 10v10M19 10v10M8 6h8"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#" aria-label="Horo Gastronomia Japonesa, voltar ao início">HOR<span class="o" aria-hidden="true"></span></a>
+    <nav aria-label="Seções">
+      <a href="#rodizio">Rodízio</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#onde">Onde fica</a>
+    </nav>
+    <a class="btn btn-cobre" href="https://app.cardapioweb.com/horo_gastronomia_japonesa" data-ev="delivery" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-moto"/></svg>Pedir delivery</a>
+    <a class="tel-topo" href="tel:+551637715411" data-ev="ligar" aria-label="Ligar para o Horo: (16) 3771-5411"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg></a>
+  </div>
+</header>
+
+<main id="principal" tabindex="-1">
+  <section class="wrap abertura" aria-labelledby="t-abertura">
+    <div>
+      <span class="rotulo">Gastronomia japonesa em Ribeirão Preto</span>
+      <h1 id="t-abertura">Salmão em lâminas, <em>chapa quente</em> e mesa cheia.</h1>
+      <p class="chamada">Rodízio servido à mesa no Jardim América ou o cardápio do Horo no delivery da própria casa. Combinados, joes, hot rolls e teppans.</p>
+      <div class="acoes">
+        <a class="btn btn-cobre" href="https://app.cardapioweb.com/horo_gastronomia_japonesa" data-ev="delivery" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-moto"/></svg>Pedir delivery</a>
+        <a class="btn btn-ardosia" href="tel:+551637715411" data-ev="ligar"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg>Reservar mesa</a>
+      </div>
+      <ul class="fatos">
+        <li><svg class="i" aria-hidden="true"><use href="#i-relogio"/></svg>Todos os dias a partir das 18h</li>
+        <li><svg class="i" aria-hidden="true"><use href="#i-mesa"/></svg>Almoço aos sábados e domingos</li>
+      </ul>
+    </div>
+    <figure class="vitrine">
+      <div class="moldura">
+        <img src="img/salmao58-640.webp" srcset="img/salmao58-640.webp 640w, img/salmao58-700.webp 700w" sizes="(min-width:900px) 42vw, 88vw" width="700" height="700" fetchpriority="high" alt="Combinado Horo Salmão 58 numa travessa escura: sashimis de salmão, niguiris, uramakis, hossomakis e joes">
+      </div>
+      <figcaption class="etiqueta"><span>Na foto</span><b>Horo Salmão 58</b><span>58 peças · R$ 385,00</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="rodizio" id="rodizio" aria-labelledby="t-rodizio">
+    <div class="wrap">
+      <div class="faixa surge">
+        <picture>
+          <source media="(min-width:900px)" srcset="img/banner-1280.webp">
+          <img src="img/banner-640.webp" width="1280" height="465" loading="lazy" decoding="async" alt="Close de sashimis de salmão sobre lâminas de pepino, com uramakis cobertos de ovas pretas e laranja">
+        </picture>
+        <div class="corpo">
+          <span class="rotulo">No salão</span>
+          <h2 id="t-rodizio">Rodízio que vem até a mesa</h2>
+          <p>Nada de bufê: você pede ao garçom e as peças chegam montadas, dos clássicos aos pratos autorais da casa.</p>
+          <ol class="passos">
+            <li><div><b>Ligue e reserve</b><span>(16) 3771-5411. Confirme a mesa e o valor do rodízio no dia.</span></div></li>
+            <li><div><b>Peça à vontade</b><span>Sashimis, niguiris, joes, hots e pratos quentes, rodada após rodada.</span></div></li>
+            <li><div><b>Fim de semana tem almoço</b><span>Sábado e domingo, das 11h30 às 15h, além do jantar.</span></div></li>
+          </ol>
+          <a class="btn btn-cobre" href="tel:+551637715411" data-ev="ligar"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg>Ligar e reservar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="cardapio" id="cardapio" aria-labelledby="t-cardapio">
+    <div class="wrap">
+      <div class="cab surge">
+        <div><span class="rotulo">Cardápio</span><h2 id="t-cardapio">Escolha com os olhos</h2></div>
+        <p>Uma parte do cardápio, com as fotos da própria casa e as promoções da semana. O pedido é feito no delivery do Horo, com taxa e tempo de entrega calculados pelo seu endereço.</p>
+      </div>
+
+      <div class="abas" role="tablist" aria-label="Categorias do cardápio">
+        <button role="tab" id="a-comb" aria-controls="p-comb" aria-selected="true">Combinados</button>
+        <button role="tab" id="a-pecas" aria-controls="p-pecas" aria-selected="false" tabindex="-1">Joes e hots</button>
+        <button role="tab" id="a-cru" aria-controls="p-cru" aria-selected="false" tabindex="-1">Sashimis e niguiris</button>
+        <button role="tab" id="a-temaki" aria-controls="p-temaki" aria-selected="false" tabindex="-1">Temakis e pokes</button>
+        <button role="tab" id="a-quente" aria-controls="p-quente" aria-selected="false" tabindex="-1">Entradas</button>
+      </div>
+
+      <div class="painel" role="tabpanel" id="p-comb" aria-labelledby="a-comb">
+        <article class="prato"><img src="img/salmao21-400.webp" srcset="img/salmao21-400.webp 400w, img/salmao21-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Horo Salmão 21"><div><h3>Horo Salmão 21</h3><p>21 peças só de salmão, com sashimis, niguiris, uramakis e joes.</p><div class="preco"><b>R$ 114,90</b><s>R$ 135,00</s><span class="desc">−15%</span></div></div></article>
+        <article class="prato"><img src="img/mix22-400.webp" srcset="img/mix22-400.webp 400w, img/mix22-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Horo Mix 22"><div><h3>Horo Mix 22</h3><p>22 peças de salmão, atum e peixe branco.</p><div class="preco"><b>R$ 119,90</b><s>R$ 136,00</s><span class="desc">−12%</span></div></div></article>
+        <article class="prato"><img src="img/salmao42-400.webp" srcset="img/salmao42-400.webp 400w, img/salmao42-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Horo Salmão 42 em duas caixas de delivery"><div><h3>Horo Salmão 42</h3><p>10 sashimis, 8 niguiris (4 com ovas), 8 sake makis, 12 uramakis grelhados e 4 joes.</p><div class="preco"><b>R$ 265,00</b></div></div></article>
+        <article class="prato"><img src="img/salmao58-400.webp" srcset="img/salmao58-400.webp 400w, img/salmao58-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Horo Salmão 58 em travessa"><div><h3>Horo Salmão 58</h3><p>Salmão em sashimi, tataki e maçaricado, niguiris, uramakis, hossomakis, joes e 10 hot rolls em estojo separado.</p><div class="preco"><b>R$ 385,00</b></div></div></article>
+      </div>
+
+      <div class="painel" role="tabpanel" id="p-pecas" aria-labelledby="a-pecas" hidden>
+        <article class="prato"><img src="img/joe-maracuja-400.webp" srcset="img/joe-maracuja-400.webp 400w, img/joe-maracuja-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Joes de salmão com geleia de maracujá"><div><h3>Joe Maracujá</h3><p>4 unidades. Salmão envolvendo o shari, cream cheese e geleia de maracujá.</p><div class="preco"><b>R$ 36,00</b></div></div></article>
+        <article class="prato"><img src="img/joe-maravilha-400.webp" srcset="img/joe-maravilha-400.webp 400w, img/joe-maravilha-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Joes Maravilha com cream cheese flambado e molho tarê"><div><h3>Joe Maravilha</h3><p>4 unidades. Salmão com cream cheese flambado e molho tarê.</p><div class="preco"><b>R$ 40,00</b></div></div></article>
+        <article class="prato"><img src="img/joe-salmao-400.webp" srcset="img/joe-salmao-400.webp 400w, img/joe-salmao-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Joes de salmão com cebolinha"><div><h3>Joe Salmão</h3><p>4 unidades. Salmão envolvendo o shari, coberto com salmão, cream cheese e cebolinha.</p><div class="preco"><b>R$ 36,00</b></div></div></article>
+        <article class="prato"><img src="img/hot-roll-400.webp" srcset="img/hot-roll-400.webp 400w, img/hot-roll-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Hot rolls empanados com molho tarê"><div><h3>Hot Roll</h3><p>10 unidades. Salmão e cream cheese, empanado, frito e coberto com tarê.</p><div class="preco"><b>R$ 46,00</b></div></div></article>
+        <article class="prato"><img src="img/hot-phila-400.webp" srcset="img/hot-phila-400.webp 400w, img/hot-phila-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Hot Philadelphia empanado com molho tarê"><div><h3>Hot Philadelphia</h3><p>Salmão e cream cheese na alga nori com shari, empanado, frito e coberto com tarê.</p><div class="preco"><b>R$ 49,00</b></div></div></article>
+        <article class="prato"><img src="img/hot-porus-400.webp" srcset="img/hot-porus-400.webp 400w, img/hot-porus-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Hot Porus coberto com salmão e alho-poró frito"><div><h3>Hot Porus</h3><p>10 unidades. Salmão, cream cheese e alho-poró, coberto com salmão, tarê e alho-poró frito.</p><div class="preco"><b>R$ 47,00</b></div></div></article>
+        <article class="prato"><img src="img/harumaki-fry-400.webp" srcset="img/harumaki-fry-400.webp 400w, img/harumaki-fry-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Harumaki Fry com fatias de limão"><div><h3>Harumaki Fry</h3><p>10 unidades. Salmão e cream cheese na massa de harumaki, com limão e tarê.</p><div class="preco"><b>R$ 49,00</b></div></div></article>
+        <article class="prato"><img src="img/hossomaki-400.webp" srcset="img/hossomaki-400.webp 400w, img/hossomaki-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Hossomakis de salmão com flores comestíveis"><div><h3>Hossomaki de Salmão</h3><p>8 unidades. Salmão e shari enrolados na alga nori.</p><div class="preco"><b>R$ 28,00</b></div></div></article>
+      </div>
+
+      <div class="painel" role="tabpanel" id="p-cru" aria-labelledby="a-cru" hidden>
+        <article class="prato"><img src="img/sashimi-salmao-400.webp" srcset="img/sashimi-salmao-400.webp 400w, img/sashimi-salmao-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Sashimis de salmão em prato de cerâmica azul"><div><h3>Sashimi de Salmão</h3><p>5 unidades.</p><div class="preco"><b>R$ 47,00</b></div></div></article>
+        <article class="prato"><img src="img/sashimi-barriga-400.webp" srcset="img/sashimi-barriga-400.webp 400w, img/sashimi-barriga-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Sashimis de barriga de salmão com flor"><div><h3>Sashimi de Barriga de Salmão Black</h3><p>5 unidades.</p><div class="preco"><b>R$ 66,00</b></div></div></article>
+        <article class="prato"><img src="img/nigiri-atum-400.webp" srcset="img/nigiri-atum-400.webp 400w, img/nigiri-atum-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Niguiris de atum em prato branco"><div><h3>Niguiri de Atum</h3><p>6 unidades. Bolinho de shari coberto com atum.</p><div class="preco"><b>R$ 40,00</b></div></div></article>
+        <article class="prato"><img src="img/tartare-400.webp" srcset="img/tartare-400.webp 400w, img/tartare-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Tartare de salmão com ovas e cebolinha"><div><h3>Tartare de Salmão</h3><p>Salmão picado, servido com ovas e cebolinha.</p><div class="preco"><b>R$ 58,00</b></div></div></article>
+      </div>
+
+      <div class="painel" role="tabpanel" id="p-temaki" aria-labelledby="a-temaki" hidden>
+        <article class="prato"><img src="img/temaki-hot-400.webp" srcset="img/temaki-hot-400.webp 400w, img/temaki-hot-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Temaki hot empanado ao lado de lâminas de pepino"><div><h3>Temaki Hot</h3><p>Shari, salmão batido e cream cheese, empanado e frito.</p><div class="preco"><b>R$ 60,00</b></div></div></article>
+        <article class="prato"><img src="img/monte-temaki-400.webp" srcset="img/monte-temaki-400.webp 400w, img/monte-temaki-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Temaki aberto ao lado de pepino em leque"><div><h3>Monte seu Temaki</h3><p>Você escolhe os ingredientes.</p><div class="preco"><b>R$ 62,00</b></div></div></article>
+        <article class="prato"><img src="img/poke-horo-400.webp" srcset="img/poke-horo-400.webp 400w, img/poke-horo-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Poke Horo com salmão, manga e alga"><div><h3>Poke Horo</h3><p>A tigela da casa, com salmão.</p><div class="preco"><b>R$ 56,00</b></div></div></article>
+        <article class="prato"><img src="img/poke-veggie-400.webp" srcset="img/poke-veggie-400.webp 400w, img/poke-veggie-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Poke vegetariano com cogumelos, edamame e manga"><div><h3>Poke Veggie</h3><p>Versão vegetariana.</p><div class="preco"><b>R$ 43,00</b></div></div></article>
+      </div>
+
+      <div class="painel" role="tabpanel" id="p-quente" aria-labelledby="a-quente" hidden>
+        <article class="prato"><img src="img/tempura-400.webp" srcset="img/tempura-400.webp 400w, img/tempura-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Tempurá de camarão com molho"><div><h3>Tempurá de Camarão</h3><p>6 unidades.</p><div class="preco"><b>R$ 74,00</b></div></div></article>
+        <article class="prato"><img src="img/bao-400.webp" srcset="img/bao-400.webp 400w, img/bao-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Bao recheado sobre folha"><div><h3>Bao</h3><p>3 unidades.</p><div class="preco"><b>R$ 72,00</b></div></div></article>
+        <article class="prato"><img src="img/katsu-400.webp" srcset="img/katsu-400.webp 400w, img/katsu-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Katsu sando cortado em três"><div><h3>Katsu Sando</h3><p>3 unidades.</p><div class="preco"><b>R$ 72,00</b></div></div></article>
+        <article class="prato"><img src="img/guioza-400.webp" srcset="img/guioza-400.webp 400w, img/guioza-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Guiozas com molho shoyu"><div><h3>Guioza</h3><p>3 unidades. Porco, boi, legumes, cogumelo ou pato.</p><div class="preco"><span>a partir de</span> <b>R$ 41,00</b></div></div></article>
+        <article class="prato"><img src="img/kushiyaki-camarao-400.webp" srcset="img/kushiyaki-camarao-400.webp 400w, img/kushiyaki-camarao-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Espetinhos de camarão com molho"><div><h3>Kushiyaki de Camarão</h3><p>3 espetinhos.</p><div class="preco"><b>R$ 66,00</b></div></div></article>
+        <article class="prato"><img src="img/corndog-400.webp" srcset="img/corndog-400.webp 400w, img/corndog-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Korean corn dog com molho e cebolinha"><div><h3>Korean Corn Dog</h3><p>3 unidades.</p><div class="preco"><b>R$ 46,00</b></div></div></article>
+        <article class="prato"><img src="img/edamame-400.webp" srcset="img/edamame-400.webp 400w, img/edamame-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Tigela de edamame"><div><h3>Edamame</h3><p>Para abrir a mesa.</p><div class="preco"><b>R$ 30,00</b></div></div></article>
+        <article class="prato"><img src="img/missoshiro-400.webp" srcset="img/missoshiro-400.webp 400w, img/missoshiro-700.webp 700w" sizes="(min-width:900px) 270px, 104px" width="400" height="400" loading="lazy" decoding="async" alt="Missoshiro com cebolinha"><div><h3>Missoshiro</h3><p>Sopa de missô.</p><div class="preco"><b>R$ 27,00</b></div></div></article>
+      </div>
+
+      <p class="aviso">Preços do cardápio online em 10 de dezembro de 2026, sujeitos a alteração pela casa. Fotos dos pratos do próprio Horo.</p>
+      <a class="btn btn-cobre ver-tudo" href="https://app.cardapioweb.com/horo_gastronomia_japonesa" data-ev="delivery" target="_blank" rel="noopener">Ver o cardápio completo e pedir<svg class="i" aria-hidden="true"><use href="#i-seta"/></svg></a>
+    </div>
+  </section>
+
+  <section class="teppan" aria-labelledby="t-teppan">
+    <div class="wrap">
+      <div class="cab surge">
+        <div><span class="rotulo">Pratos quentes</span><h2 id="t-teppan">Direto da chapa</h2></div>
+        <p>Teppans servidos na chapa de ferro, com legumes. Há também teppan de shimeji, de St. Peter e de camarão com lula.</p>
+      </div>
+      <div class="grade">
+        <figure class="chapa surge"><img src="img/teppan-ancho-400.webp" srcset="img/teppan-ancho-400.webp 400w, img/teppan-ancho-700.webp 700w" sizes="(min-width:900px) 280px, 46vw" width="700" height="700" loading="lazy" decoding="async" alt="Teppan de ancho na chapa de ferro com legumes"><figcaption><span>Teppan de Ancho</span><b>R$ 87,00</b></figcaption></figure>
+        <figure class="chapa surge"><img src="img/teppan-salmao-400.webp" srcset="img/teppan-salmao-400.webp 400w, img/teppan-salmao-700.webp 700w" sizes="(min-width:900px) 280px, 46vw" width="700" height="700" loading="lazy" decoding="async" alt="Teppan de salmão na chapa com legumes"><figcaption><span>Teppan de Salmão</span><b>R$ 66,00</b></figcaption></figure>
+        <figure class="chapa surge"><img src="img/teppan-camarao-400.webp" srcset="img/teppan-camarao-400.webp 400w, img/teppan-camarao-700.webp 700w" sizes="(min-width:900px) 280px, 46vw" width="700" height="700" loading="lazy" decoding="async" alt="Teppan de camarão na chapa com cenoura e brócolis"><figcaption><span>Teppan de Camarão</span><b>R$ 78,00</b></figcaption></figure>
+        <figure class="chapa surge"><img src="img/teppan-lula-400.webp" srcset="img/teppan-lula-400.webp 400w, img/teppan-lula-700.webp 700w" sizes="(min-width:900px) 280px, 46vw" width="700" height="700" loading="lazy" decoding="async" alt="Teppan de lula na chapa com legumes"><figcaption><span>Teppan de Lula</span><b>R$ 78,00</b></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="onde" id="onde" aria-labelledby="t-onde">
+    <div class="wrap grade">
+      <div class="surge">
+        <span class="rotulo">Visite</span>
+        <h2 id="t-onde" style="margin-top:14px">Onde fica o Horo</h2>
+        <div class="links">
+          <a class="btn btn-cobre" href="https://www.google.com/maps/search/?api=1&amp;query=Horo+Gastronomia+Av.+Ant%C3%B4nio+Diederichsen+911+Ribeir%C3%A3o+Preto" data-ev="rota" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-pino"/></svg>Como chegar</a>
+          <a class="btn btn-ardosia" href="https://www.instagram.com/horogastronomia/" data-ev="instagram" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-insta"/></svg>@horogastronomia</a>
+        </div>
+      </div>
+      <div class="infos">
+        <div class="bloco surge">
+          <h3>Endereço</h3>
+          <address><strong>Av. Antônio Diederichsen, 911</strong>Jardim América, Ribeirão Preto, SP</address>
+        </div>
+        <div class="bloco surge">
+          <h3>Telefone</h3>
+          <a href="tel:+551637715411" data-ev="ligar" style="font-size:1.25rem;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:10px;min-height:44px"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg>(16) 3771-5411</a>
+        </div>
+        <div class="bloco surge">
+          <h3>Horário</h3>
+          <dl class="horas">
+            <div><dt>Segunda a sexta</dt><dd>das 18h à meia-noite</dd></div>
+            <div><dt>Sábado e domingo</dt><dd>das 11h30 às 15h e das 18h à meia-noite</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final" aria-labelledby="t-final">
+    <div class="wrap">
+      <span class="marca-grande" aria-hidden="true"></span>
+      <h2 id="t-final">Hoje tem Horo?</h2>
+      <p>Peça em casa pelo delivery ou ligue para garantir sua mesa no rodízio.</p>
+      <div class="acoes">
+        <a class="btn btn-cobre" href="https://app.cardapioweb.com/horo_gastronomia_japonesa" data-ev="delivery" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-moto"/></svg>Pedir delivery</a>
+        <a class="btn btn-ardosia" href="tel:+551637715411" data-ev="ligar"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg>(16) 3771-5411</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <strong>Horo Gastronomia Japonesa</strong><br>
+      Av. Antônio Diederichsen, 911, Jardim América, Ribeirão Preto, SP<br>
+      (16) 3771-5411 · <span class="pendente">CNPJ e razão social: a preencher</span>
+    </div>
+    <div>
+      <details>
+        <summary>Privacidade</summary>
+        <p>Este site não tem formulário, não usa cookies e não pede nenhum dado seu. Os pedidos são feitos na plataforma de delivery do Horo (Cardápio Web), que tem a própria política de privacidade. Registramos apenas contagens anônimas de visitas e de toques nos botões, sem identificar quem visitou. Dúvidas: (16) 3771-5411.</p>
+      </details>
+      <p style="margin-top:8px">Site de demonstração feito pela Lince Digital</p>
+    </div>
+  </div>
+</footer>
+
+<nav class="barra-pedido" aria-label="Pedido rápido">
+  <a class="btn btn-cobre" href="https://app.cardapioweb.com/horo_gastronomia_japonesa" data-ev="delivery" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-moto"/></svg>Pedir delivery</a>
+  <a class="btn btn-ardosia" href="tel:+551637715411" data-ev="ligar" aria-label="Ligar para reservar: (16) 3771-5411"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg></a>
+</nav>
+
+<script>
+(function(){
+  var SLUG = 'horo-gastronomia';
+  var ev = function(e){ if (/github\.io$|\.com\.br$/.test(location.hostname)) { var i = new Image(); i.src = 'https://n8n-felc.srv2128402.hstgr.cloud/webhook/lince-sites-evento?s=' + SLUG + '&e=' + e + '&t=' + Date.now(); } };
+  ev('visita');
+  document.querySelectorAll('[data-ev]').forEach(function(a){ a.addEventListener('click', function(){ ev(a.dataset.ev); }); });
+
+  // Abas do cardápio
+  var abas = [].slice.call(document.querySelectorAll('[role=tab]'));
+  function abre(aba, foco){
+    abas.forEach(function(b){
+      var sel = b === aba, p = document.getElementById(b.getAttribute('aria-controls'));
+      b.setAttribute('aria-selected', sel); b.tabIndex = sel ? 0 : -1; p.hidden = !sel;
+      if (sel){ p.classList.remove('entra'); void p.offsetWidth; p.classList.add('entra'); }
+    });
+    if (foco) aba.focus();
+    aba.scrollIntoView({block:'nearest', inline:'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+  }
+  abas.forEach(function(b, i){
+    b.addEventListener('click', function(){ abre(b); });
+    b.addEventListener('keydown', function(e){
+      var n = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (n){ e.preventDefault(); abre(abas[(i + n + abas.length) % abas.length], true); }
+    });
+  });
+
+  // Entradas ao rolar
+  var itens = document.querySelectorAll('.surge');
+  if (!('IntersectionObserver' in window)) { itens.forEach(function(el){ el.classList.add('dentro'); }); return; }
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('dentro'); io.unobserve(e.target); } });
+  }, {rootMargin:'0px 0px -8% 0px'});
+  itens.forEach(function(el){ io.observe(el); });
+})();
+</script>
+</body>
+</html>

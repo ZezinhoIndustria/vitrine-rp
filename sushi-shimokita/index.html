@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Sushi Shimokita | À la carte e rodízio japonês no Alto da Boa Vista, Ribeirão Preto</title>
+<meta name="description" content="Sushi Shimokita: à la carte e rodízio japonês na Av. Presidente Vargas, 1376, Alto da Boa Vista, Ribeirão Preto. Sem taxa de serviço. Reserve sua mesa pelo WhatsApp.">
+<meta name="theme-color" content="#0E1210">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E1210'/%3E%3Crect x='7' y='12' width='8' height='8' fill='%23CFA65B'/%3E%3Crect x='17' y='12' width='8' height='8' fill='none' stroke='%23CFA65B' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/syne-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/sashimi-640.webp" imagesrcset="img/sashimi-640.webp 640w, img/sashimi-1200.webp 1200w" imagesizes="(min-width:960px) 46vw, 100vw" fetchpriority="high">
+<style>
+@font-face{font-family:"Syne";src:url(fonts/syne-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Manrope";src:url(fonts/manrope.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{
+  --fundo:#0E1210;--fundo-2:#141A16;--painel:#1A221D;--painel-2:#222C26;
+  --ouro:#CFA65B;--ouro-claro:#E2C07E;--ouro-suave:rgba(207,166,91,.16);
+  --texto:#EFEAE0;--texto-2:#B3B9AF;--folha:#6F8F6A;
+  --titulo:"Syne","Arial Black",sans-serif;--corpo:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);--ease-2:cubic-bezier(.65,0,.35,1)
+}
+*{box-sizing:border-box;margin:0}
+html{overflow-x:hidden;overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:20px}
+body{overflow-x:hidden;overflow-x:clip;background:var(--fundo);color:var(--texto);font:400 1.0625rem/1.65 var(--corpo);-webkit-font-smoothing:antialiased;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+@media (min-width:960px){body{padding-bottom:0}}
+::selection{background:var(--ouro);color:var(--fundo)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px;border-radius:6px}
+.pular{position:absolute;left:12px;top:-60px;background:var(--ouro);color:var(--fundo);padding:12px 18px;border-radius:10px;font-weight:700;z-index:50;text-decoration:none}
+.pular:focus{top:12px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--titulo);font-weight:700;line-height:1.02;letter-spacing:-.025em;text-wrap:balance}
+p{text-wrap:pretty}
+svg.i{width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+
+/* ambiente fixo: brilho verde lento atrás de tudo */
+.ambiente{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(60vmax 50vmax at 85% 10%,rgba(111,143,106,.16),transparent 70%),radial-gradient(50vmax 40vmax at 0% 90%,rgba(207,166,91,.07),transparent 70%);animation:respira 70s ease-in-out infinite alternate;animation-delay:-20s}
+@keyframes respira{to{transform:translate3d(-4%,3%,0) scale(1.08)}}
+
+/* blocos: o motivo da marca, quadrados como os da logo */
+.blocos{display:inline-flex;gap:5px;vertical-align:middle}
+.blocos i{width:9px;height:9px;background:var(--ouro);opacity:.28;transition:opacity .5s var(--ease),transform .5s var(--ease);transform:scale(.7)}
+.vis .blocos i,.blocos.cheio i{opacity:1;transform:none}
+.vis .blocos i:nth-child(2){transition-delay:.08s}.vis .blocos i:nth-child(3){transition-delay:.16s}.vis .blocos i:nth-child(4){transition-delay:.24s}.vis .blocos i:nth-child(5){transition-delay:.32s}
+.rotulo{display:flex;align-items:center;gap:14px;font-size:.875rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ouro)}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:14px;border:0;font:700 1.0625rem/1 var(--corpo);text-decoration:none;cursor:pointer;transition:transform .25s var(--ease),background-color .25s,color .25s,box-shadow .25s}
+.btn:active{transform:scale(.97)}
+.btn-ouro{background:var(--ouro);color:#15120B;box-shadow:0 14px 34px -16px rgba(207,166,91,.75)}
+.btn-ouro:hover{background:var(--ouro-claro)}
+.btn-vazio{background:rgba(239,234,224,.07);color:var(--texto);box-shadow:inset 0 0 0 1.5px rgba(239,234,224,.2)}
+.btn-vazio:hover{background:rgba(239,234,224,.13)}
+
+/* topo */
+.barra{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px}
+.marca{display:inline-flex;align-items:center;min-height:44px;gap:12px;text-decoration:none;font-family:var(--titulo);font-size:1.25rem;letter-spacing:.02em}
+.marca .blocos i{width:8px;height:8px}
+.barra nav{display:none;gap:28px;font-size:1rem;color:var(--texto-2)}
+.barra nav a{text-decoration:none;padding-block:10px;transition:color .2s}
+.barra nav a:hover{color:var(--texto)}
+.barra .tel{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;min-height:44px;text-decoration:none;font-weight:700;font-variant-numeric:tabular-nums;color:var(--ouro)}
+.so-largo{display:none}
+@media (min-width:520px){.so-largo{display:inline}.so-estreito{display:none}}
+@media (min-width:960px){.barra nav{display:flex}}
+
+.abertura{display:grid;gap:28px;padding-block:8px 72px}
+.abertura .texto{order:2}
+.prato{order:1;position:relative;margin-inline:-20px}
+.prato img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 62%;max-height:46svh;animation:serve 1.3s var(--ease) both}
+.prato::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:34%;background:linear-gradient(rgba(14,18,16,0),var(--fundo));pointer-events:none}
+@keyframes serve{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}
+.ilustrativa{position:absolute;right:28px;bottom:14px;z-index:2;font-size:.8125rem;color:rgba(239,234,224,.75);letter-spacing:.02em}
+h1{font-size:clamp(2.6rem,11vw,4.6rem);margin-top:14px}
+h1 .ouro{color:var(--ouro)}
+.chamada{margin-top:20px;max-width:40ch;font-size:clamp(1.0625rem,2.4vw,1.25rem);color:var(--texto-2)}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.acoes .btn{flex:1 1 220px;white-space:nowrap}
+@media (min-width:960px){.acoes .btn{flex:0 0 auto}}
+.agora{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.pilula{display:inline-flex;align-items:center;gap:9px;min-height:40px;padding:6px 14px;border-radius:999px;background:var(--painel);font-size:1rem;color:var(--texto-2)}
+.pilula b{color:var(--texto);font-weight:700}
+.ponto{width:9px;height:9px;border-radius:50%;background:var(--texto-2);flex:none}
+.ponto.aberto{background:#7FC08A;box-shadow:0 0 0 0 rgba(127,192,138,.6);animation:pulsa 2.4s ease-out infinite}
+@keyframes pulsa{70%{box-shadow:0 0 0 9px rgba(127,192,138,0)}100%{box-shadow:0 0 0 0 rgba(127,192,138,0)}}
+.texto>*{animation:sobe .9s var(--ease) both}
+.texto>:nth-child(2){animation-delay:.08s}.texto>:nth-child(3){animation-delay:.16s}.texto>:nth-child(4){animation-delay:.24s}.texto>:nth-child(5){animation-delay:.32s}
+@keyframes sobe{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media (min-width:960px){
+  .abertura{grid-template-columns:1.05fr .95fr;align-items:center;gap:64px;padding-block:32px 120px}
+  .abertura .texto{order:1}.prato{order:2;margin:0}
+  .prato img{border-radius:28px;max-height:none}
+  .prato::after{display:none}
+  .ilustrativa{right:18px}
+}
+
+/* seções */
+section{padding-block:clamp(72px,11vw,140px)}
+.cab{display:grid;gap:18px;margin-bottom:40px}
+.cab h2{font-size:clamp(2.1rem,7vw,3.8rem)}
+.cab p{max-width:52ch;color:var(--texto-2)}
+@media (min-width:960px){.cab{grid-template-columns:1fr 1fr;align-items:end;gap:48px}}
+
+/* duas formas */
+.formas{display:grid;gap:16px}
+.forma{position:relative;border-radius:22px;background:var(--painel);padding:28px 24px;overflow:hidden;display:flex;flex-direction:column;gap:12px}
+.forma .n{font-family:var(--titulo);font-size:.95rem;color:var(--ouro);letter-spacing:.12em}
+.forma h3{font-size:clamp(1.8rem,5.5vw,2.4rem)}
+.forma p{color:var(--texto-2)}
+.forma ul{list-style:none;padding:0;display:grid;gap:8px;margin-top:4px}
+.forma li{display:flex;gap:10px;align-items:baseline}
+.forma li::before{content:"";width:7px;height:7px;background:var(--ouro);flex:none;transform:translateY(-2px)}
+.forma .btn{margin-top:auto;align-self:flex-start}
+.forma.destaque{background:linear-gradient(160deg,#25301F 0%,var(--painel) 70%)}
+.preco-nota{font-size:1rem;color:var(--texto-2);margin-top:8px}
+.marcar{background:rgba(207,166,91,.18);color:var(--ouro-claro);padding:1px 6px;border-radius:6px;font-weight:700}
+@media (min-width:760px){.formas{grid-template-columns:1fr 1fr}.forma{padding:40px}}
+
+/* cardápio */
+.cardapio{background:var(--fundo-2)}
+.abas{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -20px 28px;padding:0 20px 4px}
+.abas::-webkit-scrollbar{display:none}
+.aba{flex:none;min-height:46px;padding:0 20px;border-radius:999px;border:0;background:var(--painel);color:var(--texto-2);font:700 1rem var(--corpo);cursor:pointer;transition:background-color .25s,color .25s}
+.aba[aria-selected="true"]{background:var(--ouro);color:#15120B}
+.painel-cardapio{display:grid;gap:28px}
+.painel-cardapio[hidden]{display:none}
+.lista{list-style:none;padding:0;display:grid;gap:0;columns:1}
+.lista li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 2px;border-bottom:1px solid rgba(239,234,224,.08)}
+.lista h3{font-family:var(--corpo);font-weight:700;font-size:1.125rem;letter-spacing:0;line-height:1.3}
+.lista p{font-size:1rem;color:var(--texto-2);margin-top:2px}
+.lista .tag{flex:none;font-size:.8125rem;color:var(--ouro);font-weight:700;letter-spacing:.04em}
+.foto-prato{position:relative;border-radius:22px;overflow:hidden;background:var(--painel)}
+.foto-prato img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.foto-prato figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 14px;background:linear-gradient(transparent,rgba(8,10,9,.88));font-size:1rem}
+.foto-prato figcaption small{display:block;font-size:.8125rem;color:rgba(239,234,224,.7)}
+.cartao-tipo{border-radius:22px;background:var(--painel);padding:32px 24px;display:grid;gap:18px;align-content:center;min-height:260px}
+.cartao-tipo .kanji{font-family:var(--titulo);font-size:clamp(3rem,12vw,5rem);line-height:.9;color:var(--ouro)}
+.cartao-tipo p{color:var(--texto-2)}
+.nota-cardapio{margin-top:28px;font-size:1rem;color:var(--texto-2);max-width:62ch}
+@media (min-width:960px){.painel-cardapio{grid-template-columns:1fr 1fr;gap:56px;align-items:start}.foto-prato,.cartao-tipo{position:sticky;top:24px}}
+
+/* casa */
+.casa .grade{display:grid;gap:16px}
+.fato{border-radius:22px;background:var(--painel);padding:26px 24px}
+.fato h3{font-size:1.5rem;margin-bottom:8px}
+.fato p{color:var(--texto-2)}
+.citacao{font-family:var(--titulo);font-size:clamp(1.6rem,5vw,2.6rem);line-height:1.15;letter-spacing:-.02em;max-width:24ch}
+.citacao .ouro{color:var(--ouro)}
+.fonte{margin-top:16px;font-size:1rem;color:var(--texto-2)}
+@media (min-width:760px){.casa .grade{grid-template-columns:repeat(3,1fr)}}
+
+/* visita */
+.visita .grade{display:grid;gap:16px}
+.horarios{border-radius:22px;background:var(--painel);padding:8px 22px}
+.horarios table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.horarios th,.horarios td{padding:14px 0;text-align:left;border-bottom:1px solid rgba(239,234,224,.08);font-weight:400;vertical-align:top}
+.horarios tr:last-child th,.horarios tr:last-child td{border-bottom:0}
+.horarios th{font-weight:700;width:38%}
+.horarios td{color:var(--texto-2);text-align:right}
+.horarios tr.hoje th,.horarios tr.hoje td{color:var(--ouro)}
+.horarios tr.hoje th::after{content:" · hoje";font-weight:400}
+.endereco{border-radius:22px;background:var(--painel);padding:28px 24px;display:flex;flex-direction:column;gap:14px}
+.endereco h3{font-size:1.6rem}
+.endereco p{color:var(--texto-2)}
+.endereco .btn{align-self:stretch}
+.golpe{display:flex;gap:12px;align-items:flex-start;margin-top:6px;padding:14px 16px;border-radius:14px;background:rgba(207,166,91,.1);font-size:1rem;color:var(--texto)}
+.golpe svg{color:var(--ouro);margin-top:3px}
+@media (min-width:860px){.visita .grade{grid-template-columns:1.1fr .9fr;gap:24px}}
+
+/* fecho */
+.fecho{text-align:center;padding-block:clamp(80px,12vw,150px)}
+.fecho h2{font-size:clamp(2.3rem,8vw,4.6rem);max-width:16ch;margin:18px auto 0}
+.fecho p{color:var(--texto-2);margin:18px auto 0;max-width:44ch}
+.fecho .acoes{justify-content:center;max-width:560px;margin-inline:auto}
+.fecho .rotulo{justify-content:center}
+
+/* rodapé */
+footer{background:#0A0D0B;padding-block:56px 40px;font-size:1rem;color:var(--texto-2)}
+footer .grade{display:grid;gap:28px}
+footer h2{font-family:var(--corpo);font-size:.8125rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--texto);margin-bottom:10px}
+footer a{text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
+footer a:hover{color:var(--texto)}
+footer ul{list-style:none;padding:0}
+.legal{margin-top:40px;padding-top:24px;border-top:1px solid rgba(239,234,224,.08);display:grid;gap:8px;font-size:1rem}
+@media (min-width:760px){footer .grade{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+
+/* barra fixa do celular */
+.fixa{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;gap:10px;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:rgba(14,18,16,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 -12px 30px -18px rgba(0,0,0,.8);transform:translateY(0);transition:transform .35s var(--ease)}
+.fixa .btn{flex:1;min-height:52px;padding:0 14px}
+.fixa .btn-vazio{flex:0 0 auto;width:56px;padding:0}
+@media (min-width:960px){.fixa{display:none}}
+
+/* entradas */
+.entra{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.entra.vis{opacity:1;transform:none}
+
+@media (pointer:coarse){.btn,.aba{min-height:48px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .entra{opacity:1;transform:none}
+  .blocos i{opacity:1;transform:none}
+}
+body.pausado *,body.pausado *::before,body.pausado *::after{animation-play-state:paused!important}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<div class="ambiente" aria-hidden="true"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></symbol>
+  <symbol id="i-pino" viewBox="0 0 24 24"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.7 9a1 1 0 0 1-.7 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.2-2.7a1.2 1.2 0 0 1 1.6 0C14.5 3.8 17 5 19 5a1 1 0 0 1 1 1Z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap">
+    <div class="barra">
+      <a class="marca" href="#" aria-label="Sushi Shimokita, início"><span class="blocos cheio" aria-hidden="true"><i></i><i></i><i></i></span>Shimokita</a>
+      <nav aria-label="Seções">
+        <a href="#formas">Rodízio e à la carte</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#visita">Horários e endereço</a>
+      </nav>
+      <a class="tel" href="tel:+551636201282" aria-label="Ligar para (16) 3620-1282"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg><span class="so-largo">(16) 3620-1282</span><span class="so-estreito">Ligar</span></a>
+    </div>
+    <div class="abertura">
+      <div class="texto">
+        <p class="rotulo"><span class="blocos cheio" aria-hidden="true"><i></i><i></i><i></i></span>Alto da Boa Vista, Ribeirão Preto</p>
+        <h1>O cuidado está <span class="ouro">em cada corte</span>. A pressa fica lá fora.</h1>
+        <p class="chamada">À la carte e rodízio japonês no Shimokita, na Av. Presidente Vargas. Sashimis, niguiris e jhous servidos com capricho, num salão para sentar com calma. E nenhuma taxa de serviço na conta.</p>
+        <div class="acoes">
+          <a class="btn btn-ouro" href="https://wa.me/message/DPNKIJUWKXWSH1" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg>Reservar mesa no WhatsApp</a>
+          <a class="btn btn-vazio" href="#cardapio">Ver o cardápio</a>
+        </div>
+        <div class="agora">
+          <span class="pilula" id="status"><span class="ponto" aria-hidden="true"></span><span>Almoço e jantar todos os dias</span></span>
+          <span class="pilula"><b>Sem</b> taxa de serviço</span>
+        </div>
+      </div>
+      <figure class="prato">
+        <img src="img/sashimi-640.webp" srcset="img/sashimi-640.webp 640w, img/sashimi-1200.webp 1200w" sizes="(min-width:960px) 46vw, 100vw" width="1200" height="1500" fetchpriority="high" alt="Sashimi de salmão, atum e peixe branco em leque sobre gelo picado, com folhas de shiso e uma orquídea">
+        <figcaption class="ilustrativa">Imagem ilustrativa</figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo" tabindex="-1">
+  <section id="formas" aria-labelledby="t-formas">
+    <div class="wrap">
+      <div class="cab entra">
+        <div>
+          <p class="rotulo"><span class="blocos" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Escolha como sentar</p>
+          <h2 id="t-formas" style="margin-top:16px">Duas formas de comer no Shimokita</h2>
+        </div>
+        <p>Quem quer provar de tudo vai de rodízio. Quem já sabe o que quer pede à la carte. Nos dois casos, o valor que você vê é o valor que você paga: a casa não cobra taxa de serviço.</p>
+      </div>
+      <div class="formas">
+        <article class="forma destaque entra">
+          <span class="n">01</span>
+          <h3>Rodízio</h3>
+          <p>Os pratos chegam em sequência, no seu ritmo, até você dizer que está bom.</p>
+          <ul>
+            <li>Sashimis, niguiris e jhous da casa</li>
+            <li>Valor fixo por pessoa</li>
+            <li>Almoço e jantar</li>
+          </ul>
+          <p class="preco-nota">O valor atualizado do rodízio sai pelo WhatsApp. <span class="marcar">JOSÉ: confirmar valores dos destaques "Valores" e "Cardápio Rodi" do Instagram</span></p>
+          <a class="btn btn-ouro" href="https://wa.me/message/DPNKIJUWKXWSH1" target="_blank" rel="noopener">Perguntar o valor de hoje</a>
+        </article>
+        <article class="forma entra">
+          <span class="n">02</span>
+          <h3>À la carte</h3>
+          <p>Para quem já chega sabendo o que quer: um sashimi de atum, uma porção de jhou, um drink.</p>
+          <ul>
+            <li>Peças por porção</li>
+            <li>Drinks e sucos</li>
+            <li>Retirada na porta, sob consulta</li>
+          </ul>
+          <p class="preco-nota">Cardápio completo com preços na mesa e no WhatsApp.</p>
+          <a class="btn btn-vazio" href="#cardapio">Ver o cardápio</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cardapio" id="cardapio" aria-labelledby="t-cardapio">
+    <div class="wrap">
+      <div class="cab entra">
+        <div>
+          <p class="rotulo"><span class="blocos" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Do cardápio da casa</p>
+          <h2 id="t-cardapio" style="margin-top:16px">O que chega à mesa</h2>
+        </div>
+        <p>Peças que estão no cardápio impresso do Shimokita. Escolha uma aba para ver cada grupo.</p>
+      </div>
+
+      <div class="abas" role="tablist" aria-label="Grupos do cardápio">
+        <button class="aba" role="tab" id="a-sashimi" aria-controls="p-sashimi" aria-selected="true">Sashimis</button>
+        <button class="aba" role="tab" id="a-niguiri" aria-controls="p-niguiri" aria-selected="false" tabindex="-1">Niguiris</button>
+        <button class="aba" role="tab" id="a-jhou" aria-controls="p-jhou" aria-selected="false" tabindex="-1">Jhous</button>
+      </div>
+
+      <div class="painel-cardapio" role="tabpanel" id="p-sashimi" aria-labelledby="a-sashimi">
+        <ul class="lista">
+          <li><div><h3>Sashimi de salmão</h3></div></li>
+          <li><div><h3>Sashimi de atum</h3></div></li>
+          <li><div><h3>Sashimi de toro</h3><p>A parte mais gordurosa do atum</p></div></li>
+          <li><div><h3>Sashimi de peixe branco</h3></div></li>
+          <li><div><h3>Sashimi de polvo</h3></div></li>
+          <li><div><h3>Sashimi de tilápia</h3></div></li>
+          <li><div><h3>Sashimi de kani</h3></div></li>
+        </ul>
+        <figure class="foto-prato">
+          <img src="img/sashimi-640.webp" srcset="img/sashimi-640.webp 640w, img/sashimi-1200.webp 1200w" sizes="(min-width:960px) 40vw, 90vw" width="1200" height="1500" loading="lazy" decoding="async" alt="Sashimi variado sobre gelo picado">
+          <figcaption>Sashimis sobre gelo, do jeito que a casa serve<small>Imagem ilustrativa</small></figcaption>
+        </figure>
+      </div>
+
+      <div class="painel-cardapio" role="tabpanel" id="p-niguiri" aria-labelledby="a-niguiri" hidden>
+        <ul class="lista">
+          <li><div><h3>Niguiri de salmão</h3></div></li>
+          <li><div><h3>Niguiri de atum</h3></div></li>
+          <li><div><h3>Niguiri de toro</h3></div></li>
+          <li><div><h3>Niguiri de peixe branco</h3></div></li>
+          <li><div><h3>Niguiri skin</h3><p>Pele de salmão grelhada</p></div></li>
+          <li><div><h3>Niguiri de camarão</h3></div></li>
+          <li><div><h3>Niguiri de polvo</h3></div></li>
+        </ul>
+        <div class="cartao-tipo" aria-hidden="true">
+          <span class="kanji">握り</span>
+          <p>Niguiri quer dizer "apertado à mão": o arroz moldado na palma, o peixe por cima, na temperatura certa.</p>
+        </div>
+      </div>
+
+      <div class="painel-cardapio" role="tabpanel" id="p-jhou" aria-labelledby="a-jhou" hidden>
+        <ul class="lista">
+          <li><div><h3>Jhou de salmão</h3></div></li>
+          <li><div><h3>Jhou de camarão</h3></div></li>
+          <li><div><h3>Jhou de shimeji</h3></div></li>
+          <li><div><h3>Jhou de couve</h3></div></li>
+          <li><div><h3>Jhou batera</h3></div></li>
+        </ul>
+        <figure class="foto-prato" id="foto-jhou">
+          <img src="img/jhou-640.webp" srcset="img/jhou-640.webp 640w, img/jhou-1200.webp 1200w" sizes="(min-width:960px) 40vw, 90vw" width="1200" height="900" loading="lazy" decoding="async" alt="Jhous de salmão finalizados com cebolinha e ovas, servidos em prato escuro">
+          <figcaption>Jhous da casa<small>Imagem ilustrativa</small></figcaption>
+        </figure>
+      </div>
+
+      <p class="nota-cardapio">Preços e disponibilidade do dia são confirmados pela casa no WhatsApp ou na mesa. Itens marcados como rodízio especial no cardápio impresso têm condições próprias: pergunte à equipe.</p>
+    </div>
+  </section>
+
+  <section class="casa" aria-labelledby="t-casa">
+    <div class="wrap">
+      <div class="cab entra">
+        <div>
+          <p class="rotulo"><span class="blocos" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>A casa</p>
+          <p id="t-casa" class="citacao" role="heading" aria-level="2" style="margin-top:18px">"Da seleção dos ingredientes à <span class="ouro">precisão de cada corte</span>."</p>
+          <p class="fonte">É assim que a cozinha do Shimokita trabalha, peça por peça.</p>
+        </div>
+        <p>Um salão para sentar com calma: jardim vertical de folhagens, luz baixa e poltronas macias. Bom para o almoço de domingo em família e para o jantar a dois.</p>
+      </div>
+      <div class="grade">
+        <article class="fato entra"><h3>Sem taxa de serviço</h3><p>A conta chega sem os 10%. O valor do cardápio é o valor que você paga.</p></article>
+        <article class="fato entra"><h3>Almoço e jantar</h3><p>Aberto todos os dias, com almoço a partir das 11h30 (12h aos sábados e domingos) e jantar a partir das 18h30.</p></article>
+        <article class="fato entra"><h3>Feriados abertos</h3><p>A casa costuma abrir em feriados e datas como a Páscoa. Confirme o horário especial no WhatsApp.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="visita" id="visita" aria-labelledby="t-visita">
+    <div class="wrap">
+      <div class="cab entra">
+        <div>
+          <p class="rotulo"><span class="blocos" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Venha</p>
+          <h2 id="t-visita" style="margin-top:16px">Horários e endereço</h2>
+        </div>
+        <p>Horários publicados no perfil do Shimokita no Google. Em feriados o horário pode mudar.</p>
+      </div>
+      <div class="grade">
+        <div class="horarios entra">
+          <table>
+            <caption class="pular-leitor" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Horário de funcionamento por dia da semana</caption>
+            <tbody>
+              <tr data-dia="1"><th scope="row">Segunda</th><td>11h30 às 15h<br>18h30 às 23h</td></tr>
+              <tr data-dia="2"><th scope="row">Terça</th><td>11h30 às 14h30<br>18h30 às 23h</td></tr>
+              <tr data-dia="3"><th scope="row">Quarta</th><td>11h30 às 14h30<br>18h30 às 23h</td></tr>
+              <tr data-dia="4"><th scope="row">Quinta</th><td>11h30 às 14h30<br>18h30 às 23h</td></tr>
+              <tr data-dia="5"><th scope="row">Sexta</th><td>11h30 às 14h30<br>18h30 às 23h</td></tr>
+              <tr data-dia="6"><th scope="row">Sábado</th><td>12h às 15h<br>18h30 às 23h</td></tr>
+              <tr data-dia="0"><th scope="row">Domingo</th><td>12h às 15h<br>18h30 às 23h</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="endereco entra">
+          <h3>Av. Presidente Vargas, 1376</h3>
+          <p>Alto da Boa Vista, Ribeirão Preto (SP), CEP 14025-700</p>
+          <a class="btn btn-ouro" href="https://www.google.com/maps/search/?api=1&query=Sushi+Shimokita+Av.+Presidente+Vargas+1376+Ribeir%C3%A3o+Preto" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-pino"/></svg>Abrir no mapa</a>
+          <a class="btn btn-vazio" href="tel:+551636201282"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg>Ligar: (16) 3620-1282</a>
+          <p class="golpe"><svg class="i" aria-hidden="true"><use href="#i-escudo"/></svg><span>Reservas só pelo WhatsApp e pelo telefone desta página. Desconfie de perfis que pedem pagamento adiantado em nome da casa.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="fecho" aria-labelledby="t-fecho">
+    <div class="wrap entra">
+      <p class="rotulo"><span class="blocos" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Sua mesa</p>
+      <h2 id="t-fecho">Diga o dia, o horário e quantas pessoas vêm.</h2>
+      <p>A equipe confirma a sua mesa pelo WhatsApp. Se preferir, ligue no (16) 3620-1282.</p>
+      <div class="acoes">
+        <a class="btn btn-ouro" href="https://wa.me/message/DPNKIJUWKXWSH1" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg>Reservar mesa no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grade">
+      <div>
+        <a class="marca" href="#" aria-label="Voltar ao topo"><span class="blocos cheio" aria-hidden="true"><i></i><i></i><i></i></span>Shimokita</a>
+        <p style="margin-top:6px;max-width:34ch">À la carte e rodízio japonês em Ribeirão Preto.</p>
+      </div>
+      <div>
+        <h2>Endereço</h2>
+        <p>Av. Presidente Vargas, 1376<br>Alto da Boa Vista<br>Ribeirão Preto (SP), 14025-700</p>
+      </div>
+      <div>
+        <h2>Contato</h2>
+        <ul>
+          <li><a href="tel:+551636201282">(16) 3620-1282</a></li>
+          <li><a href="https://wa.me/message/DPNKIJUWKXWSH1" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="https://www.instagram.com/sushi_shimokita/" target="_blank" rel="noopener">@sushi_shimokita</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Informações</h2>
+        <ul>
+          <li><a href="privacidade.html">Privacidade e termos</a></li>
+          <li><a href="#visita">Horários</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <p><span class="marcar">JOSÉ: razão social e CNPJ do Shimokita</span> · Av. Presidente Vargas, 1376, Ribeirão Preto (SP)</p>
+      <p>As fotos de pratos marcadas como "imagem ilustrativa" foram geradas por inteligência artificial e não mostram o prato exato servido. Preços e disponibilidade são confirmados pela casa.</p>
+      <p>Este site não usa cookies nem ferramentas de rastreamento.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="fixa" role="region" aria-label="Reserva rápida">
+  <a class="btn btn-ouro" href="https://wa.me/message/DPNKIJUWKXWSH1" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg>Reservar mesa</a>
+  <a class="btn btn-vazio" href="tel:+551636201282" aria-label="Ligar para o Shimokita"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg></a>
+</div>
+
+<script>
+(function(){
+  // Status de agora, com base nos horários do Google (hora de Brasília)
+  var H={0:[[720,900],[1110,1380]],1:[[690,900],[1110,1380]],2:[[690,870],[1110,1380]],3:[[690,870],[1110,1380]],4:[[690,870],[1110,1380]],5:[[690,870],[1110,1380]],6:[[720,900],[1110,1380]]};
+  function hm(m){var h=Math.floor(m/60),r=m%60;return h+"h"+(r?String(r).padStart(2,"0"):"")}
+  var agora;try{agora=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Sao_Paulo"}))}catch(e){agora=new Date()}
+  var dia=agora.getDay(),min=agora.getHours()*60+agora.getMinutes(),fx=H[dia],txt,aberto=false;
+  for(var i=0;i<fx.length;i++){if(min>=fx[i][0]&&min<fx[i][1]){aberto=true;txt="Aberto agora, até as "+hm(fx[i][1]);break}}
+  if(!aberto){for(var j=0;j<fx.length;j++){if(min<fx[j][0]){txt="Fechado agora, abre às "+hm(fx[j][0]);break}}
+    if(!txt){var am=H[(dia+1)%7][0][0];txt="Fechado agora, abre amanhã às "+hm(am)}}
+  var s=document.getElementById("status");
+  if(s){s.querySelector("span:last-child").textContent=txt;if(aberto)s.querySelector(".ponto").classList.add("aberto")}
+  var tr=document.querySelector('.horarios tr[data-dia="'+dia+'"]');if(tr)tr.classList.add("hoje");
+
+  // Abas do cardápio
+  var abas=[].slice.call(document.querySelectorAll(".aba"));
+  function ativa(a,foco){abas.forEach(function(b){var on=b===a;b.setAttribute("aria-selected",on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute("aria-controls")).hidden=!on});if(foco)a.focus()}
+  abas.forEach(function(a,i){a.addEventListener("click",function(){ativa(a)});a.addEventListener("keydown",function(e){var d=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0;if(d){e.preventDefault();ativa(abas[(i+d+abas.length)%abas.length],true)}})});
+
+  // Foto que falhar some sem deixar buraco
+  [].forEach.call(document.querySelectorAll(".foto-prato img"),function(img){img.addEventListener("error",function(){img.closest(".foto-prato").style.display="none"})});
+
+  // Entradas ao rolar
+  var els=document.querySelectorAll(".entra,.cab");
+  if("IntersectionObserver" in window){var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add("vis");io.unobserve(e.target)}})},{rootMargin:"0px 0px -10% 0px"});[].forEach.call(els,function(el){io.observe(el)})}
+  else{[].forEach.call(els,function(el){el.classList.add("vis")})}
+
+  document.addEventListener("visibilitychange",function(){document.body.classList.toggle("pausado",document.hidden)});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Tokyo Sushi | Delivery de sushi em Ribeirão Preto</title>
+<meta name="description" content="Sushi dog, copo de sushi, temaki empanado e combinados de salmão do Tokyo Sushi. Delivery em Ribeirão Preto das 10h às 23h30, sem pedido mínimo.">
+<meta name="theme-color" content="#111513">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23E0262B'/%3E%3C/svg%3E">
+<!-- DEPLOY STEP: og:image e og:url com o endereço publicado -->
+<link rel="preload" href="fonts/dela.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/topo-640.webp" imagesrcset="img/topo-640.webp 640w, img/topo-1152.webp 1152w" imagesizes="(min-width:900px) 52vw, 100vw" fetchpriority="high">
+<style>
+@font-face{font-family:"Dela";src:url(fonts/dela.woff2) format("woff2");font-weight:400;font-display:swap}
+:root{
+  --nori:#111513;--nori-2:#1A201D;--nori-3:#242B27;
+  --arroz:#F3EEE4;--arroz-2:#BDB6A9;--arroz-3:#8E887E;
+  --vermelho:#E0262B;--vermelho-esc:#BF1C21;
+  --salmao:#FF9466;
+  --titulo:"Dela","Hiragino Kaku Gothic ProN","Yu Gothic",system-ui,sans-serif;
+  --texto:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*{box-sizing:border-box;margin:0}
+html{overflow-x:hidden;overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:12px;scrollbar-color:var(--vermelho) var(--nori);-webkit-text-size-adjust:100%}
+body{overflow-x:hidden;overflow-x:clip;background:var(--nori);color:var(--arroz);font:400 1.0625rem/1.6 var(--texto);-webkit-font-smoothing:antialiased;padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+::selection{background:var(--vermelho);color:#fff}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--salmao);outline-offset:3px;border-radius:10px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--titulo);font-weight:400;line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
+.pular{position:absolute;left:12px;top:-60px;background:var(--arroz);color:var(--nori);padding:12px 16px;border-radius:10px;z-index:50;font-weight:700}
+.pular:focus{top:12px}
+svg.i{width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tab{font-variant-numeric:tabular-nums}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border:0;border-radius:999px;font:700 1.0625rem var(--texto);text-decoration:none;cursor:pointer;transition:transform .25s var(--ease),background-color .2s,box-shadow .25s var(--ease)}
+.btn:active{transform:scale(.97)}
+.btn-pedir{background:var(--vermelho);color:#fff;box-shadow:0 14px 30px -14px rgba(224,38,43,.85)}
+.btn-pedir:hover{background:var(--vermelho-esc);box-shadow:0 18px 36px -14px rgba(224,38,43,.95)}
+.btn-pedir svg{transition:transform .25s var(--ease)}
+.btn-pedir:hover svg{transform:translateX(3px)}
+.btn-claro{background:var(--nori-3);color:var(--arroz)}
+.btn-claro:hover{background:#2E3631}
+
+/* Topo */
+.barra{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:16px}
+.marca{display:inline-flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;font-family:var(--titulo);font-size:1.05rem;letter-spacing:.02em;white-space:nowrap}
+.marca i{width:26px;height:26px;border-radius:50%;background:var(--vermelho);flex:none;box-shadow:0 0 0 4px rgba(224,38,43,.18)}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:1rem;white-space:nowrap;color:var(--arroz-2);min-height:44px}
+.status b{color:var(--arroz);font-weight:600}
+.status .luz{width:9px;height:9px;border-radius:50%;background:#3FCB7E;box-shadow:0 0 0 0 rgba(63,203,126,.6);animation:pulsa 2.4s -1s ease-out infinite}
+.status.fechado .luz{background:var(--arroz-3);animation:none}
+@keyframes pulsa{70%{box-shadow:0 0 0 8px rgba(63,203,126,0)}100%{box-shadow:0 0 0 0 rgba(63,203,126,0)}}
+.barra .btn{min-height:44px;padding:0 18px;font-size:1rem;display:none}
+
+.abertura{display:grid;gap:28px;padding-block:8px 56px}
+h1{font-size:clamp(2.35rem,10.4vw,5.1rem)}
+h1 span{display:block}
+h1 .v{color:var(--vermelho)}
+h1 .s{color:var(--salmao)}
+.chamada{margin-top:20px;max-width:40ch;font-size:clamp(1.0625rem,2.1vw,1.25rem);color:var(--arroz-2)}
+.chamada strong{color:var(--arroz);font-weight:600}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.fatos{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;color:var(--arroz-2);font-size:1rem;padding:0;list-style:none}
+.fatos li{display:inline-flex;align-items:center;gap:8px}
+.fatos svg{color:var(--salmao)}
+.foto-topo{position:relative;margin-inline:-20px}
+.foto-topo img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:62% 50%;animation:chega 1.2s var(--ease) both}
+@keyframes chega{from{opacity:0;transform:scale(1.04);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+.etiqueta{position:absolute;right:14px;bottom:14px;font-size:1rem;color:rgba(243,238,228,.86);background:rgba(17,21,19,.62);padding:4px 10px;border-radius:999px;backdrop-filter:blur(6px)}
+.pratinho{position:absolute;left:16px;top:16px;width:116px;height:116px;border-radius:50%;background:var(--arroz);color:var(--nori);display:grid;place-content:center;text-align:center;line-height:1.1;box-shadow:0 0 0 7px var(--vermelho),0 22px 34px -16px rgba(0,0,0,.7);animation:gira .9s .35s var(--ease) both}
+.pratinho small{font-size:1rem;font-weight:600}
+.pratinho i{font-style:normal;font-size:1rem;font-weight:700}
+.pratinho b{font-family:var(--titulo);font-weight:400;font-size:1.5rem}
+@keyframes gira{from{opacity:0;transform:translateY(14px) rotate(-24deg) scale(.8)}to{opacity:1;transform:none}}
+
+/* Esteira */
+.esteira{background:var(--vermelho);color:#fff;overflow:hidden;padding-block:14px;position:relative}
+.trilho{display:flex;gap:12px;width:max-content;animation:roda 48s linear infinite;padding:0;list-style:none}
+.esteira:hover .trilho,.esteira:focus-within .trilho{animation-play-state:paused}
+.trilho li{flex:none}
+.trilho a{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:6px 18px 6px 8px;border-radius:999px;background:rgba(17,21,19,.18);text-decoration:none;font-weight:600;white-space:nowrap;transition:background-color .2s}
+.trilho a:hover{background:rgba(17,21,19,.34)}
+.trilho a i{width:34px;height:34px;border-radius:50%;background:var(--arroz);flex:none;box-shadow:inset 0 0 0 5px #fff,inset 0 0 0 9px var(--salmao)}
+.trilho a.c2 i{box-shadow:inset 0 0 0 5px #fff,inset 0 0 0 9px #2E7D5B}
+.trilho a.c3 i{box-shadow:inset 0 0 0 5px #fff,inset 0 0 0 9px var(--nori)}
+.trilho b{font-family:var(--titulo);font-weight:400;font-size:1.02rem}
+@keyframes roda{to{transform:translateX(-50%)}}
+
+/* Seções */
+section{padding-block:clamp(72px,11vw,132px)}
+.cab{display:grid;gap:14px;margin-bottom:40px;max-width:760px}
+.cab h2{font-size:clamp(2.1rem,7.4vw,3.9rem)}
+.cab p{color:var(--arroz-2);max-width:52ch;font-size:1.125rem}
+.ilustr{font-size:1rem;color:var(--arroz-3);margin-top:10px}
+
+/* Na mão */
+.mao-grade{display:grid;gap:44px}
+.mao-lista{display:grid;gap:12px;padding:0;list-style:none}
+.prato{display:grid;grid-template-columns:1fr auto;gap:4px 18px;align-items:baseline;padding:20px 22px;background:var(--nori-2);border-radius:16px;transition:background-color .2s,transform .35s var(--ease)}
+.prato:hover{background:var(--nori-3)}
+.prato h3{font-size:clamp(1.3rem,4.6vw,1.65rem)}
+.prato .preco{font-family:var(--titulo);font-size:1.25rem;color:var(--salmao)}
+.prato p{grid-column:1/-1;color:var(--arroz-2);font-size:1rem}
+.prato .dica{grid-column:1/-1;font-size:1rem;color:var(--arroz);display:inline-flex;align-items:center;gap:8px;margin-top:4px}
+.prato .dica::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--vermelho);flex:none}
+.mao-fotos{display:grid;gap:14px;align-content:start}
+.mao-fotos figure{position:relative;border-radius:18px;overflow:hidden;background:var(--nori-2)}
+.mao-fotos img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.mao-fotos figcaption{position:absolute;left:12px;bottom:12px;font-size:1rem;background:rgba(17,21,19,.7);color:var(--arroz);padding:4px 10px;border-radius:999px;backdrop-filter:blur(6px)}
+
+/* Pra quantos */
+.quantos{background:var(--arroz);color:var(--nori)}
+.quantos .cab p{color:#4C514D}
+.quantos-grade{display:grid;gap:36px;align-items:start}
+.foto-barca{position:relative;border-radius:20px;overflow:hidden}
+.foto-barca img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.foto-barca .etiqueta{color:#fff}
+.escolha{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.escolha button{min-height:48px;padding:0 20px;border-radius:999px;border:2px solid #CFC8BB;background:transparent;color:var(--nori);font:700 1rem var(--texto);cursor:pointer;transition:background-color .2s,border-color .2s,color .2s,transform .2s var(--ease)}
+.escolha button:hover{border-color:var(--nori)}
+.escolha button[aria-selected="true"]{background:var(--nori);border-color:var(--nori);color:var(--arroz)}
+.escolha button:active{transform:scale(.96)}
+.combos{display:grid;gap:12px;padding:0;list-style:none}
+.combo{background:#fff;border-radius:16px;padding:20px 20px 18px;box-shadow:0 16px 30px -24px rgba(17,21,19,.55);display:grid;gap:6px;animation:entra .5s var(--ease) both}
+.combo:nth-child(2){animation-delay:.06s}
+.combo:nth-child(3){animation-delay:.12s}
+@keyframes entra{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.combo .topo{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.combo h3{font-size:1.2rem;line-height:1.2}
+.combo .preco{font-family:var(--titulo);font-size:1.3rem;color:var(--vermelho-esc);white-space:nowrap}
+.combo p{color:#4C514D;font-size:1rem}
+.combo .gratis{font-size:1rem;font-weight:700;color:#1F6B4A}
+.combos[hidden]{display:none}
+.quantos .rodape-combos{margin-top:20px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+.quantos .rodape-combos p{font-size:1rem;color:#4C514D;max-width:46ch}
+
+/* Monte */
+.monte-grade{display:grid;gap:36px}
+.pecas{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;padding:0;list-style:none}
+.peca{background:var(--nori-2);border-radius:14px;padding:16px;display:grid;gap:2px}
+.peca span{color:var(--arroz-2);font-size:1rem}
+.peca b{font-family:var(--titulo);font-weight:400;font-size:1.2rem;color:var(--salmao)}
+.doce{background:var(--nori-2);border-radius:18px;padding:26px 24px;display:grid;gap:10px;align-content:start}
+.doce h3{font-size:1.6rem}
+.doce ul{padding:0;list-style:none;display:grid;gap:10px}
+.doce li{display:flex;justify-content:space-between;gap:16px;color:var(--arroz-2)}
+.doce li b{color:var(--arroz);font-weight:600;white-space:nowrap}
+
+/* Pagar e entregar */
+.pagar{background:var(--nori-2)}
+.pagar-grade{display:grid;gap:18px}
+.bloco{background:var(--nori);border-radius:18px;padding:26px 24px}
+.bloco h3{font-size:1.35rem;margin-bottom:12px}
+.bloco p,.bloco li{color:var(--arroz-2)}
+.bloco ul{padding-left:1.1em;display:grid;gap:6px}
+.bloco strong{color:var(--arroz);font-weight:600}
+.bloco a{color:var(--arroz);display:inline-flex;align-items:center;min-height:44px}
+
+/* Fim */
+.fim{text-align:center;padding-bottom:clamp(64px,9vw,110px)}
+.fim h2{font-size:clamp(2.4rem,10vw,5rem)}
+.fim h2 .v{color:var(--vermelho)}
+.fim p{margin:16px auto 0;max-width:38ch;color:var(--arroz-2);font-size:1.125rem}
+.fim .acoes{justify-content:center}
+footer{background:#0C0F0D;padding-block:36px 28px;color:var(--arroz-3);font-size:1rem}
+footer .col a{display:inline-flex;align-items:center;min-height:44px;justify-self:start}
+footer .wrap{display:grid;gap:22px}
+footer .col{display:grid;gap:6px}
+footer b{color:var(--arroz-2);font-weight:600}
+footer a{color:var(--arroz-2)}
+.pend{color:#E7B04A}
+
+/* Barra de pedido */
+.pedir-fixo{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:560px;margin-inline:auto;background:rgba(26,32,29,.92);backdrop-filter:blur(12px);border-radius:20px;padding:10px 10px 10px 18px;box-shadow:0 22px 40px -18px rgba(0,0,0,.8);transform:translateY(150%);transition:transform .5s var(--ease)}
+.pedir-fixo.on{transform:none}
+.pedir-fixo .txt{font-size:1rem;line-height:1.3;color:var(--arroz-2)}
+.pedir-fixo .txt b{display:block;color:var(--arroz);font-size:1rem}
+.pedir-fixo .btn{min-height:50px;padding:0 20px}
+
+@media (min-width:560px){.barra .btn{display:inline-flex}}
+@media (min-width:900px){
+  body{padding-bottom:0}
+  .abertura{grid-template-columns:1.05fr 1fr;align-items:center;gap:48px;padding-block:24px 88px}
+  h1{font-size:clamp(3.2rem,4.1vw,3.9rem)}
+  .foto-topo{margin:0 calc(-1*(100vw - min(1180px,100vw - 40px))/2) 0 0}
+  .foto-topo img{border-radius:24px 0 0 24px;aspect-ratio:5/4}
+  .pratinho{left:-40px;top:auto;bottom:40px;width:136px;height:136px}
+  .pratinho b{font-size:1.8rem}
+  .mao-grade{grid-template-columns:1.15fr .85fr;gap:56px}
+  .mao-fotos{position:sticky;top:24px}
+  .quantos-grade{grid-template-columns:.9fr 1.1fr;gap:56px}
+  .foto-barca{position:sticky;top:24px}
+  .monte-grade{grid-template-columns:1.3fr .7fr;gap:48px}
+  .pecas{grid-template-columns:repeat(4,1fr)}
+  .pagar-grade{grid-template-columns:repeat(3,1fr)}
+  footer .wrap{grid-template-columns:1.3fr 1fr 1fr}
+  .pedir-fixo{display:none}
+}
+@media (pointer:coarse){.trilho a{min-height:48px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .esteira{overflow-x:auto}
+  .trilho .dup{display:none}
+}
+</style>
+</head>
+<body>
+<a class="pular" href="#main">Pular para o conteúdo</a>
+
+<header class="wrap barra">
+  <a class="marca" href="#main" aria-label="Tokyo Sushi, início"><i aria-hidden="true"></i>TOKYO SUSHI</a>
+  <span class="status" id="status" aria-live="polite"><span class="luz" aria-hidden="true"></span><span id="status-txt">Até <b>23h30</b></span></span>
+  <a class="btn btn-pedir" href="https://app.anota.ai/m/_LyMSoC2w" target="_blank" rel="noopener">Pedir agora</a>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap abertura">
+    <div>
+      <h1><span>Tem sushi dog.</span><span class="s">Tem copo de sushi.</span><span class="v">Tem 100 peças.</span></h1>
+      <p class="chamada">O delivery do Tokyo Sushi em Ribeirão Preto: <strong>sem pedido mínimo</strong>, das 10h às 23h30. Você escolhe no cardápio, paga por Pix ou cartão e acompanha o pedido até a sua porta.</p>
+      <div class="acoes">
+        <a class="btn btn-pedir" href="https://app.anota.ai/m/_LyMSoC2w" target="_blank" rel="noopener">Fazer meu pedido
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-claro" href="#quantos">Combos por pessoa</a>
+      </div>
+      <ul class="fatos">
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>10h às 23h30</li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg>Pix, cartão ou dinheiro</li>
+        <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Ribeirânia, Ribeirão Preto</li>
+      </ul>
+    </div>
+    <div class="foto-topo">
+      <img src="img/topo-640.webp" srcset="img/topo-640.webp 640w, img/topo-1152.webp 1152w" sizes="(min-width:900px) 52vw, 100vw" width="1152" height="864" alt="Sushi dog empanado recheado com salmão, ao lado de um copo de sushi e hot rolls com molho tarê">
+      <div class="pratinho" aria-hidden="true"><small>Sushi dog</small><i>R$</i><b class="tab">41,90</b></div>
+      <span class="etiqueta">Imagem ilustrativa</span>
+    </div>
+  </div>
+
+  <nav class="esteira" aria-label="Pratos do cardápio">
+    <ul class="trilho">
+      <li><a href="#mao"><i aria-hidden="true"></i>Sushi dog <b class="tab">R$ 41,90</b></a></li>
+      <li><a href="#mao" class="c2"><i aria-hidden="true"></i>Copo de sushi 300 g <b class="tab">R$ 27,00</b></a></li>
+      <li><a href="#mao" class="c3"><i aria-hidden="true"></i>Sushi burguer <b class="tab">R$ 24,90</b></a></li>
+      <li><a href="#mao"><i aria-hidden="true"></i>Big temaki empanado <b class="tab">R$ 60,00</b></a></li>
+      <li><a href="#quantos" class="c2"><i aria-hidden="true"></i>27 peças de salmão <b class="tab">R$ 39,99</b></a></li>
+      <li><a href="#quantos" class="c3"><i aria-hidden="true"></i>Combo família, 100 peças <b class="tab">R$ 119,90</b></a></li>
+      <li><a href="#monte"><i aria-hidden="true"></i>Sashimi de salmão <b class="tab">R$ 4,00 a unidade</b></a></li>
+      <li><a href="#monte" class="c2"><i aria-hidden="true"></i>Hot de banana com Nutella <b class="tab">R$ 25,00</b></a></li>
+      <li class="dup" aria-hidden="true"><a href="#mao" tabindex="-1"><i></i>Sushi dog <b class="tab">R$ 41,90</b></a></li>
+      <li class="dup" aria-hidden="true"><a href="#mao" class="c2" tabindex="-1"><i></i>Copo de sushi 300 g <b class="tab">R$ 27,00</b></a></li>
+      <li class="dup" aria-hidden="true"><a href="#mao" class="c3" tabindex="-1"><i></i>Sushi burguer <b class="tab">R$ 24,90</b></a></li>
+      <li class="dup" aria-hidden="true"><a href="#mao" tabindex="-1"><i></i>Big temaki empanado <b class="tab">R$ 60,00</b></a></li>
+      <li class="dup" aria-hidden="true"><a href="#quantos" class="c2" tabindex="-1"><i></i>27 peças de salmão <b class="tab">R$ 39,99</b></a></li>
+      <li class="dup" aria-hidden="true"><a href="#quantos" class="c3" tabindex="-1"><i></i>Combo família, 100 peças <b class="tab">R$ 119,90</b></a></li>
+      <li class="dup" aria-hidden="true"><a href="#monte" tabindex="-1"><i></i>Sashimi de salmão <b class="tab">R$ 4,00 a unidade</b></a></li>
+      <li class="dup" aria-hidden="true"><a href="#monte" class="c2" tabindex="-1"><i></i>Hot de banana com Nutella <b class="tab">R$ 25,00</b></a></li>
+    </ul>
+  </nav>
+
+  <section id="mao">
+    <div class="wrap">
+      <div class="cab">
+        <h2>Sushi pra comer com a mão</h2>
+        <p>O lado street food do Tokyo não cabe em barca: vem em forma de cachorro-quente, de hambúrguer, no copo e no temaki empanado.</p>
+      </div>
+      <div class="mao-grade">
+        <ul class="mao-lista">
+          <li class="prato">
+            <h3>Sushi dog</h3><span class="preco tab">R$ 41,90</span>
+            <p>Rolo de sushi empanado de 20 cm, recheado com 120 g de salmão batido, cebola roxa, alface, molho tarê e gergelim.</p>
+            <span class="dica">No almoço, com crocante quentinho, sai por R$ 39,99</span>
+          </li>
+          <li class="prato">
+            <h3>Copo de sushi 300 g</h3><span class="preco tab">R$ 27,00</span>
+            <p>Arroz, salmão, cream cheese, cebolinha e gergelim. Prefere grelhado? Tem a versão com salmão grelhado e Doritos.</p>
+            <span class="dica">Copo grande de 600 g por R$ 44,90</span>
+          </li>
+          <li class="prato">
+            <h3>Sushi burguer</h3><span class="preco tab">R$ 24,90</span>
+            <p>Salmão cru com cream cheese e cebola roxa. Tem também o X Salmão, com salmão grelhado, pelo mesmo preço.</p>
+          </li>
+          <li class="prato">
+            <h3>Big temaki empanado</h3><span class="preco tab">R$ 60,00</span>
+            <p>Mais de meio quilo, crocante por fora e recheado de salmão com cebolinha. Dá pra dividir, se quiser.</p>
+          </li>
+          <li class="prato">
+            <h3>Hot roll, 10 unidades</h3><span class="preco tab">R$ 14,99</span>
+            <p>Salmão grelhado, arroz e cream cheese, empanado e frito na hora.</p>
+            <span class="dica">Preço de quinta a domingo</span>
+          </li>
+        </ul>
+        <div class="mao-fotos">
+          <figure>
+            <img src="img/hot-roll-640.webp" width="640" height="480" loading="lazy" decoding="async" alt="Hot rolls empanados com cream cheese, molho tarê e cebolinha num prato">
+            <figcaption>Foto do cardápio do Tokyo</figcaption>
+          </figure>
+          <a class="btn btn-pedir" href="https://app.anota.ai/m/_LyMSoC2w" target="_blank" rel="noopener">Pedir no cardápio
+            <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quantos" class="quantos">
+    <div class="wrap">
+      <div class="cab">
+        <h2>Vai comer quantas pessoas?</h2>
+        <p>Escolha abaixo e veja combos do tamanho da sua mesa.</p>
+      </div>
+      <div class="quantos-grade">
+        <div class="foto-barca">
+          <img src="img/barca-640.webp" srcset="img/barca-640.webp 640w, img/barca-1152.webp 1152w" sizes="(min-width:900px) 40vw, 100vw" width="1152" height="864" loading="lazy" decoding="async" alt="Barca de madeira com combinado só de salmão: sashimis, niguiris, uramakis e hot rolls">
+          <span class="etiqueta">Imagem ilustrativa</span>
+        </div>
+        <div>
+          <div class="escolha" role="tablist" aria-label="Quantas pessoas">
+            <button role="tab" id="t-1" aria-controls="p-1" aria-selected="true">Só eu</button>
+            <button role="tab" id="t-2" aria-controls="p-2" aria-selected="false" tabindex="-1">A dois</button>
+            <button role="tab" id="t-3" aria-controls="p-3" aria-selected="false" tabindex="-1">3 ou 4</button>
+            <button role="tab" id="t-4" aria-controls="p-4" aria-selected="false" tabindex="-1">Festa</button>
+          </div>
+          <ul class="combos" id="p-1" role="tabpanel" aria-labelledby="t-1">
+            <li class="combo"><div class="topo"><h3>27 peças de salmão</h3><span class="preco tab">R$ 39,99</span></div>
+              <p>7 niguiris, 5 hossomakis, 5 uramakis, 5 sashimis e 5 hot rolls.</p></li>
+            <li class="combo"><div class="topo"><h3>Copo de sushi 300 g + Coca-Cola 220 ml</h3><span class="preco tab">R$ 29,90</span></div>
+              <p>Salmão cru ou grelhado, arroz, cream cheese, cebolinha e gergelim.</p></li>
+            <li class="combo"><div class="topo"><h3>Low carb, 40 peças sem arroz</h3><span class="preco tab">R$ 80,00</span></div>
+              <p>Sashimis de salmão, sashimis maçaricados, kani e joe de pepino com tomate seco e cream cheese, mais um H2O Limoneto.</p></li>
+          </ul>
+          <ul class="combos" id="p-2" role="tabpanel" aria-labelledby="t-2" hidden>
+            <li class="combo"><div class="topo"><h3>Sushi Love Casal: 30 peças + 2 temakis</h3><span class="preco tab">R$ 84,99</span></div>
+              <p>2 temakis de salmão de 120 g, 8 sashimis (4 flambados), 12 joes (6 flambados) e 10 hot rolls, na barca.</p>
+              <span class="gratis">Entrega grátis</span></li>
+            <li class="combo"><div class="topo"><h3>40 peças de salmão + mini temaki empanado</h3><span class="preco tab">R$ 59,90</span></div>
+              <p>5 uramakis, 10 uramakis skin, 8 hossomakis, 2 niguiris especiais, 5 sashimis e 10 hot rolls.</p>
+              <span class="gratis">Entrega grátis</span></li>
+            <li class="combo"><div class="topo"><h3>Inverno maçaricado, 40 peças</h3><span class="preco tab">R$ 71,90</span></div>
+              <p>Sashimis, joes e niguiris de salmão maçaricados, niguiris skin, baterás e 15 hot rolls, na barca.</p>
+              <span class="gratis">Entrega grátis</span></li>
+          </ul>
+          <ul class="combos" id="p-3" role="tabpanel" aria-labelledby="t-3" hidden>
+            <li class="combo"><div class="topo"><h3>Tokyo Combo: 60 peças + sushi burguer</h3><span class="preco tab">R$ 74,99</span></div>
+              <p>Só salmão: uramakis, uramakis skin, hossomakis, niguiris, sashimis e 20 hot rolls, mais um sushi burguer de 100 g de salmão.</p></li>
+            <li class="combo"><div class="topo"><h3>Combo amigos</h3><span class="preco tab">R$ 84,99</span></div>
+              <p>3 temakis empanados de salmão grelhado, 20 hot rolls com Doritos e Coca-Cola 2 litros.</p>
+              <span class="gratis">Entrega grátis</span></li>
+            <li class="combo"><div class="topo"><h3>70 peças, o favorito só salmão</h3><span class="preco tab">R$ 74,99</span></div>
+              <p>Uramakis, uramakis skin, niguiris, acelga maki, hossomakis, sashimis, joes e 20 hot rolls.</p></li>
+          </ul>
+          <ul class="combos" id="p-4" role="tabpanel" aria-labelledby="t-4" hidden>
+            <li class="combo"><div class="topo"><h3>Combo família, 100 peças + Coca-Cola 2 litros</h3><span class="preco tab">R$ 119,90</span></div>
+              <p>Sashimis, niguiris, uramakis, tomato roll, hossomakis e 30 hot rolls, com 5 hots de Nutella de brinde.</p>
+              <span class="gratis">Entrega grátis</span></li>
+            <li class="combo"><div class="topo"><h3>Faça a festa: 200 peças</h3><span class="preco tab">R$ 199,90</span></div>
+              <p>Do tradicional às especialidades: sashimi, uramaki, hossomaki, hot roll com couve, califórnia, skin, kani e mais.</p></li>
+            <li class="combo"><div class="topo"><h3>100 peças + 4 mini temakis</h3><span class="preco tab">R$ 174,90</span></div>
+              <p>Niguiris, uramakis, kappamaki, kani e 20 hot rolls, com 4 mini temakis do sabor que você escolher.</p></li>
+          </ul>
+          <div class="rodape-combos">
+            <a class="btn btn-pedir" href="https://app.anota.ai/m/_LyMSoC2w" target="_blank" rel="noopener">Escolher meu combo
+              <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <p>São dezenas de combos no cardápio. Preços conferidos em 10/12/2026; o valor que vale é o que aparece no pedido.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="monte">
+    <div class="wrap">
+      <div class="cab">
+        <h2>Ou monte o seu, peça por peça</h2>
+        <p>Só gosta de sashimi? Não come pepino? No cardápio você escolhe a quantidade de cada peça e paga só o que pediu.</p>
+      </div>
+      <div class="monte-grade">
+        <ul class="pecas">
+          <li class="peca"><span>Sashimi de salmão</span><b class="tab">R$ 4,00</b></li>
+          <li class="peca"><span>Joe de salmão</span><b class="tab">R$ 4,00</b></li>
+          <li class="peca"><span>Niguiri de salmão</span><b class="tab">R$ 3,50</b></li>
+          <li class="peca"><span>Niguiri maçaricado</span><b class="tab">R$ 3,50</b></li>
+          <li class="peca"><span>Uramaki de salmão</span><b class="tab">R$ 3,00</b></li>
+          <li class="peca"><span>Fry cheese de salmão</span><b class="tab">R$ 2,50</b></li>
+          <li class="peca"><span>Hot roll com couve</span><b class="tab">R$ 1,50</b></li>
+          <li class="peca"><span>Hossomaki de salmão</span><b class="tab">R$ 1,50</b></li>
+        </ul>
+        <div class="doce">
+          <h3>E pra fechar, doce</h3>
+          <ul>
+            <li>Hot de banana com Nutella, 10 un. <b class="tab">R$ 25,00</b></li>
+            <li>Sushi dog de Nutella e M&amp;M <b class="tab">R$ 30,00</b></li>
+            <li>Hot temaki de avelã com banana <b class="tab">R$ 30,00</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pagar">
+    <div class="wrap">
+      <div class="cab">
+        <h2>Como chega até você</h2>
+      </div>
+      <div class="pagar-grade">
+        <div class="bloco">
+          <h3>Pedido</h3>
+          <p>Pelo cardápio digital, <strong>sem pedido mínimo</strong>. Você vê a taxa de entrega do seu endereço antes de confirmar e acompanha o status do pedido.</p>
+        </div>
+        <div class="bloco">
+          <h3>Pagamento</h3>
+          <ul>
+            <li><strong>Online:</strong> Pix, cartão de crédito, Google Pay e Nubank.</li>
+            <li><strong>Na entrega:</strong> dinheiro ou cartão (Visa, Mastercard, Elo, Amex, Hipercard, Diners e outros).</li>
+          </ul>
+        </div>
+        <div class="bloco">
+          <h3>Onde estamos</h3>
+          <p>Av. Presidente Kennedy, 1500, Ribeirânia, Ribeirão Preto, SP, CEP 14025-480.</p>
+          <p style="margin-top:10px">Das 10h às 23h30.</p>
+          <!-- PENDENTE JOSÉ: confirmar se abre todos os dias (a bio e o cardápio só dizem 10h às 23h30); o aviso de aberto/fechado considera todos os dias -->
+          <p style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Presidente+Kennedy+1500+Ribeir%C3%A3o+Preto" target="_blank" rel="noopener">Abrir no mapa</a> · <a href="https://www.instagram.com/tokyo.sushi.deliivery/" target="_blank" rel="noopener">Instagram</a></p>
+          <!-- PENDENTE JOSÉ: número de WhatsApp da casa (a bio diz "peça no WhatsApp", mas o número não aparece em público). Quando tiver, criar botão https://wa.me/55DDDNUMERO -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="fim">
+    <div class="wrap">
+      <h2>Bateu a vontade? <span class="v">Pede agora.</span></h2>
+      <p>O cardápio inteiro está a um toque, com todos os combos, as bebidas e as ofertas do Fidelidade Tokyo.</p>
+      <div class="acoes">
+        <a class="btn btn-pedir" href="https://app.anota.ai/m/_LyMSoC2w" target="_blank" rel="noopener">Fazer meu pedido
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="col">
+      <b>Tokyo Sushi Delivery</b>
+      <span>Av. Presidente Kennedy, 1500, Ribeirânia, Ribeirão Preto, SP</span>
+      <span class="pend">Razão social e CNPJ: aguardando dados da casa</span>
+      <span class="pend">Telefone ou WhatsApp: aguardando dados da casa</span>
+    </div>
+    <div class="col">
+      <b>Pedidos</b>
+      <a href="https://app.anota.ai/m/_LyMSoC2w" target="_blank" rel="noopener">Cardápio digital</a>
+      <a href="https://www.instagram.com/tokyo.sushi.deliivery/" target="_blank" rel="noopener">@tokyo.sushi.deliivery</a>
+    </div>
+    <div class="col">
+      <b>Sobre este site</b>
+      <a href="privacidade.html">Política de privacidade</a>
+      <span>Fotos marcadas como ilustrativas foram geradas por inteligência artificial e podem ser diferentes do prato servido.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="pedir-fixo" id="pedir-fixo">
+  <span class="txt"><b>Tokyo Sushi</b><span id="fixo-txt">Delivery das 10h às 23h30</span></span>
+  <a class="btn btn-pedir" href="https://app.anota.ai/m/_LyMSoC2w" target="_blank" rel="noopener">Fazer pedido</a>
+</div>
+
+<script>
+(function(){
+  // Aberto ou fechado, no horário de Brasília (10h às 23h30)
+  function agoraSP(){
+    var p=new Intl.DateTimeFormat('pt-BR',{timeZone:'America/Sao_Paulo',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+    var h=+p.find(function(x){return x.type==='hour'}).value, m=+p.find(function(x){return x.type==='minute'}).value;
+    return h*60+m;
+  }
+  function status(){
+    var t=agoraSP(), aberto=t>=600&&t<1410, el=document.getElementById('status'), tx=document.getElementById('status-txt'), fx=document.getElementById('fixo-txt');
+    el.classList.toggle('fechado',!aberto);
+    if(aberto){tx.innerHTML='Aberto até <b>23h30</b>';fx.textContent='Aberto agora, até 23h30';}
+    else{tx.innerHTML='Abre às <b>10h</b>';fx.textContent='Fechado agora, abre às 10h';}
+  }
+  try{status();setInterval(status,60000);}catch(e){}
+
+  // Barra fixa aparece depois do topo
+  var fixo=document.getElementById('pedir-fixo'), topo=document.querySelector('.abertura .acoes');
+  if('IntersectionObserver' in window&&topo){
+    new IntersectionObserver(function(e){fixo.classList.toggle('on',!e[0].isIntersecting&&e[0].boundingClientRect.top<0);}).observe(topo);
+  }else{fixo.classList.add('on');}
+
+  // Pra quantos?
+  var abas=[].slice.call(document.querySelectorAll('.escolha [role=tab]'));
+  function escolhe(b,foco){
+    abas.forEach(function(x){var on=x===b;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});
+    if(foco)b.focus();
+  }
+  abas.forEach(function(b,i){
+    b.addEventListener('click',function(){escolhe(b)});
+    b.addEventListener('keydown',function(e){
+      var n=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;
+      if(n){e.preventDefault();escolhe(abas[(i+n+abas.length)%abas.length],true);}
+    });
+  });
+})();
+</script>
+</body>
+</html>
