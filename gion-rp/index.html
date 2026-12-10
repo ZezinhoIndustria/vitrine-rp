@@ -56,6 +56,10 @@ svg.i{width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-wi
 .marca span{font-size:1rem;letter-spacing:.08em;text-transform:uppercase;color:#C9CCE0}
 .barra .tel{display:inline-flex;align-items:center;gap:8px;min-height:44px;text-decoration:none;font-weight:600;font-variant-numeric:tabular-nums;color:#fff}
 .barra .tel span{display:none}
+.nav-topo{display:none;gap:4px}
+.nav-topo a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:10px;text-decoration:none;color:#D7D9EA;font-weight:600}
+.nav-topo a:hover{color:#fff;background:rgba(255,255,255,.08)}
+.ver-menu{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;color:var(--acafrao);font-weight:700;text-underline-offset:4px}
 .abertura{display:grid;gap:24px;padding-block:clamp(16px,5vw,56px) clamp(48px,8vw,96px)}
 .selo-casa{display:inline-flex;align-items:center;gap:8px;font-size:1rem;color:#D7D9EA}
 .selo-casa b{color:var(--acafrao);font-weight:700}
@@ -149,14 +153,76 @@ legend,.rotulo{font-weight:700;font-size:1rem;margin-bottom:10px;display:block}
 .foto-delivery img{width:100%;aspect-ratio:3/2;object-fit:cover}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .chips span{background:var(--papel);border-radius:999px;padding:8px 14px;font-size:1rem;font-weight:600;box-shadow:inset 0 0 0 1.5px var(--arroz-2)}
-.pratos{display:grid;gap:12px;margin-top:36px}
-.item{display:grid;grid-template-columns:1fr auto;gap:6px 16px;align-items:baseline;background:var(--papel);border-radius:16px;padding:16px 18px;text-decoration:none;transition:transform .25s var(--ease),box-shadow .25s}
-.item:hover{transform:translateY(-2px);box-shadow:0 16px 30px -22px rgba(27,33,64,.5)}
-.item h3{font-family:var(--display);font-size:1.2rem;line-height:1.2;letter-spacing:-.01em}
-.item .valor{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
-.item p{grid-column:1/-1;font-size:1rem;color:var(--tinta-2)}
 .delivery-acao{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;align-items:center}
 .delivery-acao p{font-size:1rem;color:var(--tinta-2);flex:1 1 260px}
+
+/* A casa */
+.casa{background:var(--papel)}
+.casa-grade{display:grid;gap:32px}
+.casa-grade>*{min-width:0}
+.casa-texto p{margin-top:14px;color:var(--tinta-2);max-width:54ch}
+.casa-texto .lema{font-family:var(--display);font-weight:700;font-size:1.35rem;color:var(--tinta);letter-spacing:-.01em}
+.galeria{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;margin-inline:-20px;padding-inline:20px;padding-bottom:6px;scrollbar-width:none}
+.galeria::-webkit-scrollbar{display:none}
+.galeria figure{flex:0 0 min(64vw,280px);scroll-snap-align:start}
+.galeria img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;background:var(--arroz-2)}
+.galeria figcaption{margin-top:8px;font-size:1rem;color:var(--tinta-2)}
+.credito{margin-top:6px;font-size:1rem;color:var(--tinta-2)}
+.credito a,.vazio a{display:inline-flex;align-items:center;min-height:44px}
+
+/* Cardápio */
+.cardapio{padding-bottom:clamp(48px,8vw,96px)}
+.busca{position:relative;margin-top:28px;max-width:560px}
+.busca label{display:block;font-weight:700;margin-bottom:8px}
+.busca input{width:100%;min-height:52px;padding:0 48px 0 16px;border:0;border-radius:14px;background:var(--papel);box-shadow:inset 0 0 0 1.5px #D9D5CA;font:400 1.0625rem/1.2 var(--texto);color:var(--tinta);-webkit-appearance:none;appearance:none}
+.busca input:focus{outline:3px solid var(--acafrao);outline-offset:2px}
+.busca input::-webkit-search-cancel-button{display:none}
+.busca .limpar{position:absolute;right:4px;bottom:4px;width:44px;height:44px;border:0;border-radius:12px;background:transparent;color:var(--tinta-2);font:700 1.4rem/1 var(--texto);cursor:pointer}
+.busca .limpar[hidden]{display:none}
+.abas{position:sticky;top:0;z-index:5;margin-top:20px;margin-inline:-20px;padding:10px 20px;background:rgba(246,244,239,.96);backdrop-filter:blur(8px);display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity}
+.abas::-webkit-scrollbar{display:none}
+.abas button{flex:none;scroll-snap-align:start;min-height:44px;padding:0 16px;border:0;border-radius:999px;background:var(--papel);box-shadow:inset 0 0 0 1.5px var(--arroz-2);font:600 1rem/1 var(--texto);color:var(--tinta);cursor:pointer;white-space:nowrap;transition:background-color .2s,color .2s}
+.abas button[aria-selected="true"]{background:var(--noite);color:#fff;box-shadow:none}
+.abas.apagadas button{opacity:.45}
+.painel{margin-top:8px;min-height:40vh}
+.painel:focus{outline:none}
+.sec-menu{padding-top:28px}
+.sec-menu>h3{font-size:clamp(1.6rem,5vw,2.1rem)}
+.sec-menu .nota{margin-top:6px;color:var(--tinta-2);max-width:60ch}
+.sec-menu h4.grupo{font-family:var(--texto);font-size:1rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--acafrao-texto);margin-top:22px}
+.lista{list-style:none;padding:0;display:grid;gap:10px;margin-top:14px}
+.pi{background:var(--papel);border-radius:16px;padding:14px 16px}
+.pi-topo{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.pi-topo h5{font-family:var(--display);font-size:1.15rem;line-height:1.25;letter-spacing:-.01em}
+.pi-topo h5 small{font-family:var(--texto);font-weight:400;font-size:1rem;color:var(--tinta-2);letter-spacing:0;white-space:nowrap}
+.pi-topo b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.pi p{margin-top:4px;font-size:1rem;color:var(--tinta-2)}
+.tams{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tams li{display:flex;flex-direction:column;line-height:1.25;background:var(--arroz);border-radius:10px;padding:6px 10px;font-size:1rem}
+.tams li span{color:var(--tinta-2)}
+.tams li b{font-variant-numeric:tabular-nums}
+.res-aba{font-family:var(--texto);font-size:1rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta-2);margin-top:28px}
+.vazio{margin-top:28px;background:var(--papel);border-radius:16px;padding:20px}
+.vazio a{font-weight:700}
+.menu-acao{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:28px}
+.menu-acao p{flex:1 1 260px;font-size:1rem;color:var(--tinta-2)}
+.noscript-menu{margin-top:20px;background:var(--papel);border-radius:16px;padding:20px}
+
+/* Perguntas */
+.faq{background:var(--papel)}
+.perguntas{margin-top:32px;display:grid;gap:10px;max-width:820px}
+.perguntas details{background:var(--arroz);border-radius:16px}
+.perguntas summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;padding:14px 18px;font-weight:700;cursor:pointer}
+.perguntas summary::-webkit-details-marker{display:none}
+.perguntas summary::after{content:"+";flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--papel);font-size:1.3rem;line-height:1;transition:transform .25s var(--ease)}
+.perguntas details[open] summary::after{transform:rotate(45deg)}
+.perguntas details p{padding:0 18px 18px;color:var(--tinta-2);max-width:64ch}
+
+/* Mapa */
+.mapa{margin-top:22px;border-radius:18px;overflow:hidden;background:var(--noite-2);color:#fff;min-height:220px;display:grid;place-items:center;text-align:center;padding:24px}
+.mapa p{margin-top:10px;font-size:1rem;color:#C9CCE0;max-width:36ch}
+.mapa.aberto{padding:0;min-height:0}
+.mapa iframe{display:block;width:100%;height:320px;border:0}
 
 /* Fim de ano */
 .fim-ano{background:var(--noite);color:#fff}
@@ -197,9 +263,14 @@ footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
 
 @media (min-width:600px){
   .regras-grade{grid-template-columns:1fr 1fr}
-  .pratos{grid-template-columns:1fr 1fr}
   .datas{grid-template-columns:repeat(3,1fr)}
   .barra .tel span{display:inline}
+  .lista{grid-template-columns:1fr 1fr}
+}
+@media (min-width:760px){
+  .galeria{margin-inline:0;padding-inline:0;overflow:visible}
+  .galeria figure{flex:1 1 0}
+  .abas{margin-inline:0;padding-inline:0}
 }
 @media (min-width:960px){
   body{padding-bottom:0}
@@ -216,8 +287,10 @@ footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
   .prato-conta{position:sticky;top:24px;padding:36px 32px 32px}
   .regras-grade{grid-template-columns:1.2fr 1fr 1fr}
   .delivery-topo{grid-template-columns:1fr 1fr;gap:56px}
-  .pratos{grid-template-columns:repeat(3,1fr)}
   .onde-grade{grid-template-columns:1.3fr 1fr;align-items:start}
+  .casa-grade{grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+  .lista{grid-template-columns:repeat(3,1fr)}
+  .nav-topo{display:flex}
   .horarios{grid-template-columns:1fr 1fr}
   footer .wrap{grid-template-columns:1fr auto;align-items:end}
 }
@@ -242,6 +315,7 @@ footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
   <div class="wrap">
     <nav class="barra" aria-label="Contato">
       <a class="marca" href="#"><b>Gion</b><span>Culinária japonesa</span></a>
+      <div class="nav-topo"><a href="#conta">Buffet</a><a href="#cardapio">Cardápio</a><a href="#delivery">Delivery</a><a href="#onde">Onde fica</a></div>
       <a class="tel" href="https://wa.me/5516999942553" data-ev="whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp (16) 99994-2553"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg><span>(16) 99994-2553</span></a>
     </nav>
     <div class="abertura">
@@ -259,6 +333,7 @@ footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
           <a class="btn btn-acafrao" href="#conta">Ver quanto fica</a>
           <a class="btn btn-vazado" href="https://wa.me/5516999942553?text=Ol%C3%A1%2C%20Gion!%20Quero%20reservar%20uma%20mesa." data-ev="reserva" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg>Reservar no WhatsApp</a>
         </div>
+        <a class="ver-menu" href="#cardapio">Ver o cardápio completo com preços</a>
         <ul class="fatos">
           <li><svg class="i" aria-hidden="true"><use href="#i-relogio"/></svg>Almoço e jantar, de terça a sábado</li>
           <li><svg class="i" aria-hidden="true"><use href="#i-pino"/></svg>R. Júlio Prestes, 1045, Jardim Sumaré</li>
@@ -350,13 +425,56 @@ footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
     </div>
   </section>
 
+  <section class="casa" id="casa" aria-labelledby="t-casa">
+    <div class="wrap casa-grade">
+      <div class="casa-texto sobe">
+        <p class="kicker">A casa</p>
+        <h2 id="t-casa" style="font-size:clamp(2.1rem,7vw,3.4rem);margin-top:10px">18 anos de culinária japonesa em Ribeirão Preto</h2>
+        <p>O Gion serve em Ribeirão Preto o melhor da culinária japonesa, tradicional e moderna. São 18 anos no Jardim Sumaré, um ponto de encontro para almoços entre amigos, jantares em família e confraternizações.</p>
+        <p>No buffet à vontade, são mais de 60 opções entre saladas, frituras, sushis e pratos quentes, e você se serve quantas vezes quiser.</p>
+        <p class="lema">Gion, muito além do sabor.</p>
+      </div>
+      <div class="sobe">
+        <div class="galeria">
+          <figure><img src="img/salao-360.webp" width="361" height="490" loading="lazy" decoding="async" alt="Salão do Gion com mesas de madeira, paredes vermelhas e clientes almoçando"><figcaption>O salão</figcaption></figure>
+          <figure><img src="img/niguiris-360.webp" width="361" height="400" loading="lazy" decoding="async" alt="Bandeja do buffet com fileiras de niguiris de salmão com cream cheese e cebolinha"><figcaption>Niguiris do buffet</figcaption></figure>
+          <figure><img src="img/joes-360.webp" width="361" height="410" loading="lazy" decoding="async" alt="Bandeja do buffet com joes de pepino e de salmão finalizados com tarê e ovas"><figcaption>Joes do buffet</figcaption></figure>
+        </div>
+        <p class="credito">Fotos publicadas pelo Gion no Instagram <a href="https://www.instagram.com/gionrp/" target="_blank" rel="noopener" data-ev="instagram">@gionrp</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cardapio" id="cardapio" aria-labelledby="t-cardapio">
+    <div class="wrap">
+      <div class="cab sobe">
+        <p class="kicker">Cardápio completo</p>
+        <h2 id="t-cardapio">Tudo o que sai da cozinha do Gion</h2>
+        <p>Preços do cardápio online da casa, para delivery e retirada. Busque pelo nome ou toque na categoria.</p>
+      </div>
+      <div class="busca" role="search">
+        <label for="busca">Buscar no cardápio</label>
+        <input type="search" id="busca" placeholder="Ex.: salmão, temaki, yakissoba" autocomplete="off" enterkeyhint="search">
+        <button type="button" class="limpar" id="limpar" aria-label="Limpar a busca" hidden>×</button>
+      </div>
+      <div class="abas" id="abas" role="tablist" aria-label="Categorias do cardápio"></div>
+      <div class="painel" id="painel" role="tabpanel" tabindex="-1" aria-live="polite"></div>
+      <noscript><p class="noscript-menu">Para ver o cardápio completo, abra o <a href="https://bit.ly/xmenugion">cardápio online do Gion</a>.</p></noscript>
+      <div class="menu-acao">
+        <a class="btn btn-noite" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-moto"/></svg>Fazer o pedido online</a>
+        <p>Valores conferidos no cardápio online do Gion em 10/12/2026. Podem mudar sem aviso; o valor que vale é o do momento do pedido.</p>
+      </div>
+    </div>
+  </section>
+<script type="application/json" id="menu-dados">[{"id":"entradas","nome":"Entradas","secoes":[{"t":"Entradas frias","grupos":[{"t":null,"itens":[{"n":"Sake krispies","d":"","v":[["100 g",47.9],["200 g",86.9]]},{"n":"Carpaccio de salmão","d":"Finas fatias de salmão com molho ponzu.","v":[["5 fatias",15.9],["10 fatias",29.9],["15 fatias",39.9],["20 fatias",49.9]]},{"n":"Carpaccio de salmão trufado","d":"Finas fatias de salmão ao molho trufado.","v":[["5 fatias",16.9],["10 fatias",30.9],["15 fatias",44.9],["20 fatias",57.9]]},{"n":"Tibi","d":"Mandioquinha-salsa crocante com salmão picadinho e cream cheese.","v":[["50 g",19.9],["150 g",49.9]]},{"n":"Salada de bifum","d":"Macarrão de arroz, omelete, cebola, cenoura, pepino e kani.","v":[["50 g",9.99],["200 g",24.99],["500 g",45.9],["1 kg",79.9]]},{"n":"Ceviche peruano","d":"Peixe branco marinado no limão, finalizado com alho-poró, cebola roxa e tomate-cereja.","v":[["50 g",11.9],["200 g",37.9]]},{"n":"Ceviche de salmão","d":"Finas fatias de salmão marinadas no limão, finalizadas com azeite, salsinha, tomate-cereja e cebola roxa.","v":[["5 fatias",15.7],["10 fatias",29.7],["15 fatias",43.7],["20 fatias",54.7]]},{"n":"Ceviche de peixe branco","d":"Finas fatias de peixe branco marinadas no limão, finalizadas com azeite, salsinha, tomate-cereja e cebola roxa.","v":[["5 fatias",10.97],["10 fatias",21.27],["15 fatias",29.97],["20 fatias",39.7]]},{"n":"Sunomono","d":"Pepino em conserva de molho agridoce.","v":[["50 g",7.9],["200 g",22.9]]}]}]},{"t":"Entradas quentes","grupos":[{"t":null,"itens":[{"n":"Edamame","d":"Soja verde cozida finalizada com sal grosso.","v":[["50 g",9.9],["200 g",25.9]]},{"n":"Tempurá de legumes","d":"Legumes fritos em massa de farinha e água.","v":[["1 unidade",4.7],["6 unidades",24.7]]},{"n":"Camarão empanado","d":"Camarões fritos em massa de farinha e água.","v":[["1 unidade",14.1],["6 unidades",84.7]]},{"n":"Harumaki frango com legumes","d":"Frango e legumes enrolados em massa de farinha e fritos.","v":[["2 unidades",12.7],["4 unidades",24.7],["6 unidades",34.9]]},{"n":"Harumaki carne com legumes","d":"Carne e legumes enrolados em massa de farinha e fritos.","v":[["2 unidades",12.9],["4 unidades",24.9],["6 unidades",34.9]]},{"n":"Harumaki camarão com legumes","d":"Camarão e legumes enrolados em massa de farinha e fritos.","v":[["2 unidades",15.9],["4 unidades",27.9],["6 unidades",37.9]]},{"n":"Harumaki camarão com cream cheese","d":"Camarão e cream cheese enrolados em massa de farinha e fritos.","v":[["6 unidades",37.9]]},{"n":"Harumaki goiabada com queijo","d":"Goiabada com queijo enrolados em massa de farinha e fritos.","v":[["2 unidades",6.9],["4 unidades",12.9],["6 unidades",16.7]]},{"n":"Harumaki de queijo","d":"Queijo enrolado em massa de farinha e frito.","v":[["2 unidades",3.5],["4 unidades",12.9],["6 unidades",16.9]]},{"n":"Harumaki de legumes","d":"Legumes enrolados em massa de farinha e fritos.","v":[["2 unidades",10.9],["4 unidades",18.9],["6 unidades",25.9]]},{"n":"Guioza","d":"Guioza de carne suína.","v":[["1 unidade",4.9],["6 unidades",24.9]]},{"n":"Isca de frango","d":"","v":[["100 g",12.9],["200 g",19.9]]},{"n":"Isca de peixe","d":"","v":[["100 g",17.9],["200 g",24.9]]},{"n":"Karaguê","d":"Filé de coxa e sobrecoxa ao modo oriental.","v":[["100 g",17.9],["200 g",24.9]]},{"n":"Pastel de carne","d":"","v":[["6 unidades",21.9]]},{"n":"Pastel de queijo","d":"","v":[["6 unidades",16.9]]}]}]}]},{"id":"sushis","nome":"Sushis","secoes":[{"t":"Hossomakis","grupos":[{"t":null,"itens":[{"n":"Tekkamaki","d":"Enrolado de atum em alga e arroz.","v":[["2 unidades",5.9],["4 unidades",10.9],["8 unidades",19.9]]},{"n":"Kanimaki","d":"Enrolado de kani em arroz e alga.","v":[["2 unidades",3.9],["4 unidades",6.9],["8 unidades",11.9]]},{"n":"Sakemaki","d":"Enrolado de salmão em alga e arroz.","v":[["2 unidades",5.9],["4 unidades",10.9],["8 unidades",19.9]]},{"n":"Kappamaki","d":"Enrolado de pepino em alga e arroz.","v":[["2 unidades",3],["4 unidades",5.9],["8 unidades",10.9]]},{"n":"Ebimaki","d":"Enrolado de camarão em alga e arroz.","v":[["2 unidades",6.9],["4 unidades",11.9],["8 unidades",20.9]]},{"n":"Ebimaki fry","d":"Enrolado de camarão em alga e arroz frito.","v":[["2 unidades",6.9],["4 unidades",12.9],["8 unidades",22.9]]}]}]},{"t":"Uramakis","grupos":[{"t":null,"itens":[{"n":"Uramaki Califórnia","d":"Enrolado de kani, cenoura, pepino e manga.","v":[["2 unidades",6.9],["5 unidades",13.9],["10 unidades",21.9]]},{"n":"Uramaki skin","d":"Enrolado de salmão e cream cheese com skin triturado, fatia de limão e tarê.","v":[["2 unidades",6.9],["5 unidades",12.9],["10 unidades",23.9]]},{"n":"Uramaki tomato","d":"Enrolado de tomate seco, cream cheese e rúcula.","v":[["2 unidades",7.9],["5 unidades",12.9],["10 unidades",23.9]]},{"n":"Uramaki de salmão com cream cheese","d":"Salmão com cream cheese envolvido em nori.","v":[["2 unidades",9.9],["5 unidades",21.9],["10 unidades",36]]},{"n":"Uramaki de peixe grelhado","d":"Peixe grelhado coberto com salmão, maionese e cebolinha, envolvido em nori.","v":[["2 unidades",9.9],["5 unidades",23.9],["10 unidades",45.9]]},{"n":"Uramaki biquinho","d":"Peixe grelhado com cream cheese e pimenta biquinho envolvido em nori.","v":[["2 unidades",7.9],["5 unidades",17.9],["10 unidades",32.9]]},{"n":"Uramaki de peixe grelhado com tarê","d":"Peixe grelhado com cream cheese e tarê envolvido em nori.","v":[["2 unidades",8],["5 unidades",17.9],["10 unidades",32.9]]},{"n":"Uramaki de salmão","d":"Enrolado de alga e arroz por fora recheado com salmão.","v":[["2 unidades",10.9],["5 unidades",24.9],["10 unidades",42.9]]},{"n":"Uramaki ebiten","d":"Enrolado de alga e arroz por fora, com ovas de peixe voador, recheado de camarão empanado.","v":[["2 unidades",9.9],["5 unidades",24.9],["10 unidades",49.9]]},{"n":"Uramaki de salmão especial","d":"Enrolado de alga e arroz por fora recheado com salmão especial com palha de alho-poró.","v":[["2 unidades",10.9],["5 unidades",24.9],["10 unidades",43.9]]},{"n":"Uramaki de salmão com couve","d":"Enrolado de alga e arroz por fora, recheado com salmão e crispies de couve.","v":[["2 unidades",9.9],["5 unidades",19.9],["10 unidades",30]]},{"n":"Uramaki de atum","d":"Enrolado de alga e arroz por fora recheado com atum.","v":[["2 unidades",8.9],["5 unidades",24.9],["10 unidades",42.9]]},{"n":"Uramaki de salmão grelhado","d":"Enrolado de alga e arroz por fora recheado com salmão grelhado.","v":[["2 unidades",10.9],["5 unidades",24.9],["10 unidades",42.9]]}]}]},{"t":"Joes","grupos":[{"t":null,"itens":[{"n":"Joe kyuri de salmão","d":"Arroz enrolado no pepino coberto com salmão picado e cebolinha.","v":[["2 unidades",9.9],["4 unidades",17.9],["8 unidades",31.9]]},{"n":"Joe kyuri de salmão grelhado","d":"Arroz enrolado no pepino coberto com salmão grelhado picado e cebolinha.","v":[["2 unidades",9.9],["4 unidades",17.9],["8 unidades",31.9]]},{"n":"Joe kyuri de shimeji","d":"Arroz enrolado no pepino coberto com cream cheese e shimeji.","v":[["2 unidades",6.9],["4 unidades",13.9],["8 unidades",25.9]]},{"n":"Joe kyuri de abacaxi picante","d":"Arroz enrolado no pepino coberto com cream cheese e geleia de abacaxi picante.","v":[["2 unidades",6.9],["4 unidades",12.9],["8 unidades",25.9]]},{"n":"Joe kyuri de camarão","d":"Arroz enrolado no pepino coberto com camarão, cream cheese e geleia de pimenta.","v":[["2 unidades",9.9],["4 unidades",17.9],["8 unidades",31.9]]},{"n":"Joe skin","d":"Arroz enrolado no salmão, coberto com molho tarê, limão e skin (pele de salmão frita).","v":[["2 unidades",10.9],["4 unidades",19.9],["8 unidades",36.9]]},{"n":"Joe couve","d":"Joe de salmão com couve.","v":[["2 unidades",10.9],["4 unidades",19.9],["8 unidades",36.9]]},{"n":"Joe alho-poró","d":"Joe de salmão com alho-poró.","v":[["2 unidades",10.9],["4 unidades",19.9],["8 unidades",36.9]]},{"n":"Joe abacaxi picante","d":"Arroz enrolado no salmão coberto com geleia de abacaxi picante.","v":[["2 unidades",10.9],["4 unidades",19.9],["8 unidades",36.9]]},{"n":"Joe geleia de frutas vermelhas","d":"Cream cheese, manjericão e geleia de frutas vermelhas.","v":[["2 unidades",10.9],["4 unidades",19.9],["8 unidades",36.9]]},{"n":"Joe geleia de maracujá","d":"Joe maçaricado coberto de cream cheese, geleia de maracujá e castanha.","v":[["2 unidades",10.9],["4 unidades",19.9],["8 unidades",36.9]]},{"n":"Joe shimeji","d":"Arroz enrolado no salmão coberto com shimeji, cebolinha e cream cheese.","v":[["2 unidades",8.9],["4 unidades",17.9],["8 unidades",34.9]]},{"n":"Joe amêndoas","d":"Arroz enrolado no salmão coberto com amêndoas laminadas e cream cheese.","v":[["2 unidades",10.9],["4 unidades",19.9],["8 unidades",36.9]]},{"n":"Joe salmão","d":"Arroz enrolado no salmão coberto com salmão.","v":[["2 unidades",10.9],["4 unidades",19.9],["8 unidades",36.9]]},{"n":"Joe salmão grelhado","d":"Arroz enrolado no salmão coberto com salmão grelhado, tarê e cebolinha.","v":[["2 unidades",10.9],["4 unidades",19.9],["8 unidades",36.9]]},{"n":"Joe de limão","d":"Joe com base de peixe branco maçaricado, cream cheese e mousse de limão.","v":[["2 unidades",9.9],["4 unidades",17.9],["8 unidades",31.9]]},{"n":"Joe de camarão","d":"Arroz enrolado no salmão coberto com camarão.","v":[["2 unidades",10.9],["4 unidades",19.9],["8 unidades",36.9]]},{"n":"Joe de atum","d":"Arroz enrolado em atum, com cobertura de atum picado e temperado.","v":[["2 unidades",11.9],["4 unidades",20.9],["8 unidades",37.9]]},{"n":"Joe de gema de codorna","d":"Arroz enrolado em salmão maçaricado coberto com gema de codorna, azeite trufado e sal.","v":[["2 unidades",18.9]]}]}]},{"t":"Niguiris","grupos":[{"t":null,"itens":[{"n":"Niguiri skin","d":"Bolinho de arroz finalizado com uma fatia de skin.","v":[["2 unidades",7.7],["4 unidades",15.4],["8 unidades",30.8]]},{"n":"Niguiri de kani","d":"Bolinho de arroz finalizado com uma fatia de kani.","v":[["2 unidades",6.7],["4 unidades",13.4],["8 unidades",26.8]]},{"n":"Niguiri de peixe branco com limão","d":"Bolinho de arroz com peixe branco por cima, limão e gergelim.","v":[["2 unidades",10],["4 unidades",20],["8 unidades",40]]},{"n":"Niguiri de peixe branco com pesto","d":"Bolinho de arroz finalizado com uma fatia de peixe branco maçaricado com pesto de manjericão.","v":[["2 unidades",10],["4 unidades",20],["8 unidades",40]]},{"n":"Niguiri de salmão","d":"Bolinho de arroz finalizado com uma fatia de salmão.","v":[["2 unidades",8.47],["4 unidades",16.94],["8 unidades",33.88]]},{"n":"Niguiri de salmão maçaricado com cream cheese","d":"Bolinho de arroz finalizado com uma fatia de salmão maçaricado com cream cheese, cebolinha e gergelim.","v":[["2 unidades",9.57],["4 unidades",19.14],["8 unidades",38.28]]},{"n":"Niguiri de salmão maçaricado com sriracha","d":"Bolinho de arroz finalizado com uma fatia de salmão maçaricado com pimenta, azeite trufado e flor de sal.","v":[["2 unidades",9.97],["4 unidades",19.94],["8 unidades",39.88]]},{"n":"Niguiri de salmão maçaricado com azeite trufado","d":"Bolinho de arroz finalizado com uma fatia de barriga de salmão, azeite trufado, raspas de limão-siciliano e flor de sal.","v":[["2 unidades",13.54],["4 unidades",27.08],["8 unidades",54.16]]},{"n":"Niguiri de salmão maçaricado com queijo","d":"Bolinho de arroz finalizado com uma fatia de salmão maçaricado com queijo, cebola roxa e mel.","v":[["2 unidades",14],["4 unidades",28],["8 unidades",56]]},{"n":"Niguiri de atum","d":"Bolinho de arroz finalizado com uma fatia de atum.","v":[["2 unidades",9.97],["4 unidades",19.97],["8 unidades",39.97]]},{"n":"Niguiri de camarão","d":"Bolinho de arroz finalizado com uma fatia de camarão.","v":[["2 unidades",20],["4 unidades",40],["8 unidades",80]]}]}]},{"t":"Hot rolls","grupos":[{"t":null,"itens":[{"n":"Hot roll de salmão com cream cheese","d":"Enrolado de salmão e cream cheese, finalizado com tarê.","v":[["2 unidades",8.9],["5 unidades",19.9],["10 unidades",26.9]]},{"n":"Hot roll especial","d":"Sem arroz.","v":[["10 unidades",33]]},{"n":"Hot roll com couve","d":"Sushi de salmão com couve, empanado e frito.","v":[["2 unidades",8.9],["5 unidades",22.25],["10 unidades",34.9]]},{"n":"Hot roll com alho-poró","d":"Sushi de salmão com alho-poró, empanado e frito.","v":[["2 unidades",9.1],["5 unidades",22.75],["10 unidades",34.9]]},{"n":"Hot roll com shimeji","d":"Sushi de shimeji enrolado, empanado e frito.","v":[["2 unidades",6.8],["5 unidades",17],["10 unidades",35.7]]},{"n":"Hot crisp","d":"","v":[["2 unidades",7.9],["5 unidades",16.9],["10 unidades",29.9]]},{"n":"Fry cheese","d":"Bolinho de queijo empanado e frito.","v":[["2 unidades",9.94],["5 unidades",24.85],["10 unidades",49.7]]},{"n":"Combinado hot 20 peças","d":"","v":[["",34.9]]},{"n":"Combinado hot 40 peças","d":"10 hot roll com couve, 10 hot roll com alho-poró, 10 hot roll e 10 hossomakis de cream cheese.","v":[["",68.9]]},{"n":"Combinado hot fry 20 peças","d":"10 fry cheese e 10 hot roll.","v":[["",39.9]]},{"n":"Combinado hot fry 40 peças","d":"20 hot couve, 10 hot roll e 10 fry cheese.","v":[["",68.9]]},{"n":"Combo 10 hot roll + 10 hot couve","d":"","v":[["",57.1]]},{"n":"Combo 20 hot roll + 20 hot couve","d":"20 hot couve e 20 hot roll.","v":[["",49.9]]}]}]},{"t":"Sashimis","grupos":[{"t":null,"itens":[{"n":"Sashimi de salmão","d":"Cortes de salmão.","v":[["1 fatia",5.77],["5 fatias",24.77],["10 fatias",46.77],["15 fatias",69.77],["20 fatias",82.77]]},{"n":"Sashimi de atum","d":"Cortes de atum.","v":[["1 fatia",5.77],["5 fatias",24.77],["10 fatias",46.77],["15 fatias",69.77],["20 fatias",82.77]]},{"n":"Sashimi de peixe branco","d":"Cortes de peixe branco.","v":[["1 fatia",3.77],["5 fatias",17.77],["10 fatias",33.77],["15 fatias",48.77],["20 fatias",59.77]]},{"n":"Tataki de salmão","d":"Salmão selado com gergelim acompanhado de molho ponzu e cebolinha.","v":[["1 fatia",5.9],["5 fatias",27.9],["10 fatias",52.9],["15 fatias",77.9],["20 fatias",93.9]]},{"n":"Tataki de atum","d":"Atum selado com gergelim acompanhado de molho ponzu e cebolinha.","v":[["1 fatia",7],["5 fatias",35],["10 fatias",59.9],["15 fatias",67.9],["20 fatias",99.9]]},{"n":"Salmão maçaricado com cream cheese","d":"Lâmina de salmão maçaricada e finalizada com cream cheese, cebolinha e gergelim moído.","v":[["1 fatia",5.45],["5 fatias",28.7],["10 fatias",53.7],["15 fatias",74.7],["20 fatias",92.7]]},{"n":"Salmão maçaricado com sriracha e azeite trufado","d":"Lâmina de salmão maçaricada e finalizada com pimenta sriracha, azeite trufado, flor de sal e salsinha desidratada.","v":[["1 fatia",5.99],["5 fatias",28.4],["10 fatias",53.7],["15 fatias",74.7],["20 fatias",92.7]]},{"n":"Salmão maçaricado com cogumelo trufado e ovas","d":"Lâmina de salmão maçaricada e finalizada com cogumelo trufado, ovas de peixe voador e flor de sal.","v":[["1 fatia",6.9],["5 fatias",31.9],["10 fatias",54.9],["15 fatias",74.9],["20 fatias",92.9]]}]}]},{"t":"Temakis","grupos":[{"t":null,"itens":[{"n":"Temaki de camarão","d":"Camarão salteado na manteiga com cebolinha, em alga e arroz.","v":[["100 g",25.7],["150 g",37.7]]},{"n":"Temaki yasai (legumes)","d":"Enrolado de legumes em formato de cone.","v":[["100 g",18.7]]},{"n":"Temaki de salmão","d":"Salmão picadinho com cebolinha, gergelim e azeite, em alga e arroz. Maionese ou cream cheese opcional.","v":[["100 g",24.9],["150 g",37.9]]},{"n":"Temaki de salmão grelhado","d":"Enrolado de salmão grelhado, cebolinha e gergelim moído.","v":[["100 g",24.9],["150 g",39.7]]},{"n":"Temaki skin","d":"Pele de salmão frita, pepino e molho tarê, em formato de cone.","v":[["100 g",15.9],["150 g",23.9]]},{"n":"Temaki Califórnia","d":"Kani, manga, cenoura e pepino em alga e arroz, em formato de cone.","v":[["100 g",17.9],["150 g",23.9]]},{"n":"Temaki de shimeji","d":"Enrolado de shimeji na manteiga e cebolinha em formato de cone.","v":[["100 g",19.9],["150 g",32.9]]},{"n":"Temaki de kani","d":"Enrolado de kani em alga e arroz em forma de cone.","v":[["100 g",17.9],["150 g",23.9]]},{"n":"Temaki de atum","d":"Atum picadinho com cebolinha, gergelim e azeite. Maionese ou cream cheese opcional.","v":[["100 g",22.9],["150 g",42.9]]}]}]},{"t":"Especialidades","grupos":[{"t":null,"itens":[{"n":"Baterá de alho","d":"Prensado de arroz e salmão com alho frito.","v":[["2 unidades",8.9],["5 unidades",19.9],["10 unidades",35.9]]},{"n":"Baterá de salmão","d":"","v":[["2 unidades",8.9],["5 unidades",19.9],["10 unidades",35.9]]},{"n":"Baterá de atum","d":"","v":[["2 unidades",8.9],["5 unidades",19.9],["10 unidades",35.9]]},{"n":"Krispies dotty kani","d":"","v":[["2 unidades",5.9],["5 unidades",16.9],["10 unidades",25.9]]},{"n":"Krispies dotty salmão","d":"","v":[["2 unidades",8.9],["5 unidades",22.9],["10 unidades",41.9]]},{"n":"Krispies dotty shimeji","d":"","v":[["2 unidades",5.9],["5 unidades",16.9],["10 unidades",25.9]]},{"n":"Krispies dotty atum","d":"","v":[["2 unidades",10.9],["5 unidades",24.9],["10 unidades",43.9]]},{"n":"Krispies dotty camarão","d":"","v":[["2 unidades",10.9],["5 unidades",24.9],["10 unidades",43.9]]},{"n":"Tamagomaki","d":"Enrolado de arroz em omelete, recheado de salmão grelhado, maionese, pepino e gergelim.","v":[["10 unidades",39.9]]}]}]}]},{"id":"combinados","nome":"Combinados","secoes":[{"t":"Combinados","grupos":[{"t":null,"itens":[{"n":"Combinado 01","d":"2 niguiris de salmão, 2 niguiris de peixe branco, 4 uramakis de salmão grelhado, 4 skin roll e 4 hot roll.","v":[["16 peças",50.9]]},{"n":"Combinado 02","d":"5 sashimis de salmão, 4 sakemakis, 2 niguiris de salmão, 2 niguiris de peixe branco e 3 joes de salmão.","v":[["16 peças",57.9]]},{"n":"Combinado 04","d":"5 sashimis de salmão, 5 sashimis de peixe branco, 5 hot roll, 5 uramakis de salmão, 4 sakemakis, 3 niguiris de salmão e 3 joes de salmão.","v":[["30 peças",139.9]]},{"n":"Menu degustação 52 peças","d":"Entradas: 150 g de ceviche, 150 g de sunomono, 4 harumakis de queijo e 4 tempurás de legumes. Combinado: 10 sashimis de salmão, 4 niguiris de salmão, 8 sakemakis, 10 mini hot roll, 5 uramakis de salmão com cream cheese e 5 uramakis de salmão especial.","v":[["",185.25]]},{"n":"Menu degustação 60 peças","d":"Entrada: 150 g de ceviche peruano, 150 g de sunomono, 50 g de tibi e 8 fatias de carpaccio. Combinado: 10 sashimis de salmão, 4 niguiris de salmão, 4 niguiris de peixe branco, 5 joes especiais, 5 joes de salmão, 5 uramakis de salmão com cream cheese, 5 hot couve e 5 fry cheese. Sobremesa: 2 joes de goiabada com chantilly, 2 joes de goiabada com morango e 2 hot brownies.","v":[["",239.9]]},{"n":"Menu degustação 68 peças","d":"Entradas: 150 g de sunomono, 150 g de ceviche peruano, 2 guiozas, 2 tempurás de legumes e 2 harumakis. Combinado: 10 sashimis de salmão, 5 sashimis de salmão maçaricado, 5 fry cheese, 10 mini hot roll, 5 joes especiais, 5 joes de salmão, 5 uramakis de salmão com cream cheese e 5 uramakis de salmão especial. Prato quente: 50 g de shimeji, 100 g de salmão grelhado e 50 g de legumes. Sobremesa: 2 hot brownies, 2 joes de goiabada com morango e 2 joes de goiabada com chantilly.","v":[["",259.9]]},{"n":"Combinado de salmão mini","d":"5 sashimis de salmão, 4 sakemakis, 2 niguiris de salmão e 5 hossomakis de cream cheese. Serve em média 1 pessoa. Acompanha 1 hashi e 1 shoyu premium.","v":[["16 peças",67.9]]},{"n":"Combinado de joe","d":"2 joes de salmão com alho-poró, 2 joes de salmão grelhado, 2 joes de salmão e 2 joes kyuri com salmão grelhado. Sobremesa: 2 joes de geleia de frutas vermelhas. Serve em média 1 pessoa. Acompanha 1 hashi e 1 shoyu premium.","v":[["10 peças",49.9]]},{"n":"Combinado 17 peças","d":"4 fatias de salmão, 2 joes kyuri de camarão, 3 joes de salmão com alho-poró, 2 niguiris de peixe branco, 3 hot roll com alho-poró e 3 hot roll. Serve em média 1 pessoa. Acompanha 1 hashi e 1 shoyu premium.","v":[["",59.7]]},{"n":"Combinado de salmão júnior","d":"5 sashimis de salmão, 2 niguiris de salmão, 2 joes de salmão, 5 hot roll e 5 uramakis de salmão. Serve em média 1 pessoa. Acompanha 1 hashi e 1 shoyu premium.","v":[["19 peças",79.9]]},{"n":"Combinado 20 peças","d":"5 sashimis de salmão, 5 uramakis de salmão, 2 niguiris de camarão empanado e 8 ebimaki fry. Serve em média 1 pessoa. Acompanha 1 hashi e 1 shoyu premium.","v":[["",74.9]]},{"n":"Combinado 130 peças","d":"10 fatias de peixe branco, 10 fatias de salmão, 5 hot roll, 5 hot roll com alho-poró, 10 hot couve, 8 sakemaki, 8 kappamaki, 8 kanimaki, 10 uramaki grelhado com tarê, 10 uramaki biquinho, 10 uramaki de salmão, 10 Califórnia, 10 tomato roll, 10 skin roll, 2 yakissobas mistos, 150 g de ceviche peruano, 150 g de sunomono e 1 Coca-Cola de 2 litros. Acompanha 6 hashis e 12 shoyus. Serve em média 6 pessoas.","v":[["",523.9]]},{"n":"Combinado 40 peças","d":"10 hot couve, 10 hot roll, 5 uramakis biquinho, 5 skin roll, 5 tomato roll e 5 Califórnia.","v":[["",72]]},{"n":"Combinado 66 peças","d":"150 g de ceviche peruano, 150 g de sunomono, 5 fatias de peixe branco, 5 fatias de salmão, 5 hot roll, 5 hot roll com alho-poró, 4 sakemaki, 4 kappamaki, 4 kanimaki, 5 uramaki grelhado com tarê, 5 uramaki biquinho, 5 Califórnia, 5 tomato, 5 uramaki de salmão, 5 skin, 1 yakissoba misto e 1 Coca-Cola de 2 litros. Acompanha 3 hashis e 6 shoyus premium. Serve em média 3 pessoas.","v":[["",259.9]]}]}]}]},{"id":"quentes","nome":"Pratos quentes","secoes":[{"t":"Pratos quentes","grupos":[{"t":null,"itens":[{"n":"Missoshiru","d":"Sopa de soja com tofu e cebolinha.","v":[["",10.9]]},{"n":"Frango xadrez","d":"200 g de peito de frango, pimentão, cebola, vagem, repolho e amendoim. Acompanha yakimeshi.","v":[["",49.6]]},{"n":"Yakimeshi","d":"Arroz branco, frango, ovo, vagem e cenoura.","v":[["",21.7]]},{"n":"Gohan","d":"Arroz japonês.","v":[["250 g",8.7]]},{"n":"Gratinado de frutos do mar","d":"","v":[["",79.9]]}]}]},{"t":"Pratos quentes: adicionais","grupos":[{"t":null,"itens":[{"n":"Salada de repolho com cenoura","d":"","v":[["",7.7]]},{"n":"Shiro gohan","d":"","v":[["100 g",7.7]]},{"n":"Macarrão","d":"","v":[["100 g",7.7]]},{"n":"Yakimeshi","d":"","v":[["100 g",13.7]]},{"n":"Batata frita","d":"","v":[["100 g",7.7]]},{"n":"Mix de folhas (1 porção)","d":"","v":[["",7.7]]}]}]},{"t":"Yakissobas","grupos":[{"t":null,"itens":[{"n":"Yakissoba de carne","d":"Carne bovina, macarrão, cebola, pimentão, vagem, repolho, brócolis, cenoura, couve-flor e acelga.","v":[["300 g",27],["550 g",36.7]]},{"n":"Yakissoba de frango","d":"Peito de frango, macarrão, cebola, pimentão, vagem, repolho, brócolis, cenoura, couve-flor e acelga.","v":[["300 g",23],["550 g",33.7]]},{"n":"Yakissoba misto","d":"Carne bovina, peito de frango, macarrão, cebola, pimentão, vagem, repolho, brócolis, cenoura, couve-flor e acelga.","v":[["300 g",26],["550 g",35.7]]},{"n":"Yakissoba de filé-mignon","d":"Filé-mignon, macarrão, cebola, pimentão, vagem, repolho, brócolis, cenoura, couve-flor e acelga.","v":[["300 g",42],["550 g",59.7]]},{"n":"Yakissoba de camarão","d":"Camarão, macarrão, cebola, pimentão, vagem, repolho, brócolis, cenoura, couve-flor e acelga.","v":[["550 g",64.7]]},{"n":"Yakissoba de frutos do mar","d":"Camarão, lula, macarrão, cebola, pimentão, vagem, repolho, brócolis, cenoura, couve-flor e acelga.","v":[["550 g",59.7]]},{"n":"Yakissoba de legumes","d":"Macarrão, cebola, pimentão, vagem, repolho, brócolis, cenoura, couve-flor e acelga.","v":[["300 g",19.7],["550 g",29.7]]}]}]},{"t":"Yakissobas: adicionais","grupos":[{"t":null,"itens":[{"n":"Macarrão","d":"","v":[["100 g",8.7]]},{"n":"Macarrão bifum","d":"","v":[["",4.7]]},{"n":"Carne bovina","d":"","v":[["100 g",14.7]]},{"n":"Peito de frango","d":"","v":[["100 g",9.7]]},{"n":"Camarão","d":"","v":[["100 g",27.7]]},{"n":"Macarrão frito","d":"","v":[["",3.7]]}]}]},{"t":"Teppan","grupos":[{"t":null,"itens":[{"n":"Teppan de filé-mignon","d":"Filé-mignon grelhado. Acompanha legumes na manteiga.","v":[["100 g",39.9],["200 g",61.7]]},{"n":"Teppan de frango","d":"Frango grelhado. Acompanha legumes na manteiga.","v":[["100 g",29.9],["200 g",38.7]]},{"n":"Teppan de Saint Peter","d":"Filé Saint Peter grelhado. Acompanha legumes na manteiga.","v":[["100 g",34.9],["200 g",47.77]]},{"n":"Teppan de salmão","d":"Salmão grelhado. Acompanha legumes na manteiga.","v":[["100 g",34.9],["200 g",64.7]]},{"n":"Teppan de lula","d":"Lula grelhada. Acompanha legumes na manteiga.","v":[["100 g",55.9],["200 g",74.9]]},{"n":"Teppan de camarão","d":"Camarão grelhado. Acompanha legumes na manteiga.","v":[["100 g",59.9],["200 g",98.7]]},{"n":"Teppan de salmão com gergelim","d":"Salmão grelhado com crosta de gergelim. Acompanha legumes na manteiga.","v":[["100 g",39.9],["200 g",68.7]]},{"n":"Teppan de shiitake","d":"Shiitake grelhado. Acompanha legumes na manteiga.","v":[["100 g",19],["200 g",33.7]]},{"n":"Teppan de shimeji","d":"Shimeji grelhado. Acompanha legumes na manteiga.","v":[["100 g",17.5],["200 g",32.7]]}]}]},{"t":"Domburis","grupos":[{"t":null,"itens":[{"n":"Tonkatsu","d":"Arroz, filé-mignon suíno empanado e molho tonkatsu.","v":[["",29.7]]},{"n":"Tonkatsu don","d":"Lombo empanado na panko, acompanha gohan e molho tonkatsu.","v":[["",29.7]]},{"n":"Gyudon","d":"Arroz, carne refogada ao molho oriental, cebola, beni shoga e ovo cozido, finalizado com cebolinha.","v":[["",37.7]]},{"n":"Chicken katsu","d":"Arroz, filé de frango empanado e molho tonkatsu.","v":[["",31.7]]},{"n":"Fish katsu","d":"Arroz, filé de Saint Peter empanado e molho tonkatsu.","v":[["",32.7]]},{"n":"Karaguê don","d":"Gohan e filé de frango empanado, finalizado com molho karê (à base de curry com cebola).","v":[["",29.7]]},{"n":"Fish katsu karê","d":"Arroz, filé de Saint Peter empanado e molho karê.","v":[["",33.7]]},{"n":"Shogayaki","d":"Arroz, carne suína, gengibre, molho à base de shoyu.","v":[["",31.7]]},{"n":"Tofuyaki","d":"Arroz, tofu, moyashi, shimeji, shiitake e cebolinha.","v":[["",31.7]]},{"n":"Tofu katsu","d":"Arroz, tofu empanado, beni shoga, ovo cozido e cebolinha.","v":[["",31.7]]}]}]}]},{"id":"executivos","nome":"Executivos","secoes":[{"t":"Executivos prontos","grupos":[{"t":null,"itens":[{"n":"Combo individual","d":"","v":[["",88.25]]},{"n":"Executivo de Saint Peter","d":"","v":[["",59.9]]},{"n":"Executivo de yakissoba","d":"","v":[["",44.9]]},{"n":"Executivo de salmão","d":"","v":[["",69.9]]}]}]},{"t":"Monte seu executivo","nota":"Por R$ 49,90, você escolhe 1 ou 2 entradas, 1 ou 2 acompanhamentos, 1 proteína e 1 combinado. Os itens com valor ao lado têm acréscimo.","zero":"incluso","mais":1,"grupos":[{"t":"Entrada","itens":[{"n":"Tempurá de legumes (2 unidades)","d":"","v":[["",0]]},{"n":"Harumaki de queijo (2 unidades)","d":"","v":[["",0]]},{"n":"Sunomono","d":"","v":[["50 g",0]]},{"n":"Ceviche","d":"","v":[["50 g",0]]},{"n":"Salada de bifum","d":"","v":[["50 g",0]]},{"n":"Mix de folhas","d":"","v":[["",0]]},{"n":"Salada de repolho com cenoura","d":"","v":[["",0]]}]},{"t":"Acompanhamento","itens":[{"n":"Shiro gohan","d":"","v":[["100 g",0]]},{"n":"Shimeji","d":"","v":[["50 g",0]]},{"n":"Shiitake","d":"","v":[["50 g",0]]},{"n":"Legumes na manteiga","d":"","v":[["100 g",0]]},{"n":"Macarrão","d":"","v":[["100 g",0]]},{"n":"Missoshiru","d":"","v":[["",0]]}]},{"t":"Proteína","itens":[{"n":"Karaguê","d":"","v":[["50 g",0]]},{"n":"Tonkatsu","d":"","v":[["50 g",0]]},{"n":"Filé de frango grelhado","d":"","v":[["50 g",0]]},{"n":"Filé de frango empanado","d":"","v":[["50 g",0]]},{"n":"Yakissoba misto","d":"","v":[["50 g",0]]},{"n":"Saint Peter grelhado","d":"","v":[["50 g",10]]},{"n":"Saint Peter empanado","d":"","v":[["50 g",10]]},{"n":"Salmão grelhado","d":"","v":[["50 g",18]]},{"n":"Salmão empanado","d":"","v":[["50 g",18]]},{"n":"Filé-mignon grelhado","d":"","v":[["50 g",18]]},{"n":"Filé-mignon empanado","d":"","v":[["50 g",18]]}]},{"t":"Combinado","itens":[{"n":"Combinado EX 01","d":"2 kanimakis, 2 kappamakis, 2 sakemakis, 2 gunkans de salmão, 2 uramakis grelhados e 2 skin roll.","v":[["12 peças",0]]},{"n":"Combinado EX 02 (12 peças hot)","d":"4 hot roll, 4 hot couve e 4 hot alho-poró.","v":[["",0]]},{"n":"Combinado EX 03","d":"3 sashimis de salmão, 2 niguiris de salmão, 2 niguiris de peixe branco e 2 joes de salmão.","v":[["9 peças",15]]},{"n":"Combinado EX 04 (6 niguiris)","d":"2 niguiris de salmão, 2 de peixe branco e 2 de atum.","v":[["",12]]},{"n":"Combinado EX 05 (6 joes)","d":"2 joes de salmão, 2 joes especiais e 2 joes maravilha.","v":[["",10]]}]},{"t":"Sobremesa (adicional)","itens":[{"n":"Joe goiabada com chantilly","d":"","v":[["2 unidades",6]]},{"n":"Joe goiabada com morango","d":"","v":[["2 unidades",6]]},{"n":"Hot brownie (2 unidades)","d":"","v":[["",6]]},{"n":"Hot banana","d":"","v":[["2 unidades",6]]}]}]}]},{"id":"poke","nome":"Poke","secoes":[{"t":"Pokes prontos","grupos":[{"t":null,"itens":[{"n":"Poke atum","d":"Poke de atum em cubos.","v":[["",49.7]]},{"n":"Poke vegetariano","d":"Escolha a proteína (tofu, shimeji ou shiitake). Vem com manga, crispies de couve, amendoim, shari e molho ponzu, finalizado com cebolinha e gergelim moído.","v":[["",36.9]]}]}]},{"t":"Monte seu poke","nota":"Escolha a base e a proteína e some os complementos que quiser. Cada item mostra o seu valor.","grupos":[{"t":"Base","itens":[{"n":"Gohan (arroz branco)","d":"","v":[["",11.7]]},{"n":"Shari (arroz temperado)","d":"","v":[["",11.7]]},{"n":"Harussame (macarrão de feijão verde)","d":"","v":[["",11.7]]},{"n":"Bifum (macarrão de arroz)","d":"","v":[["",11.7]]},{"n":"Sem base","d":"","v":[["",0]]},{"n":"Mix de folhas (1 porção)","d":"","v":[["",11.7]]}]},{"t":"Complementos","itens":[{"n":"Gergelim","d":"","v":[["",1.7]]}]},{"t":"Proteína","itens":[{"n":"Shimeji","d":"","v":[["",14.7]]},{"n":"Shiitake","d":"","v":[["",17.7]]},{"n":"Omelete fatiada","d":"","v":[["",9.7]]},{"n":"Ovo de codorna cozido","d":"","v":[["",9.7]]},{"n":"Salmão tataki (salmão selado com crosta de gergelim)","d":"","v":[["",31.7]]},{"n":"Salmão grelhado","d":"","v":[["",29.7]]},{"n":"Atum","d":"","v":[["",32.7]]},{"n":"Atum tataki (atum selado com crosta de gergelim)","d":"","v":[["",34.7]]},{"n":"Peixe branco (Saint Peter)","d":"","v":[["",27.7]]},{"n":"Camarão","d":"","v":[["",27.7]]},{"n":"Filé-mignon salteado na manteiga","d":"","v":[["",29.7]]},{"n":"Karaguê (filé de coxa e sobrecoxa frito)","d":"","v":[["",16.7]]},{"n":"Kani","d":"","v":[["",13.7]]},{"n":"Salmão","d":"","v":[["",29.7]]},{"n":"Filé de frango salteado na manteiga","d":"","v":[["",16.7]]}]},{"t":"Molho","itens":[{"n":"Ponzu","d":"","v":[["",4.7]]},{"n":"Ponzu sriracha","d":"","v":[["",4.7]]},{"n":"Shoyu com wasabi","d":"","v":[["",4.7]]},{"n":"Molho oriental (shoyu, vinagre, gengibre e óleo de gergelim)","d":"","v":[["",5.7]]},{"n":"Shoyu premium","d":"","v":[["",2.7]]},{"n":"Shoyu light","d":"","v":[["",2.7]]},{"n":"Maionese de wasabi","d":"","v":[["",5.7]]},{"n":"Maionese picante","d":"","v":[["",5.7]]},{"n":"Maionese de missô","d":"","v":[["",5.7]]},{"n":"Mostarda e mel","d":"","v":[["",5.7]]},{"n":"Molho tarê","d":"","v":[["",3.7]]}]},{"t":"Toppings","itens":[{"n":"Cenoura ralada","d":"","v":[["",2.7]]},{"n":"Pepino ralado","d":"","v":[["",2.7]]},{"n":"Brócolis no vapor","d":"","v":[["",4.7]]},{"n":"Couve-flor no vapor","d":"","v":[["",4.7]]},{"n":"Tomate-cereja","d":"","v":[["",3.7]]},{"n":"Milho cozido","d":"","v":[["",2.7]]},{"n":"Edamame (soja verde cozida)","d":"","v":[["",7.7]]},{"n":"Cream cheese","d":"","v":[["",4.7]]},{"n":"Sunomono","d":"","v":[["",4.7]]}]},{"t":"Crocantes","itens":[{"n":"Amêndoas laminadas","d":"","v":[["",6.7]]},{"n":"Amendoim","d":"","v":[["",3.7]]},{"n":"Castanha de caju","d":"","v":[["",7.7]]},{"n":"Semente de abóbora","d":"","v":[["",4.7]]},{"n":"Milho crocante","d":"","v":[["",4.7]]},{"n":"Ervilha de wasabi","d":"","v":[["",5.7]]}]},{"t":"Crispies","itens":[{"n":"Crispies de cebola","d":"","v":[["",3.7]]},{"n":"Crispies de nori","d":"","v":[["",7.7]]},{"n":"Crispies de couve","d":"","v":[["",3.7]]},{"n":"Crispies de alho-poró","d":"","v":[["",3.7]]}]},{"t":"Chips","itens":[{"n":"Chips de mandioquinha","d":"","v":[["",3.7]]},{"n":"Chips de banana","d":"","v":[["",3.7]]},{"n":"Palha de batata-doce","d":"","v":[["",3.7]]},{"n":"Chips de mandioca","d":"","v":[["",3.7]]}]},{"t":"Finalização","itens":[{"n":"Azeite","d":"","v":[["",0.7]]},{"n":"Cebola roxa","d":"","v":[["",0.7]]},{"n":"Cebolinha","d":"","v":[["",0.7]]},{"n":"Semente de chia","d":"","v":[["",2.7]]},{"n":"Azeite trufado","d":"","v":[["",2.7]]},{"n":"Raspas de limão taiti","d":"","v":[["",0.7]]},{"n":"Raspas de limão-siciliano","d":"","v":[["",1.7]]},{"n":"Linhaça","d":"","v":[["",2.07]]}]}]}]},{"id":"lowcarb","nome":"Low carb","secoes":[{"t":"Low carb","grupos":[{"t":null,"itens":[{"n":"Combinado low carb 20 peças","d":"6 fatias de salmão, 2 joes de salmão, 2 joes de salmão especial, 2 joes kyuri grelhados, 2 joes de geleia de frutas vermelhas, 2 fry cheese, 2 hot roll com couve e 2 hot roll com alho-poró.","v":[["",98.9]]},{"n":"Joe de tomate seco","d":"","v":[["",6.9]]},{"n":"Joe skin","d":"Salmão picadinho enrolado em salmão, finalizado com cream cheese, tarê e farofa de skin.","v":[["",6.9]]},{"n":"Joe de shimeji","d":"","v":[["",6.9]]},{"n":"Joe de salmão grelhado","d":"","v":[["",7.9]]},{"n":"Joe de salmão","d":"","v":[["",7.9]]},{"n":"Joe Gion","d":"","v":[["",6.9]]},{"n":"Joe de salmão com cream cheese","d":"","v":[["",7.9]]},{"n":"Joe de salmão com couve","d":"","v":[["",7.9]]},{"n":"Joe de salmão com alho-poró","d":"","v":[["",7.9]]},{"n":"Joe de salmão maçaricado","d":"","v":[["",7.9]]},{"n":"Joe de salmão maçaricado com cream cheese","d":"","v":[["",7.9]]},{"n":"Joe de salmão maçaricado com cream cheese e alho-poró","d":"","v":[["",7.9]]},{"n":"Joe de salmão maçaricado com cream cheese e couve","d":"","v":[["",7.9]]},{"n":"Joe de salmão maçaricado com pimenta sriracha","d":"","v":[["",8.25]]},{"n":"Joe de peixe branco com geleia de pimenta","d":"","v":[["",6.9]]},{"n":"Joe de salmão com geleia de frutas vermelhas","d":"","v":[["",6.9]]},{"n":"Joe de salmão com geleia de pimenta","d":"","v":[["",6.9]]},{"n":"Joe de salmão com mousse de limão","d":"","v":[["",6.9]]},{"n":"Joe de salmão com geleia de maracujá","d":"","v":[["",7.9]]},{"n":"Joe de salmão com amêndoas","d":"","v":[["",7.9]]},{"n":"Hot skin","d":"","v":[["",4.9]]},{"n":"Hot mikan","d":"","v":[["",4.9]]},{"n":"Hot especial com alho-poró","d":"","v":[["",4.9]]},{"n":"Hot especial com couve","d":"","v":[["",4.9]]},{"n":"Hot mikan maçaricado","d":"","v":[["",9.9]]},{"n":"Hot skin maçaricado","d":"","v":[["",9.9]]},{"n":"Dragon maki","d":"","v":[["",9.9]]},{"n":"Kyuri maravilha","d":"","v":[["",6.9]]}]}]}]},{"id":"zen","nome":"Saladas e crepes","secoes":[{"t":"Zen Saladeria","grupos":[{"t":null,"itens":[{"n":"Salada Zen camarão","d":"Mix de folhas, rúcula, camarão, tomate-cereja, abacaxi, cebola roxa, castanha de caju e maionese de sriracha.","v":[["",59.9]]},{"n":"Salada Zen chicken","d":"Mix de folhas, rúcula, couve, frango grelhado, beterraba ralada, tomate-cereja, crispies de cebola e molho cítrico.","v":[["",39.9]]},{"n":"Salada Zen egg","d":"Mix de folhas, ovo de codorna, tomate-cereja, cenoura ralada, pepino ralado, manga, kani, moyashi, gergelim e maionese cítrica.","v":[["",29.9]]},{"n":"Salada Zen tropical","d":"Mix de folhas, kani, cenoura ralada, pepino ralado, manga, moyashi, gergelim e maionese cítrica.","v":[["",29.9]]},{"n":"Crepe de frango","d":"Massa de farinha, ovo, leite e manteiga com peito de frango desfiado refogado com alho, cebola e tomate, requeijão cremoso e bechamel, finalizado com queijo minas padrão.","v":[["",29.7]]},{"n":"Crepe caprese","d":"Massa de farinha, ovo, leite e manteiga com muçarela de búfala, tomate-cereja e manjericão.","v":[["",34.7]]},{"n":"Crepe de cogumelos","d":"Massa de farinha, ovo, leite e manteiga com shimeji e shiitake salteados na manteiga, refogados com cebola e alho-poró, requeijão cremoso e cebolinha.","v":[["",34.7]]},{"n":"Crepe de carne seca","d":"Massa de farinha, ovo, leite e manteiga com carne seca desfiada refogada com alho, cebola e tomate, requeijão cremoso, queijo minas padrão e bechamel.","v":[["",44.7]]},{"n":"Crepe de filé-mignon","d":"Massa de farinha, ovo, leite e manteiga com filé-mignon salteado na manteiga, alho, cebola, alho-poró e tomate, finalizado com creme de gorgonzola e cebolinha.","v":[["",49.7]]},{"n":"Crepe de camarão","d":"Massa de farinha, ovo, leite e manteiga com camarão no azeite, alho, cebola, alho-poró e requeijão cremoso, finalizado com molho de limão-siciliano e cebolinha.","v":[["",54.7]]},{"n":"Omelete de frango","d":"Peito de frango desfiado refogado na manteiga com alho, cebola, alho-poró e tomate, finalizado com requeijão, cebolinha e queijo ralado. Acompanha salada de folhas.","v":[["",29.7]]},{"n":"Omelete caprese","d":"Muçarela de búfala, manjericão, tomate-cereja e azeite, finalizado com cebolinha e queijo ralado. Acompanha salada de folhas.","v":[["",34.7]]},{"n":"Omelete de cogumelos","d":"Shimeji e shiitake salteados na manteiga com azeite, cebola, alho e alho-poró, finalizado com requeijão, cebolinha e queijo ralado. Acompanha salada de folhas.","v":[["",34.7]]},{"n":"Omelete de carne seca","d":"Carne seca refogada na manteiga com cebola, alho e alho-poró, finalizado com requeijão, cebolinha e queijo ralado. Acompanha salada de folhas.","v":[["",44.7]]},{"n":"Omelete de filé-mignon","d":"Filé-mignon refogado na manteiga com cebola, alho, alho-poró e tomate, finalizado com requeijão, cebolinha e queijo ralado. Acompanha salada de folhas.","v":[["",49.7]]},{"n":"Omelete de camarão","d":"Camarão refogado no azeite com cebola, alho, alho-poró e tomate, finalizado com requeijão, cebolinha e queijo ralado. Acompanha salada de folhas.","v":[["",54.7]]}]}]}]},{"id":"sobremesas","nome":"Sobremesas","secoes":[{"t":"Sobremesas","grupos":[{"t":null,"itens":[{"n":"Petit gâteau","d":"","v":[["",27.7]]},{"n":"Brownie com sorvete","d":"","v":[["",27.7]]},{"n":"Salada de frutas","d":"","v":[["",14.7]]},{"n":"Hot brownie","d":"","v":[["1 unidade",3.7],["6 unidades",15]]},{"n":"Hot banana","d":"","v":[["1 unidade",3.7],["6 unidades",15]]},{"n":"Joe goiabada com chantilly","d":"","v":[["1 unidade",4.9],["6 unidades",16.9]]},{"n":"Joe goiabada com morango","d":"","v":[["1 unidade",4.9],["6 unidades",16.9]]},{"n":"Joe goiabada com creme de avelã e morango","d":"","v":[["1 unidade",4.9],["6 unidades",16.9]]},{"n":"Mix de sobremesas","d":"Hot banana, hot brownie e joe de goiabada (2 unidades de cada).","v":[["",15]]}]}]},{"t":"Açaí e sorvetes","grupos":[{"t":null,"itens":[{"n":"Sorvete (pote de 1 L)","d":"Sabores: chocolate belga, Snickers, pistache, doce de leite argentino, KitKat, Ovomaltine, Kinder Ovo, coco branco, cajamanga, manga, limão-siciliano, frutas vermelhas, morango, framboesa, paçoca, stracciatella (flocos), abacaxi.","v":[["1 L",40]]},{"n":"Açaí","d":"","v":[["400 g",19]]},{"n":"Açaí pote","d":"","v":[["2 L",59.9]]},{"n":"Açaí clássico","d":"Açaí, banana, granola, leite em pó, leite condensado e creme de avelã. Os complementos vêm montados no copo, em camadas.","v":[["300 ml",17.9],["500 ml",21.9]]},{"n":"Açaí creme de avelã","d":"Açaí, morango, leite em pó e creme de avelã. Os complementos vêm montados no copo, em camadas.","v":[["300 ml",17.9],["500 ml",21.9]]},{"n":"Açaí creme de ninho","d":"Açaí, morango, leite em pó e creme de leite em pó. Os complementos vêm montados no copo, em camadas.","v":[["300 ml",17.9],["500 ml",21.9]]}]}]}]},{"id":"bebidas","nome":"Bebidas","secoes":[{"t":"Refrigerantes e água","grupos":[{"t":null,"itens":[{"n":"Água com gás","d":"","v":[["500 ml",7.5]]},{"n":"Água sem gás","d":"","v":[["500 ml",7]]},{"n":"Água tônica lata","d":"","v":[["",8.5]]},{"n":"Água tônica zero lata","d":"","v":[["",8.5]]},{"n":"Coca-Cola 2 L","d":"","v":[["",17]]},{"n":"Coca-Cola lata","d":"","v":[["",8.5]]},{"n":"Coca-Cola Zero 2 L","d":"","v":[["",17]]},{"n":"Coca-Cola Zero lata","d":"","v":[["",8.5]]},{"n":"Fanta laranja lata","d":"","v":[["",8.5]]},{"n":"Guaraná Antarctica lata","d":"","v":[["",8.5]]},{"n":"Guaraná Antarctica 2 L","d":"","v":[["",15]]},{"n":"Guaraná Antarctica Zero lata","d":"","v":[["",8.5]]},{"n":"Guaraná Antarctica Zero 2 L","d":"","v":[["",15]]},{"n":"H2O limão","d":"","v":[["500 ml",9.5]]},{"n":"H2O limoneto","d":"","v":[["500 ml",9.5]]},{"n":"Schweppes citrus lata","d":"","v":[["",8.5]]},{"n":"Soda limonada lata","d":"","v":[["",8.5]]},{"n":"Soda limonada zero lata","d":"","v":[["",8.5]]},{"n":"Sprite lata","d":"","v":[["",8.5]]},{"n":"Sprite zero lata","d":"","v":[["",8.5]]}]}]},{"t":"Sucos","grupos":[{"t":null,"itens":[{"n":"Maracujá","d":"","v":[["",34.9]]},{"n":"Caju (polpa)","d":"","v":[["",19.9]]},{"n":"Laranja","d":"","v":[["",21.9]]},{"n":"Limão","d":"","v":[["",21.9]]},{"n":"Abacaxi","d":"","v":[["",21.9]]},{"n":"Abacaxi com hortelã","d":"","v":[["",23.9]]},{"n":"Morango","d":"","v":[["",24.9]]},{"n":"Melancia","d":"","v":[["",25.9]]},{"n":"Limonada suíça","d":"","v":[["",27.9]]},{"n":"Frutas vermelhas","d":"","v":[["",29.9]]}]}]},{"t":"Sucos detox","grupos":[{"t":null,"itens":[{"n":"Suco verde com abacaxi","d":"","v":[["",21.9]]},{"n":"Suco verde com limão","d":"","v":[["",19.9]]},{"n":"Suco verde com maçã","d":"","v":[["",19.9]]},{"n":"Suco verde com laranja","d":"","v":[["",19.9]]},{"n":"Suco verde com maçã e limão","d":"","v":[["",19.9]]},{"n":"Suco de cenoura com laranja","d":"","v":[["",21.9]]}]}]}]}]</script>
+
   <section id="delivery" aria-labelledby="t-delivery">
     <div class="wrap">
       <div class="delivery-topo">
         <div class="cab sobe">
           <p class="kicker">Delivery e retirada</p>
           <h2 id="t-delivery">O Gion também vai até a sua casa</h2>
-          <p>Combinados, hot rolls, temakis, teppan e pokes no cardápio online da casa. Você monta o pedido e envia por lá.</p>
+          <p>Todo o cardápio acima sai para entrega ou retirada: combinados, hot rolls, temakis, teppan, pokes, domburis, saladas e sobremesas. Você monta o pedido e envia pelo cardápio online da casa.</p>
           <div class="chips"><span>Entrega em cerca de 90 min</span><span>Retirada em cerca de 50 min</span><span>Pedido mínimo R$ 30</span></div>
         </div>
         <figure class="foto-delivery sobe" id="foto-delivery">
@@ -365,20 +483,9 @@ footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
         </figure>
       </div>
 
-      <div class="pratos">
-        <a class="item sobe" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><h3>Combinado 01, 16 peças</h3><span class="valor">R$ 50,90</span><p>2 niguiris de salmão, 2 de peixe branco, 4 uramakis de salmão grelhado, 4 skin rolls e 4 hot rolls</p></a>
-        <a class="item sobe" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><h3>Combinado de salmão Júnior, 19 peças</h3><span class="valor">R$ 79,90</span><p>5 sashimis, 2 niguiris, 2 joes, 5 hot rolls e 5 uramakis, tudo de salmão</p></a>
-        <a class="item sobe" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><h3>Combinado 40 peças</h3><span class="valor">R$ 72,00</span><p>10 hot couve, 10 hot rolls, 5 uramakis biquinho, 5 skin rolls, 5 tomato rolls e 5 califórnias</p></a>
-        <a class="item sobe" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><h3>Combinado de joe, 10 peças</h3><span class="valor">R$ 49,90</span><p>Joes de salmão com alho poró, grelhado e tradicional, joe kiure e 2 joes de geleia de frutas vermelhas</p></a>
-        <a class="item sobe" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><h3>Hot roll de salmão, 10 unidades</h3><span class="valor">R$ 26,90</span><p>Salmão e cream cheese, empanado e finalizado com tarê</p></a>
-        <a class="item sobe" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><h3>Temaki de salmão, 100 g</h3><span class="valor">R$ 24,90</span><p>Salmão picadinho com cebolinha, gergelim e azeite; maionese ou cream cheese opcional</p></a>
-        <a class="item sobe" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><h3>Teppan de salmão, 100 g</h3><span class="valor">R$ 34,90</span><p>Salmão grelhado com legumes na manteiga</p></a>
-        <a class="item sobe" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><h3>Baterá de alho, 5 unidades</h3><span class="valor">R$ 19,90</span><p>Prensado de arroz e salmão com alho frito</p></a>
-        <a class="item sobe" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><h3>Poke vegetariano</h3><span class="valor">R$ 36,90</span><p>Tofu, shimeji ou shiitake com manga, krispie de couve, amendoim, shari e molho ponzu</p></a>
-      </div>
       <div class="delivery-acao">
-        <a class="btn btn-noite" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-moto"/></svg>Abrir o cardápio de delivery</a>
-        <p>Preços do cardápio online do Gion em 10/12/2026. Delivery de segunda a sábado, das 10h30 às 14h45 e das 17h45 às 21h45.</p>
+        <a class="btn btn-noite" href="https://bit.ly/xmenugion" data-ev="delivery" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-moto"/></svg>Pedir delivery agora</a>
+        <p>Delivery de segunda a sábado, das 10h30 às 14h45 e das 17h45 às 21h45.</p>
       </div>
     </div>
   </section>
@@ -398,7 +505,50 @@ footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
     </div>
   </section>
 
-  <section class="onde" aria-labelledby="t-onde">
+  <section class="faq" aria-labelledby="t-faq">
+    <div class="wrap">
+      <div class="cab sobe">
+        <p class="kicker">Antes de vir</p>
+        <h2 id="t-faq">Perguntas frequentes</h2>
+      </div>
+      <div class="perguntas sobe">
+        <details>
+          <summary>Como funciona o Prato Limpo?</summary>
+          <p>Você se serve no buffet quantas vezes quiser. Se comer tudo o que colocou no prato, paga o valor com desconto da promoção. Se sobrar comida, vale o valor normal do buffet. O Gion não cobra taxa nem multa.</p>
+        </details>
+        <details>
+          <summary>Criança paga?</summary>
+          <p>De 0 a 4 anos, é cortesia. De 5 a 9 anos, paga 50% do valor. A partir de 10 anos, paga o valor integral.</p>
+        </details>
+        <details>
+          <summary>O que é a promoção Chegue Cedo?</summary>
+          <p>Buffet à vontade com bebida por R$ 69,90 no almoço, de terça a sexta, chegando até as 12h. No jantar, R$ 79,90, de terça a quinta, chegando até as 19h. A promoção depende do Prato Limpo e não vale em feriados.</p>
+        </details>
+        <details>
+          <summary>Tem desconto no Pix?</summary>
+          <p>Sim. Em dezembro de 2026, pagando em dinheiro ou Pix, você tem 5% de desconto.</p>
+        </details>
+        <details>
+          <summary>Quais bebidas entram no buffet com bebida?</summary>
+          <p>Coca-Cola, Coca-Cola Zero, Guaraná, Guaraná Zero e água com ou sem gás, servidos no copo e à vontade.</p>
+        </details>
+        <details>
+          <summary>O Gion abre às segundas?</summary>
+          <p>Normalmente, não. No fim de ano, o salão abre nas segundas 21/12, 28/12 e 04/01. O delivery funciona de segunda a sábado.</p>
+        </details>
+        <details>
+          <summary>Tem opção vegetariana?</summary>
+          <p>Tem. No cardápio há poke vegetariano, temaki de legumes, tofuyaki, tofu katsu, yakissoba de legumes, saladas e crepes. Use a busca do cardápio para ver todas.</p>
+        </details>
+        <details>
+          <summary>Como faço para reservar ou pedir?</summary>
+          <p>A reserva de mesa é pelo WhatsApp (16) 99994-2553. O delivery e a retirada são pelo cardápio online da casa, com pedido mínimo de R$ 30.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="onde" id="onde" aria-labelledby="t-onde">
     <div class="wrap onde-grade">
       <div class="sobe">
         <p class="kicker">Onde fica</p>
@@ -407,6 +557,12 @@ footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
         <div class="horarios">
           <div><strong>Salão</strong><span>Terça a sábado, almoço e jantar. Às segundas, fechado, exceto nas datas especiais de fim de ano.</span> <!-- PENDENTE JOSÉ: confirmar horário exato do salão e se abre aos domingos --></div>
           <div><strong>Delivery</strong><span>Segunda a sábado, das 10h30 às 14h45 e das 17h45 às 21h45</span></div>
+        </div>
+        <div class="mapa" id="mapa">
+          <div>
+            <button type="button" class="btn btn-acafrao" id="abrir-mapa"><svg class="i" aria-hidden="true"><use href="#i-pino"/></svg>Mostrar o mapa aqui</button>
+            <p>O mapa é do Google e só carrega quando você toca no botão.</p>
+          </div>
         </div>
       </div>
       <div class="links sobe">
@@ -434,7 +590,7 @@ footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
     <div>
       <p><strong style="color:#fff">Gion Culinária Japonesa</strong> · R. Júlio Prestes, 1045, Jardim Sumaré, Ribeirão Preto, SP · <span class="nw">(16) 99994-2553</span></p>
       <p>Razão social e CNPJ: <span class="pendente">[pendente: José confirmar com o Gion]</span></p>
-      <p>Fotos de pratos neste site são imagens ilustrativas. Valores e horários conforme divulgados pela casa; confirme no WhatsApp.</p>
+      <p>As fotos marcadas como imagem ilustrativa foram criadas para esta demonstração; as demais foram publicadas pelo Gion no Instagram. Valores e horários conforme divulgados pela casa; confirme no WhatsApp.</p>
     </div>
     <div>
       <p><a href="privacidade.html">Privacidade</a></p>
@@ -465,6 +621,93 @@ footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
   // Foto do delivery: se faltar, some o quadro sem deixar buraco
   var fd = document.querySelector('#foto-delivery img');
   fd.addEventListener('error', function(){ document.getElementById('foto-delivery').hidden = true; });
+
+  var brlM = function(v){ return 'R$ ' + v.toFixed(2).replace('.', ','); };
+
+  // Mapa do Google só depois do toque (não carrega nada de terceiros antes)
+  document.getElementById('abrir-mapa').addEventListener('click', function(){
+    var m = document.getElementById('mapa');
+    m.innerHTML = '<iframe title="Mapa do Gion na R. Júlio Prestes, 1045, Jardim Sumaré, Ribeirão Preto" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=R.+J%C3%BAlio+Prestes,+1045+-+Jardim+Sumar%C3%A9,+Ribeir%C3%A3o+Preto+-+SP&output=embed"></iframe>';
+    m.classList.add('aberto');
+    ev('mapa');
+  });
+
+  // Cardápio completo: abas por categoria e busca
+  var M = JSON.parse(document.getElementById('menu-dados').textContent);
+  var abas = document.getElementById('abas'), painel = document.getElementById('painel');
+  var busca = document.getElementById('busca'), limpar = document.getElementById('limpar');
+  var atual = 0;
+  var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var norm = function(s){ return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); };
+  var valor = function(v, sec){ return v ? (sec.mais ? '+ ' : '') + brlM(v) : (sec.zero || 'sem custo'); };
+
+  function htmlItem(i, sec){
+    var h = '<li class="pi"><div class="pi-topo"><h5>' + esc(i.n);
+    if (i.v.length === 1) {
+      if (i.v[0][0]) h += ' <small>' + esc(i.v[0][0]) + '</small>';
+      h += '</h5><b>' + valor(i.v[0][1], sec) + '</b></div>';
+    } else h += '</h5></div>';
+    if (i.d) h += '<p>' + esc(i.d) + '</p>';
+    if (i.v.length > 1) h += '<ul class="tams">' + i.v.map(function(x){ return '<li><span>' + esc(x[0]) + '</span><b>' + valor(x[1], sec) + '</b></li>'; }).join('') + '</ul>';
+    return h + '</li>';
+  }
+  function htmlSecao(sec, filtro){
+    var corpo = '';
+    sec.grupos.forEach(function(g){
+      var its = filtro ? g.itens.filter(filtro) : g.itens;
+      if (!its.length) return;
+      if (g.t) corpo += '<h4 class="grupo">' + esc(g.t) + '</h4>';
+      corpo += '<ul class="lista">' + its.map(function(i){ return htmlItem(i, sec); }).join('') + '</ul>';
+    });
+    if (!corpo) return '';
+    return '<div class="sec-menu"><h3>' + esc(sec.t) + '</h3>' + (sec.nota && !filtro ? '<p class="nota">' + esc(sec.nota) + '</p>' : '') + corpo + '</div>';
+  }
+  function mostraAba(k, rolar){
+    atual = k;
+    abas.querySelectorAll('button').forEach(function(b, j){ b.setAttribute('aria-selected', j === k ? 'true' : 'false'); b.tabIndex = j === k ? 0 : -1; });
+    painel.setAttribute('aria-labelledby', 'aba-' + M[k].id);
+    painel.innerHTML = M[k].secoes.map(function(s){ return htmlSecao(s); }).join('');
+    if (rolar && abas.getBoundingClientRect().top < 0) abas.scrollIntoView({ block: 'start' });
+  }
+  function procura(){
+    var t = norm(busca.value.trim());
+    limpar.hidden = !busca.value;
+    if (t.length < 2) { abas.classList.remove('apagadas'); mostraAba(atual); return; }
+    abas.classList.add('apagadas');
+    var partes = t.split(/\s+/), n = 0, h = '';
+    M.forEach(function(a){
+      var bloco = '';
+      a.secoes.forEach(function(s){
+        bloco += htmlSecao(s, function(i){
+          var alvo = norm(i.n + ' ' + i.d + ' ' + s.t);
+          var ok = partes.every(function(p){ return alvo.indexOf(p) > -1; });
+          if (ok) n++;
+          return ok;
+        });
+      });
+      if (bloco) h += '<p class="res-aba">' + esc(a.nome) + '</p>' + bloco;
+    });
+    painel.innerHTML = n ? h : '<p class="vazio">Nada encontrado para “' + esc(busca.value.trim()) + '”. Tente outro nome ou pergunte no <a href="https://wa.me/5516999942553" target="_blank" rel="noopener">WhatsApp do Gion</a>.</p>';
+  }
+  abas.innerHTML = M.map(function(a, k){ return '<button type="button" role="tab" id="aba-' + a.id + '" aria-controls="painel">' + esc(a.nome) + '</button>'; }).join('');
+  abas.querySelectorAll('button').forEach(function(b, k){
+    b.addEventListener('click', function(){
+      if (busca.value) { busca.value = ''; limpar.hidden = true; abas.classList.remove('apagadas'); }
+      mostraAba(k, true);
+      b.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    });
+    b.addEventListener('keydown', function(e){
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!d) return;
+      var j = (k + d + M.length) % M.length;
+      abas.querySelectorAll('button')[j].focus();
+      abas.querySelectorAll('button')[j].click();
+    });
+  });
+  var espera;
+  busca.addEventListener('input', function(){ clearTimeout(espera); espera = setTimeout(procura, 120); });
+  limpar.addEventListener('click', function(){ busca.value = ''; procura(); busca.focus(); });
+  mostraAba(0);
 
   // Calculadora do buffet (valores de dezembro de 2026)
   var T = {

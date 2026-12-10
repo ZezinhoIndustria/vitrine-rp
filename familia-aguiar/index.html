@@ -154,18 +154,113 @@ h1 em{font-style:normal;color:var(--salmao)}
 .dica{color:var(--texto-3);font-size:.92rem;margin-top:6px}
 @media (min-width:900px){.trilho{grid-auto-columns:calc((100% - 42px)/4);margin-inline:0;padding-inline:0}.dica{display:none}}
 
-/* Família */
-.familia{padding-block:clamp(64px,9vw,112px);background:var(--fundo-2)}
-.familia .grade{display:grid;gap:36px;align-items:center}
-.familia blockquote{font-family:var(--display);font-size:clamp(1.7rem,5vw,2.6rem);line-height:1.2;letter-spacing:-.01em}
-.familia blockquote em{font-style:normal;color:var(--salmao)}
-.familia p{color:var(--texto-2);margin-top:16px;max-width:56ch}
-.pilares{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;padding:0;list-style:none}
+/* Dias que valem a ida */
+.agenda{padding-block:clamp(64px,9vw,112px)}
+.cartoes{display:grid;gap:12px}
+.cartao{background:var(--fundo-2);border-radius:var(--raio);padding:22px 20px;display:grid;gap:8px;align-content:start}
+.cartao .quando{font-size:.9375rem;font-weight:650;color:var(--salmao)}
+.cartao h3{font-size:1.6rem}
+.cartao p{color:var(--texto-2)}
+.cartao .onde{color:var(--texto-3);font-size:.9375rem}
+.cartao.destaque{background:var(--salmao);color:var(--salmao-tinta)}
+.cartao.destaque .quando,.cartao.destaque p,.cartao.destaque .onde{color:var(--salmao-tinta)}
+@media (min-width:700px){.cartoes{grid-template-columns:1fr 1fr}}
+@media (min-width:1100px){.cartoes{grid-template-columns:1.3fr 1fr 1fr 1fr}}
+
+/* Cardápio completo */
+.cardapio{padding-block:clamp(64px,9vw,112px);background:var(--fundo-2)}
+.seletor{display:grid;gap:14px;margin-bottom:22px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 20px 6px;margin-inline:-20px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:46px;padding:0 18px;border-radius:999px;border:1px solid var(--fundo-4);background:transparent;color:var(--texto-2);white-space:nowrap;cursor:pointer;font-weight:550;font-size:1rem;transition:background-color .2s,color .2s,border-color .2s}
+.chip:hover{color:var(--texto);border-color:var(--texto-3)}
+.chip[aria-pressed="true"]{background:var(--texto);color:var(--fundo);border-color:var(--texto)}
+.chips.casas{display:grid;grid-template-columns:repeat(3,1fr);margin-inline:0;padding-inline:0;overflow:visible}
+.chips.casas .chip{font-family:var(--display);font-size:1.1rem;font-weight:400;min-height:56px;padding:6px 10px;white-space:normal;line-height:1.15}
+.chips.casas .chip[aria-pressed="true"]{background:var(--salmao);border-color:var(--salmao);color:var(--salmao-tinta)}
+.busca{position:relative}
+.busca svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:var(--texto-3);pointer-events:none}
+.busca input{width:100%;min-height:54px;border-radius:14px;border:1px solid var(--fundo-4);background:var(--fundo);color:var(--texto);padding:0 16px 0 48px;font:inherit;font-size:1.0625rem}
+.busca input::placeholder{color:var(--texto-3)}
+.busca input:focus{outline:none;border-color:var(--salmao)}
+.menu-nota{background:var(--fundo);border-radius:14px;padding:14px 16px;color:var(--texto-2);margin-bottom:14px}
+.menu-nota b{color:var(--texto)}
+.secoes{display:grid;gap:8px}
+.secoes details{background:var(--fundo);border-radius:14px}
+.secoes summary{min-height:58px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 18px;cursor:pointer;font-weight:650;font-size:1.0625rem;list-style:none}
+.secoes summary::-webkit-details-marker{display:none}
+.secoes summary .qtd{margin-left:auto;color:var(--texto-3);font-weight:450;font-size:.9375rem;white-space:nowrap}
+.secoes summary svg{transition:transform .3s var(--ease);color:var(--texto-3)}
+.secoes details[open] summary svg{transform:rotate(90deg)}
+.secoes .intro-sec{padding:0 18px 6px;color:var(--texto-3)}
+.itens{list-style:none;padding:0 18px 10px}
+.itens li{padding:12px 0;display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:baseline}
+.itens li+li{border-top:1px solid var(--fundo-3)}
+.itens .n{font-weight:600;color:var(--texto)}
+.itens .p{color:var(--salmao);font-variant-numeric:tabular-nums;font-weight:650;white-space:nowrap}
+.itens .d{grid-column:1/-1;color:var(--texto-2);font-size:1rem}
+.itens .o{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;padding:0;list-style:none}
+.itens .o span{background:var(--fundo-2);border-radius:8px;padding:5px 10px;font-size:1rem;color:var(--texto-2)}
+.itens .o b{color:var(--texto);font-weight:600;font-variant-numeric:tabular-nums}
+.itens mark{background:rgba(240,138,99,.28);color:inherit;border-radius:3px}
+.vazio{background:var(--fundo);border-radius:14px;padding:22px 18px;color:var(--texto-2)}
+.rodape-menu{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:20px}
+.rodape-menu .btn{flex:1 1 200px}
+.rodape-menu p{flex:1 1 100%;color:var(--texto-3);font-size:.9375rem}
+@media (min-width:600px){.rodape-menu .btn{flex:0 0 auto}}
+@media (min-width:900px){
+  .chips.casas{display:flex}
+  .chips.casas .chip{padding:0 22px;white-space:nowrap}
+  .seletor{grid-template-columns:auto 1fr;align-items:center}
+  .seletor .busca{grid-column:1/-1;max-width:520px}
+  .chips{margin-inline:0;padding-inline:0;flex-wrap:wrap;overflow:visible}
+  .secoes{display:block;columns:2;column-gap:12px}
+  .secoes details{break-inside:avoid;margin-bottom:8px}
+}
+
+/* História */
+.historia{padding-block:clamp(64px,9vw,112px);background:var(--fundo-2)}
+.historia .grade{display:grid;gap:40px;align-items:start}
+.linha{list-style:none;padding:0;display:grid;gap:22px;margin-top:8px}
+.linha li{display:grid;grid-template-columns:7.5rem 1fr;gap:14px}
+.linha .ano{font-family:var(--display);color:var(--salmao);font-size:1.15rem;line-height:1.4}
+.linha p{color:var(--texto-2)}
+.linha b{color:var(--texto);font-weight:600}
+.retrato{position:relative;display:grid;gap:12px}
+.retrato img{width:100%;border-radius:var(--raio);object-fit:cover}
+.retrato .valmir{aspect-ratio:4/5;object-position:50% 15%}
+.retrato blockquote{font-family:var(--display);font-size:clamp(1.6rem,5vw,2.3rem);line-height:1.2}
+.retrato blockquote em{font-style:normal;color:var(--salmao)}
+.retrato figcaption,.legenda{color:var(--texto-3);font-size:.9375rem}
+.pilares{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px;padding:0;list-style:none}
 .pilares li{background:var(--fundo);padding:10px 16px;border-radius:999px;font-weight:600}
-.mosaico{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.mosaico img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:var(--raio)}
-.mosaico img:first-child{grid-row:span 2;aspect-ratio:auto;height:100%}
-@media (min-width:900px){.familia .grade{grid-template-columns:1fr 1fr;gap:72px}}
+.comeco{margin-top:28px}
+.comeco img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--raio)}
+.comeco figcaption{margin-top:8px}
+@media (max-width:420px){.linha li{grid-template-columns:1fr;gap:2px}}
+@media (min-width:900px){.historia .grade{grid-template-columns:1.15fr .85fr;gap:72px}.retrato{position:sticky;top:24px}}
+
+/* Ocasiões */
+.ocasioes{padding-block:clamp(64px,9vw,112px)}
+.ocasioes .grade{display:grid;gap:28px;align-items:start}
+.ocasioes ul{list-style:none;padding:0;display:grid;gap:10px}
+.ocasioes li{background:var(--fundo-2);border-radius:14px;padding:16px 18px}
+.ocasioes li b{display:block;color:var(--texto);font-weight:650;font-size:1.0625rem}
+.ocasioes li span{color:var(--texto-2)}
+.ocasioes figure img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:var(--raio)}
+.ocasioes figcaption{margin-top:8px;color:var(--texto-3);font-size:.9375rem}
+@media (min-width:900px){.ocasioes .grade{grid-template-columns:1fr 1fr;gap:72px}.ocasioes ul{grid-template-columns:1fr 1fr}}
+
+/* Dúvidas */
+.duvidas{padding-block:clamp(64px,9vw,112px);background:var(--fundo-2)}
+.faq{display:grid;gap:8px;max-width:820px}
+.faq details{background:var(--fundo);border-radius:14px}
+.faq summary{min-height:58px;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:10px 18px;cursor:pointer;font-weight:650;font-size:1.0625rem;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary svg{transition:transform .3s var(--ease);color:var(--salmao)}
+.faq details[open] summary svg{transform:rotate(45deg)}
+.faq details>div{padding:0 18px 18px;color:var(--texto-2);display:grid;gap:8px}
+.faq details>div a{color:var(--texto)}
 
 /* Endereços */
 .enderecos{padding-block:clamp(64px,9vw,112px)}
@@ -234,6 +329,9 @@ dialog.folha[open]{animation:folha .45s var(--ease) both}
   <symbol id="i-pessoas" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.2a5 5 0 0 1 5 5.8"/></symbol>
   <symbol id="i-fechar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
   <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-busca" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
+  <symbol id="i-abre" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="i-mais" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
   <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></symbol>
 </svg>
 
@@ -241,7 +339,8 @@ dialog.folha[open]{animation:folha .45s var(--ease) both}
   <a class="marca" href="#main" aria-label="Família Aguiar, início"><span class="sol" aria-hidden="true"></span>Família Aguiar</a>
   <nav aria-label="Principal">
     <a href="#casas">As casas</a>
-    <a href="#cozinha">Cardápio</a>
+    <a href="#cardapio">Cardápio</a>
+    <a href="#duvidas">Dúvidas</a>
     <a href="#enderecos">Endereços</a>
     <button class="btn btn-salmao" type="button" data-folha="pedir"><svg class="i"><use href="#i-sacola"/></svg>Pedir em casa</button>
   </nav>
@@ -282,8 +381,7 @@ dialog.folha[open]{animation:folha .45s var(--ease) both}
       <!-- KIBOU -->
       <div class="casa" id="casa-kibou" role="tabpanel" aria-labelledby="aba-kibou" tabindex="0">
         <div class="foto">
-          <img src="img/kibou-festival-640.webp" srcset="img/kibou-festival-640.webp 640w, img/kibou-festival-1200.webp 1198w" sizes="(min-width:900px) 50vw, 92vw" width="1198" height="790" loading="lazy" alt="Mesa de madeira com barca de sashimis, joes de salmão, niguiris flambados, uramakis, hot rolls e ceviche em louça azul">
-          <span class="nota">Imagem ilustrativa</span>
+          <img src="img/kibou-joe-640.webp" srcset="img/kibou-joe-640.webp 640w, img/kibou-joe-1200.webp 750w" sizes="(min-width:900px) 50vw, 92vw" width="750" height="675" loading="lazy" alt="Dois joes de salmão flambado com cream cheese, cebolinha e gergelim sobre fio de molho tarê">
         </div>
         <div class="info">
           <h3>Kibou</h3>
@@ -291,9 +389,9 @@ dialog.folha[open]{animation:folha .45s var(--ease) both}
           <p class="desc">Kibou quer dizer esperança em japonês. No Festival você pede em etapas, entre mais de 130 opções: o sushi chega fresco à mesa, você prova mais e nada se perde. Também tem cardápio à la carte.</p>
           <div class="preco" aria-label="Preços do Festival Kibou">
             <div><span>Festival Premium</span><strong>R$ 159,90</strong></div>
-            <div><span>Festival sem arroz</span><strong>R$ 174,90</strong></div>
+            <div><span>Festival sem arroz</span><strong>R$ 179,90</strong></div>
           </div>
-          <p class="obs">Crianças de 0 a 5 anos não pagam; de 6 a 11 pagam meio festival, com documento. Valores do site oficial do Kibou; confirme na casa.</p>
+          <p class="obs">No sem arroz, joe, temaki, hot roll e gunka vêm com mais peixe. Crianças de 0 a 5 anos não pagam; de 6 a 11 pagam meio festival, com documento. Aceita débito, crédito, dinheiro e vale-refeição (não aceita vale-alimentação). Valores divulgados pelo Kibou; confirme na casa.</p>
           <div class="unid">
             <article data-unid="kibou">
               <h4>Kibou <span class="estado"><span class="ponto" aria-hidden="true"></span><span class="txt">Confira o horário</span></span></h4>
@@ -305,7 +403,7 @@ dialog.folha[open]{animation:folha .45s var(--ease) both}
               <div class="links">
                 <a href="tel:+551635140426"><svg class="i"><use href="#i-tel"/></svg>(16) 3514-0426</a>
                 <a href="https://maps.app.goo.gl/Se4CuzxMMkK4Bpzz6" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg>Como chegar</a>
-                <a href="https://kiboufusion.com.br/menu/" target="_blank" rel="noopener"><svg class="i"><use href="#i-menu"/></svg>Cardápio completo</a>
+                <a href="#cardapio" data-ver="kibou"><svg class="i"><use href="#i-menu"/></svg>Ver o cardápio</a>
               </div>
             </article>
           </div>
@@ -324,18 +422,21 @@ dialog.folha[open]{animation:folha .45s var(--ease) both}
           <ul class="fatos">
             <li><svg class="i"><use href="#i-pessoas"/></svg><span><b>Consoni:</b> ambiente acolhedor, espaço kids e sala exclusiva para eventos e encontros de empresa.</span></li>
             <li><svg class="i"><use href="#i-mesa"/></svg><span><b>RibeirãoShopping:</b> a casa mais sofisticada, com pratos elaborados e forte influência Nikkei.</span></li>
+            <li><svg class="i"><use href="#i-relogio"/></svg><span><b>Terça e quarta:</b> ostras frescas no Nakashi e rolha livre no Consoni.</span></li>
+            <li><svg class="i"><use href="#i-sacola"/></svg><span><b>Almoço executivo:</b> de terça a sexta, das 11h30 às 15h, exceto feriados.</span></li>
           </ul>
           <div class="unid">
             <article data-unid="consoni">
               <h4>Nakashi Consoni <span class="estado"><span class="ponto" aria-hidden="true"></span><span class="txt">Confira o horário</span></span></h4>
               <p>Av. Carlos Consoni, 435, Jardim Canadá</p>
               <div class="botoes">
-                <a class="btn btn-salmao" href="tel:+551631025551"><svg class="i"><use href="#i-tel"/></svg>Ligar e reservar</a>
-                <a class="btn btn-escuro" href="https://nakashirestaurante.com.br/menu-consoni-delivery/" target="_blank" rel="noopener"><svg class="i"><use href="#i-sacola"/></svg>Cardápio delivery</a>
+                <a class="btn btn-salmao" href="https://wa.me/5516997605898?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20reservar%20uma%20mesa%20no%20Nakashi%20Consoni." target="_blank" rel="noopener"><svg class="i"><use href="#i-zap"/></svg>Reservar no WhatsApp</a>
+                <a class="btn btn-escuro" href="https://www.ifood.com.br/delivery/ribeirao-preto-sp/nakashi-jardim-canada/b01d2cb3-aa72-4198-86bb-8d88259eb6ff" target="_blank" rel="noopener"><svg class="i"><use href="#i-sacola"/></svg>Pedir no iFood</a>
               </div>
               <div class="links">
+                <a href="tel:+551631025551"><svg class="i"><use href="#i-tel"/></svg>(16) 3102-5551</a>
                 <a href="https://www.google.com/maps/search/?api=1&amp;query=Nakashi%20Av.%20Carlos%20Consoni%20435%20Ribeir%C3%A3o%20Preto" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg>Como chegar</a>
-                <a href="https://nakashirestaurante.com.br/menu-consoni/" target="_blank" rel="noopener"><svg class="i"><use href="#i-menu"/></svg>Cardápio do salão</a>
+                <a href="#cardapio" data-ver="nakashi:consoni"><svg class="i"><use href="#i-menu"/></svg>Ver o cardápio</a>
               </div>
             </article>
             <article data-unid="shopping">
@@ -343,11 +444,12 @@ dialog.folha[open]{animation:folha .45s var(--ease) both}
               <p>Av. Cel. Fernando Ferreira Leite, 1500, Jardim Califórnia</p>
               <div class="botoes">
                 <a class="btn btn-salmao" href="tel:+551640421000"><svg class="i"><use href="#i-tel"/></svg>Ligar e reservar</a>
-                <a class="btn btn-escuro" href="https://nakashirestaurante.com.br/menu-nikkei/" target="_blank" rel="noopener"><svg class="i"><use href="#i-menu"/></svg>Menu Nikkei</a>
+                <a class="btn btn-escuro" href="https://www.ifood.com.br/delivery/ribeirao-preto-sp/nakashi-ribeirao-shopping-jardim-california/88651e6d-de51-41d4-90d8-9a2a46b15ade" target="_blank" rel="noopener"><svg class="i"><use href="#i-sacola"/></svg>Pedir no iFood</a>
               </div>
               <div class="links">
                 <a href="https://www.google.com/maps/search/?api=1&amp;query=Nakashi%20Ribeir%C3%A3oShopping%20Ribeir%C3%A3o%20Preto" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg>Como chegar</a>
-                <a href="https://nakashirestaurante.com.br/menu-executivo-ribeirao-shopping/" target="_blank" rel="noopener"><svg class="i"><use href="#i-menu"/></svg>Menu executivo</a>
+                <a href="#cardapio" data-ver="nakashi:nikkei"><svg class="i"><use href="#i-menu"/></svg>Menu Nikkei</a>
+                <a href="#cardapio" data-ver="nakashi:exec-shopping"><svg class="i"><use href="#i-menu"/></svg>Menu executivo</a>
               </div>
             </article>
           </div>
@@ -375,8 +477,8 @@ dialog.folha[open]{animation:folha .45s var(--ease) both}
                 <a class="btn btn-escuro" href="https://maps.app.goo.gl/DE2wLPRFEywAukLU7" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg>Como chegar</a>
               </div>
               <div class="links">
-                <a href="https://nakashibar.com.br/menu/" target="_blank" rel="noopener"><svg class="i"><use href="#i-menu"/></svg>Cardápio do bar</a>
-                <a href="https://nakashibar.com.br/menu-delivery/" target="_blank" rel="noopener"><svg class="i"><use href="#i-sacola"/></svg>Cardápio delivery</a>
+                <a href="#cardapio" data-ver="bar:bar"><svg class="i"><use href="#i-menu"/></svg>Cardápio do bar</a>
+                <a href="#cardapio" data-ver="bar:bar-delivery"><svg class="i"><use href="#i-sacola"/></svg>Cardápio delivery</a>
               </div>
             </article>
           </div>
@@ -385,11 +487,68 @@ dialog.folha[open]{animation:folha .45s var(--ease) both}
     </div>
   </section>
 
+  <section class="agenda" id="agenda" aria-labelledby="t-agenda">
+    <div class="wrap">
+      <div class="cab">
+        <h2 id="t-agenda">Dias que valem a ida</h2>
+        <p>O que as casas estão divulgando agora. Para confirmar, chame a casa antes de sair.</p>
+      </div>
+      <div class="cartoes">
+        <article class="cartao destaque">
+          <p class="quando">Terça e quarta</p>
+          <h3>Ostras frescas</h3>
+          <p>Toda terça e quarta tem ostra fresca no Nakashi.</p>
+          <p class="onde">Nakashi</p>
+        </article>
+        <article class="cartao">
+          <p class="quando">Terça e quarta</p>
+          <h3>Rolha livre</h3>
+          <p>Leve o seu vinho ou espumante e não pague taxa de rolha.</p>
+          <p class="onde">Nakashi Consoni</p>
+        </article>
+        <article class="cartao">
+          <p class="quando">Terça a sexta, 11h30 às 15h</p>
+          <h3>Almoço executivo</h3>
+          <p>Opções fechadas a partir de R$ 67 no Consoni. O executivo também sai no delivery, das 12h às 15h.</p>
+          <p class="onde">Nakashi Consoni e RibeirãoShopping</p>
+        </article>
+        <article class="cartao">
+          <p class="quando">Novidade</p>
+          <h3>Sessão da Tarde</h3>
+          <p>Novidade do Nakashi no shopping. Pergunte na casa os dias e o que entra.</p>
+          <p class="onde">Nakashi RibeirãoShopping</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cardapio" id="cardapio" aria-labelledby="t-cardapio">
+    <div class="wrap">
+      <div class="cab">
+        <h2 id="t-cardapio">Cardápio completo</h2>
+        <p>Todos os pratos e preços das três casas, do salão e do delivery. Escolha a casa e o menu, ou procure pelo nome do prato.</p>
+      </div>
+      <div class="seletor">
+        <div class="chips casas" role="group" aria-label="Casa" id="m-casas"></div>
+        <div class="chips" role="group" aria-label="Menu" id="m-menus"></div>
+        <label class="busca"><span class="sr">Procurar no cardápio</span><svg class="i" aria-hidden="true"><use href="#i-busca"/></svg><input type="search" id="m-busca" placeholder="Procure: temaki, lámen, gin..." autocomplete="off" enterkeyhint="search"></label>
+      </div>
+      <div id="m-nota"></div>
+      <div class="secoes" id="m-secoes"></div>
+      <p class="sr" id="m-status" aria-live="polite"></p>
+      <div class="rodape-menu">
+        <button class="btn btn-salmao" type="button" data-folha="pedir"><svg class="i"><use href="#i-sacola"/></svg>Pedir em casa</button>
+        <button class="btn btn-escuro" type="button" data-folha="reservar"><svg class="i"><use href="#i-mesa"/></svg>Reservar mesa</button>
+        <p>Preços dos cardápios oficiais de cada casa, consultados em 10 de dezembro de 2026. Podem mudar: confirme no pedido.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="cozinha" id="cozinha" aria-labelledby="t-cozinha">
     <div class="wrap">
       <div class="cab">
         <h2 id="t-cozinha">Da nossa cozinha</h2>
-        <p>Pratos de verdade das casas do grupo. O cardápio completo de cada unidade está a um toque, nas abas acima.</p>
+        <p>Pratos de verdade das casas do grupo, fotografados pelas próprias casas.</p>
       </div>
       <div class="trilho" tabindex="0" aria-label="Fotos de pratos, role para o lado">
         <figure><img src="img/shake-toro-pedra-640.webp" srcset="img/shake-toro-pedra-640.webp 640w, img/shake-toro-pedra-1200.webp 1100w" sizes="(min-width:900px) 25vw, 72vw" width="1100" height="733" loading="lazy" alt="Fatias de barriga de salmão maçaricadas sobre pedra de sal rosa, com ovas e flor"><figcaption>Shake torô na pedra<span>Barriga de salmão maçaricada</span></figcaption></figure>
@@ -399,6 +558,7 @@ dialog.folha[open]{animation:folha .45s var(--ease) both}
         <figure><img src="img/tempura-640.webp" srcset="img/tempura-640.webp 640w, img/tempura-1200.webp 1100w" sizes="(min-width:900px) 25vw, 72vw" width="1100" height="1100" loading="lazy" alt="Camarões empanados em tempurá dourado e crocante"><figcaption>Tempurá<span>Camarão sequinho e crocante</span></figcaption></figure>
         <figure><img src="img/hot-roll-640.webp" srcset="img/hot-roll-640.webp 640w, img/hot-roll-1200.webp 1100w" sizes="(min-width:900px) 25vw, 72vw" width="1100" height="1100" loading="lazy" alt="Hot rolls empanados cobertos com couve crocante"><figcaption>Hot rolls<span>Crocância e cremosidade</span></figcaption></figure>
         <figure><img src="img/gyoza-640.webp" srcset="img/gyoza-640.webp 640w, img/gyoza-1200.webp 733w" sizes="(min-width:900px) 25vw, 72vw" width="733" height="1100" loading="lazy" alt="Gyozas douradas em prato cinza com molho shoyu"><figcaption>Gyoza<span>Frita ou no vapor</span></figcaption></figure>
+        <figure><img src="img/kibou-teppan-640.webp" srcset="img/kibou-teppan-640.webp 640w, img/kibou-teppan-1200.webp 678w" sizes="(min-width:900px) 25vw, 72vw" width="678" height="531" loading="lazy" alt="Teppan de frutos do mar grelhados com brócolis em chapa de ferro"><figcaption>Teppan<span>Na chapa, no Kibou</span></figcaption></figure>
         <figure><img src="img/bar-lamen-640.webp" srcset="img/bar-lamen-640.webp 640w, img/bar-lamen-1200.webp 1100w" sizes="(min-width:900px) 25vw, 72vw" width="1100" height="733" loading="lazy" alt="Tigela de lámen com fatias de carne, ovo de codorna e cebolinha"><figcaption>Lámen<span>Para os dias frios</span></figcaption></figure>
         <figure><img src="img/drink-640.webp" srcset="img/drink-640.webp 640w, img/drink-1200.webp 733w" sizes="(min-width:900px) 25vw, 72vw" width="733" height="1100" loading="lazy" alt="Drink alaranjado em taça com flor e rodela de laranja"><figcaption>Drinks da casa<span>Para acompanhar ou só brindar</span></figcaption></figure>
       </div>
@@ -406,22 +566,78 @@ dialog.folha[open]{animation:folha .45s var(--ease) both}
     </div>
   </section>
 
-  <section class="familia" aria-labelledby="t-familia">
+  <section class="historia" id="historia" aria-labelledby="t-historia">
     <div class="wrap grade">
       <div>
-        <h2 id="t-familia" class="sr">A família</h2>
-        <blockquote>Gastronomia oriental com <em>alma brasileira</em>, servida por uma família de Ribeirão Preto.</blockquote>
-        <p>A Família Aguiar começou com a vontade de empreender com propósito: receber bem e cuidar de cada detalhe, da escolha dos ingredientes ao jeito de servir. Liderado por Valmir Aguiar, com irmãos e primos, o grupo cresceu em Ribeirão e hoje reúne o Nakashi, o Kibou e o Nakashi Japa Bar.</p>
+        <div class="cab">
+          <h2 id="t-historia">Do garçom ao grupo de restaurantes</h2>
+          <p>A história que o próprio grupo conta. Liderado por Valmir Aguiar, com irmãos e primos, o Grupo Família Aguiar existe desde 2014.</p>
+        </div>
+        <ol class="linha">
+          <li><span class="ano">Nordeste</span><p>Valmir cresceu na roça com o pai, na plantação de abacaxi. Era um ano e meio de trabalho e, quando chegava a colheita, o resultado não vinha. <b>Ver a decepção no rosto do pai mudou tudo.</b></p></li>
+          <li><span class="ano">1997</span><p>Foram três anos tentando a vida em São Paulo. A cidade era agitada demais e não era o lugar dele.</p></li>
+          <li><span class="ano">Ribeirão Preto</span><p>Um amigo do pai o convidou para trabalhar em Ribeirão. Ele aceitou e foi ser garçom. <b>Ficou 13 anos</b> e construiu família, amigos e raízes.</p></li>
+          <li><span class="ano">“É agora”</span><p>Depois de uma decepção no trabalho, chamou um irmão, depois outro. Os dois tinham mais de 10 anos de estabilidade no emprego e, mesmo assim, toparam.</p></li>
+          <li><span class="ano">Os primeiros meses</span><p>Teve dia de faturar R$ 150, um irmão num canto e outro no outro. E o Valmir dizia: <b>“Calma, faz parte do planejamento.”</b></p></li>
+          <li><span class="ano">1º de outubro</span><p>Eles começaram a surpreender cada cliente que entrava. Num 1º de outubro, Valmir terminou de limpar o restaurante às 18h e a esquina já estava cheia de gente esperando para entrar.</p></li>
+          <li><span class="ano">Uma casa por ano</span><p>A meta era ter uma loja para cada irmão, e eles bateram rápido. Hoje o grupo reúne o Nakashi, o Kibou e o Nakashi Japa Bar, entre outras casas.</p></li>
+        </ol>
+        <figure class="comeco">
+          <img src="img/nakayoshi-640.webp" srcset="img/nakayoshi-640.webp 640w, img/nakayoshi-1200.webp 1200w" sizes="(min-width:900px) 50vw, 92vw" width="1200" height="733" loading="lazy" alt="Salão do restaurante Nakayoshi, com balcão de sushi iluminado por pendentes e cozinheiros trabalhando">
+          <figcaption class="legenda">O Nakayoshi, dos primeiros tempos da família, em foto publicada pelo grupo.</figcaption>
+        </figure>
+      </div>
+      <figure class="retrato">
+        <img class="valmir" src="img/valmir-640.webp" srcset="img/valmir-640.webp 640w, img/valmir-1200.webp 700w" sizes="(min-width:900px) 34vw, 92vw" width="700" height="1260" loading="lazy" alt="Valmir Aguiar sorrindo, de camisa branca com o logo do Grupo Família Aguiar">
+        <blockquote>“Nosso tempero é <em>o amor</em>.”</blockquote>
+        <figcaption>Valmir Aguiar: “Persistir, persistir e persistir. E nunca deixar alguém te dizer que você não consegue.”</figcaption>
         <ul class="pilares" aria-label="Os três pilares do grupo">
           <li>Qualidade</li>
           <li>Hospitalidade</li>
           <li>Autenticidade</li>
         </ul>
+      </figure>
+    </div>
+  </section>
+
+  <section class="ocasioes" aria-labelledby="t-ocasioes">
+    <div class="wrap grade">
+      <div>
+        <div class="cab">
+          <h2 id="t-ocasioes">Uma casa para cada ocasião</h2>
+          <p>Do almoço rápido de terça ao jantar de comemoração, tem uma mesa da família que encaixa.</p>
+        </div>
+        <ul>
+          <li><b>Fome de tudo</b><span>Festival à vontade no Kibou, com mais de 130 opções pedidas em etapas.</span></li>
+          <li><b>Almoço de semana</b><span>Executivo do Nakashi, de terça a sexta, das 11h30 às 15h.</span></li>
+          <li><b>Com crianças</b><span>Espaço kids no Nakashi Consoni. No Kibou, até 5 anos não paga.</span></li>
+          <li><b>Evento ou reunião</b><span>Salas exclusivas no Nakashi Consoni para encontros e eventos de empresa.</span></li>
+          <li><b>Jantar especial</b><span>Cozinha Nikkei no Nakashi RibeirãoShopping, aberto todos os dias.</span></li>
+          <li><b>Drink depois do trabalho</b><span>Nakashi Japa Bar, de segunda a sábado, das 17h às 23h.</span></li>
+        </ul>
       </div>
-      <div class="mosaico">
-        <img src="img/nori-taco-640.webp" width="640" height="960" loading="lazy" alt="Atum picado na ponta da faca sobre base crocante, com ovas e flor">
-        <img src="img/poke-640.webp" width="640" height="426" style="aspect-ratio:1/1" loading="lazy" alt="Poke com salmão, abacate e legumes em tigela escura">
-        <img src="img/nakashi-combinado-640.webp" width="640" height="640" loading="lazy" alt="Combinado de niguiris e sashimis em prato redondo">
+      <figure>
+        <img src="img/kibou-equipe-640.webp" srcset="img/kibou-equipe-640.webp 640w, img/kibou-equipe-1200.webp 860w" sizes="(min-width:900px) 46vw, 92vw" width="860" height="825" loading="lazy" alt="Equipe do Kibou reunida no salão, cozinheiros de dólmã escura e touca, sob prateleira iluminada">
+        <figcaption>A equipe do Kibou, em foto publicada pela casa.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="duvidas" id="duvidas" aria-labelledby="t-duvidas">
+    <div class="wrap">
+      <div class="cab">
+        <h2 id="t-duvidas">Perguntas frequentes</h2>
+      </div>
+      <div class="faq">
+        <details><summary>Quanto custa o rodízio do Kibou?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><div><p>O Festival Premium sai por R$ 159,90 por pessoa e o Festival sem arroz, por R$ 179,90. Também dá para pedir à la carte.</p></div></details>
+        <details><summary>Criança paga no Kibou?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><div><p>De 0 a 5 anos não paga. De 6 a 11 anos paga meio festival. É preciso apresentar o documento da criança.</p></div></details>
+        <details><summary>O que muda no festival sem arroz?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><div><p>Você tem todas as opções do Premium, e peças como joe, temaki, hot roll e gunka chegam com mais peixe no lugar do arroz.</p></div></details>
+        <details><summary>Quais formas de pagamento o Kibou aceita?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><div><p>Débito, crédito, dinheiro e vale-refeição. O Kibou não aceita vale-alimentação.</p></div></details>
+        <details><summary>Como faço para reservar?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><div><p>Direto com a casa, pelo WhatsApp ou pelo telefone de cada unidade. No celular, o botão Reservar fica sempre no pé da tela.</p><div class="links"><a href="https://wa.me/5516997128194" target="_blank" rel="noopener"><svg class="i"><use href="#i-zap"/></svg>Kibou (16) 99712-8194</a><a href="https://wa.me/5516997605898" target="_blank" rel="noopener"><svg class="i"><use href="#i-zap"/></svg>Nakashi (16) 99760-5898</a><a href="https://wa.me/551639161096" target="_blank" rel="noopener"><svg class="i"><use href="#i-zap"/></svg>Japa Bar (16) 3916-1096</a></div></div></details>
+        <details><summary>Tem delivery?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><div><p>Tem. O Nakashi entrega pelo iFood nas duas unidades, Consoni e RibeirãoShopping. O Kibou e o Japa Bar recebem pedidos pelo WhatsApp. O cardápio de delivery, com preços próprios, está no Cardápio completo.</p></div></details>
+        <details><summary>Posso levar o meu vinho?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><div><p>No Nakashi Consoni, às terças e quartas, a rolha é livre: você leva a sua garrafa e não paga taxa.</p></div></details>
+        <details><summary>Tem opção vegetariana?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><div><p>Tem. O Festival do Kibou tem gunkas e sushis vegetarianos, e os cardápios do Nakashi e do Japa Bar têm pratos com legumes, tofu e cogumelos. O Nakashi também divulgou um lámen vegano: pergunte na casa.</p></div></details>
+        <details><summary>Os horários mudam em feriados?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><div><p>Podem mudar. Cada casa avisa no próprio Instagram; na dúvida, ligue antes de sair.</p></div></details>
       </div>
     </div>
   </section>
@@ -445,17 +661,17 @@ dialog.folha[open]{animation:folha .45s var(--ease) both}
         </article>
         <article>
           <h3>Nakashi Consoni</h3>
-          <p class="sub">À la carte, delivery e eventos</p>
+          <p class="sub">À la carte, iFood, espaço kids e salas para eventos</p>
           <address>Av. Carlos Consoni, 435, Jardim Canadá<br>Ribeirão Preto, SP, 14024-270</address>
           <table class="horas" data-dias="11.5-22|x|11.75-22.5|11.75-22.5|11.75-22.5|11.75-22.5|11.5-23">
             <caption class="sr">Horário do Nakashi Consoni</caption>
             <tbody></tbody>
           </table>
-          <div class="links"><a href="tel:+551631025551"><svg class="i"><use href="#i-tel"/></svg>(16) 3102-5551</a></div>
+          <div class="links"><a href="tel:+551631025551"><svg class="i"><use href="#i-tel"/></svg>(16) 3102-5551</a><a href="https://wa.me/5516997605898" target="_blank" rel="noopener"><svg class="i"><use href="#i-zap"/></svg>(16) 99760-5898</a></div>
         </article>
         <article>
           <h3>Nakashi RibeirãoShopping</h3>
-          <p class="sub">À la carte e menu Nikkei</p>
+          <p class="sub">Menu Nikkei, executivo e iFood</p>
           <address>Av. Cel. Fernando Ferreira Leite, 1500<br>Jardim Califórnia, Ribeirão Preto, SP, 14026-040</address>
           <table class="horas" data-dias="11.75-22.5|11.75-22.5|11.75-22.5|11.75-22.5|11.75-22.5|11.75-22.5|11.75-22.5">
             <caption class="sr">Horário do Nakashi RibeirãoShopping</caption>
@@ -504,7 +720,7 @@ dialog.folha[open]{animation:folha .45s var(--ease) both}
     </div>
     <div class="legal">
       <p>Razão social: <span class="pendente">[confirmar com o grupo]</span> · CNPJ: <span class="pendente">[confirmar com o grupo]</span> · Contato: <span class="pendente">[e-mail do grupo]</span></p>
-      <p>A foto do Kibou na seção das casas é uma imagem ilustrativa; as demais são fotos de pratos do grupo. Preços e horários conforme os sites oficiais de cada casa; confirme ao reservar.</p>
+      <p>Fotos de pratos, da equipe e da história publicadas pelas casas do grupo. Preços, horários e promoções conforme os sites e o Instagram oficiais de cada casa em 10/12/2026; confirme ao reservar ou pedir.</p>
       <p><a href="privacidade.html">Política de privacidade</a></p>
     </div>
   </div>
@@ -523,6 +739,7 @@ dialog.folha[open]{animation:folha .45s var(--ease) both}
   <div class="corpo" id="folha-corpo"></div>
 </dialog>
 
+<script src="cardapio.js"></script>
 <script>
 (() => {
   /* Horários reais de cada unidade (0 = domingo). Fonte: sites oficiais. */
@@ -624,8 +841,9 @@ dialog.folha[open]{animation:folha .45s var(--ease) both}
       intro: 'Escolha a casa e faça o pedido direto com ela.',
       itens: [
         {u:'kibou', desc:'Pedido de delivery pelo WhatsApp.', bt:[[wa('5516997128194','Olá! Vim pelo site e quero fazer um pedido de delivery.'),'zap','Pedir no WhatsApp',1]]},
-        {u:'bar', desc:'Pedido pelo WhatsApp da casa.', bt:[[wa('551639161096','Olá! Vim pelo site do grupo e quero fazer um pedido.'),'zap','Pedir no WhatsApp',1],['https://nakashibar.com.br/menu-delivery/','menu','Ver cardápio',0]]},
-        {u:'consoni', desc:'Delivery por telefone.', bt:[['tel:+551631025551','tel','Ligar e pedir',1],['https://nakashirestaurante.com.br/menu-consoni-delivery/','menu','Ver cardápio',0]]}
+        {u:'bar', desc:'Pedido pelo WhatsApp da casa.', bt:[[wa('551639161096','Olá! Vim pelo site do grupo e quero fazer um pedido.'),'zap','Pedir no WhatsApp',1],['#cardapio','menu','Ver cardápio',0,'bar:bar-delivery']]},
+        {u:'consoni', desc:'Delivery pelo iFood ou pelo WhatsApp do Nakashi.', bt:[['https://www.ifood.com.br/delivery/ribeirao-preto-sp/nakashi-jardim-canada/b01d2cb3-aa72-4198-86bb-8d88259eb6ff','sacola','Pedir no iFood',1],[wa('5516997605898','Olá! Vim pelo site e quero fazer um pedido de delivery no Nakashi Consoni.'),'zap','WhatsApp',0]]},
+        {u:'shopping', desc:'Delivery pelo iFood.', bt:[['https://www.ifood.com.br/delivery/ribeirao-preto-sp/nakashi-ribeirao-shopping-jardim-california/88651e6d-de51-41d4-90d8-9a2a46b15ade','sacola','Pedir no iFood',1]]}
       ]
     },
     reservar: {
@@ -633,7 +851,7 @@ dialog.folha[open]{animation:folha .45s var(--ease) both}
       intro: 'Reservas direto com a casa, por telefone ou WhatsApp.',
       itens: [
         {u:'kibou', desc:'Rodízio à vontade e à la carte.', bt:[[wa('5516997128194','Olá! Vim pelo site e quero reservar uma mesa no Kibou.'),'zap','WhatsApp',1],['tel:+551635140426','tel','Ligar',0]]},
-        {u:'consoni', desc:'Espaço kids e sala para eventos.', bt:[['tel:+551631025551','tel','Ligar e reservar',1]]},
+        {u:'consoni', desc:'Espaço kids e salas para eventos.', bt:[[wa('5516997605898','Olá! Vim pelo site e quero reservar uma mesa no Nakashi Consoni.'),'zap','WhatsApp',1],['tel:+551631025551','tel','Ligar',0]]},
         {u:'shopping', desc:'Cozinha Nikkei no RibeirãoShopping.', bt:[['tel:+551640421000','tel','Ligar e reservar',1]]},
         {u:'bar', desc:'Bar japonês no Jardim Irajá.', bt:[[wa('551639161096','Olá! Vim pelo site do grupo e quero reservar uma mesa no Japa Bar.'),'zap','Chamar no WhatsApp',1]]}
       ]
@@ -646,7 +864,7 @@ dialog.folha[open]{animation:folha .45s var(--ease) both}
     document.getElementById('folha-corpo').innerHTML = '<p class="intro">' + f.intro + '</p>' + f.itens.map(it => {
       const u = UNID[it.u], e = estado(u.dias);
       return '<div class="opcao"><h3>' + u.nome + '<span class="estado' + (e.aberto ? ' on' : '') + '"><span class="ponto' + (e.aberto ? ' on' : '') + '" aria-hidden="true"></span>' + e.txt + '</span></h3><p>' + it.desc + '</p><div class="botoes">' +
-        it.bt.map(b => '<a class="btn ' + (b[3] ? 'btn-salmao' : 'btn-escuro') + '" href="' + b[0] + '"' + (b[0].startsWith('http') ? ' target="_blank" rel="noopener"' : '') + '>' + ICONE(b[1]) + b[2] + '</a>').join('') + '</div></div>';
+        it.bt.map(b => '<a class="btn ' + (b[3] ? 'btn-salmao' : 'btn-escuro') + '" href="' + b[0] + '"' + (b[0].startsWith('http') ? ' target="_blank" rel="noopener"' : '') + (b[4] ? ' data-ver="' + b[4] + '"' : '') + '>' + ICONE(b[1]) + b[2] + '</a>').join('') + '</div></div>';
     }).join('');
     folha._origem = origem;
     if (typeof folha.showModal === 'function') folha.showModal(); else folha.setAttribute('open','');
@@ -655,6 +873,63 @@ dialog.folha[open]{animation:folha .45s var(--ease) both}
   folha.querySelector('.fechar').addEventListener('click', () => folha.close());
   folha.addEventListener('click', e => { if (e.target === folha) folha.close(); });
   folha.addEventListener('close', () => { if (folha._origem) folha._origem.focus(); });
+
+  /* Cardápio completo */
+  const C = window.CARDAPIO || {};
+  const mCasas = document.getElementById('m-casas'), mMenus = document.getElementById('m-menus'),
+        mSecoes = document.getElementById('m-secoes'), mNota = document.getElementById('m-nota'),
+        mBusca = document.getElementById('m-busca'), mStatus = document.getElementById('m-status');
+  const esc = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const norm = t => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  const realce = (t, q) => {
+    if (!q) return esc(t);
+    const n = norm(t), i = n.indexOf(q);
+    return i < 0 ? esc(t) : esc(t.slice(0,i)) + '<mark>' + esc(t.slice(i, i + q.length)) + '</mark>' + esc(t.slice(i + q.length));
+  };
+  let casa = 'kibou', menu = null;
+  function chips(){
+    mCasas.innerHTML = Object.keys(C).map(k => '<button class="chip" type="button" data-casa="' + k + '" aria-pressed="' + (k === casa) + '">' + esc(C[k].nome) + '</button>').join('');
+    mMenus.innerHTML = C[casa].menus.map(m => '<button class="chip" type="button" data-menu="' + m.id + '" aria-pressed="' + (m.id === menu) + '">' + esc(m.nome) + '</button>').join('');
+  }
+  function item(it, q){
+    let h = '<li><span class="n">' + realce(it.n, q) + '</span>' + (it.p ? '<span class="p">' + esc(it.p) + '</span>' : '<span></span>');
+    if (it.d) h += '<span class="d">' + realce(it.d, q) + '</span>';
+    if (it.o) h += '<span class="o">' + it.o.map(o => '<span>' + esc(o[0]) + (o[1] ? ' <b>' + esc(o[1]) + '</b>' : '') + '</span>').join('') + '</span>';
+    return h + '</li>';
+  }
+  const ABRE = '<svg class="i" aria-hidden="true"><use href="#i-abre"/></svg>';
+  function desenhar(){
+    const m = C[casa].menus.find(x => x.id === menu) || C[casa].menus[0];
+    const q = norm(mBusca.value.trim());
+    mNota.innerHTML = m.nota ? '<p class="menu-nota">' + esc(m.nota) + '</p>' : '';
+    let total = 0;
+    const html = m.secs.map((s, i) => {
+      const its = q ? s.items.filter(it => norm(it.n + ' ' + (it.d || '') + ' ' + (it.o || []).map(o => o[0]).join(' ') + ' ' + s.t).includes(q)) : s.items;
+      if (!its.length) return '';
+      total += its.length;
+      return '<details' + (q || i === 0 ? ' open' : '') + '><summary><span>' + esc(s.t) + '</span><span class="qtd">' + its.length + (its.length === 1 ? ' item' : ' itens') + '</span>' + ABRE + '</summary>' +
+        (s.i ? '<p class="intro-sec">' + esc(s.i) + '</p>' : '') + '<ul class="itens">' + its.map(it => item(it, q)).join('') + '</ul></details>';
+    }).join('');
+    mSecoes.innerHTML = html || '<p class="vazio">Nada com “' + esc(mBusca.value.trim()) + '” neste menu. Tente outro nome ou troque de casa.</p>';
+    mStatus.textContent = q ? total + (total === 1 ? ' item encontrado' : ' itens encontrados') : '';
+  }
+  function verMenu(c, m){
+    if (!C[c]) return;
+    casa = c; menu = m && C[c].menus.some(x => x.id === m) ? m : C[c].menus[0].id;
+    chips(); desenhar();
+  }
+  if (C.kibou){
+    verMenu('kibou');
+    mCasas.addEventListener('click', e => { const b = e.target.closest('[data-casa]'); if (b) verMenu(b.dataset.casa); });
+    mMenus.addEventListener('click', e => { const b = e.target.closest('[data-menu]'); if (b){ menu = b.dataset.menu; chips(); desenhar(); } });
+    let t; mBusca.addEventListener('input', () => { clearTimeout(t); t = setTimeout(desenhar, 120); });
+    document.addEventListener('click', e => {
+      const a = e.target.closest('[data-ver]'); if (!a) return;
+      const [c, m] = a.dataset.ver.split(':');
+      mBusca.value = ''; verMenu(c, m);
+      if (folha.open){ folha._origem = null; folha.close(); }
+    });
+  }
 
   /* Pausa animações com a aba escondida */
   document.addEventListener('visibilitychange', () => document.body.classList.toggle('pausado', document.hidden));

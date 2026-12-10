@@ -71,7 +71,7 @@ svg.i{width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-wi
 .abertura::after{content:"";position:absolute;inset:0;z-index:-1;background:
   linear-gradient(180deg,rgba(16,22,29,.55) 0%,rgba(16,22,29,0) 22%,rgba(16,22,29,.15) 42%,rgba(16,22,29,.86) 66%,var(--noite) 100%)}
 .abertura .wrap{padding-block:120px 44px}
-.selo{display:inline-flex;align-items:center;gap:8px;font:600 .875rem/1 var(--corpo);letter-spacing:.12em;text-transform:uppercase;color:var(--ouro)}
+.selo{display:inline-flex;align-items:center;gap:8px;font:600 1rem/1 var(--corpo);letter-spacing:.08em;text-transform:uppercase;color:var(--ouro)}
 .abertura h1{margin-top:16px;font-size:clamp(3rem,13.5vw,7.4rem);line-height:.92;letter-spacing:-.02em;text-shadow:0 2px 30px rgba(16,22,29,.6)}
 .abertura h1 .linha{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
 .abertura h1 .linha span{display:block;animation:sobe 1s var(--ease) both}
@@ -83,7 +83,7 @@ svg.i{width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-wi
 @media (min-width:600px){.acoes .btn{flex:0 0 auto}}
 @keyframes aparece{from{opacity:0;transform:translateY(14px)}}
 .fatos{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;animation:aparece .9s .55s var(--ease) both}
-.fatos li{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border-radius:12px;background:rgba(16,22,29,.6);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:.95rem;color:var(--texto-2)}
+.fatos li{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border-radius:12px;background:rgba(16,22,29,.6);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:1rem;color:var(--texto-2)}
 .fatos a{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-block:-8px;text-decoration:none}
 .fatos .estrela{color:var(--ouro);fill:var(--ouro);stroke:none}
 .ponto{width:9px;height:9px;border-radius:3px;background:var(--concreto);flex:none}
@@ -108,7 +108,7 @@ svg.i{width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-wi
 
 /* Seções */
 .bloco{padding-block:clamp(72px,11vw,128px)}
-.kicker{font:600 .875rem/1 var(--corpo);letter-spacing:.14em;text-transform:uppercase;color:var(--ouro)}
+.kicker{font:600 1rem/1 var(--corpo);letter-spacing:.1em;text-transform:uppercase;color:var(--ouro)}
 .bloco h2{margin-top:14px;font-size:clamp(2.3rem,7vw,4.2rem)}
 .lead{margin-top:16px;max-width:52ch;color:var(--texto-2);font-size:1.125rem}
 
@@ -133,7 +133,7 @@ svg.i{width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-wi
 .cab-menu{display:grid;gap:22px;align-items:end}
 @media (min-width:900px){.cab-menu{grid-template-columns:1.2fr 1fr}}
 .busca{position:relative}
-.busca label{display:block;margin-bottom:8px;font-weight:600;font-size:.95rem;color:var(--texto-2)}
+.busca label{display:block;margin-bottom:8px;font-weight:600;font-size:1rem;color:var(--texto-2)}
 .busca input{width:100%;min-height:54px;padding:0 48px 0 50px;border-radius:14px;border:1.5px solid #4A5866;background:var(--noite);color:var(--texto);font:400 1.0625rem var(--corpo);transition:border-color .2s,box-shadow .2s;-webkit-appearance:none;appearance:none}
 .busca input::placeholder{color:#8F96A0}
 .busca input:focus{outline:none;border-color:var(--ouro);box-shadow:0 0 0 4px var(--ouro-sombra)}
@@ -144,7 +144,7 @@ svg.i{width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-wi
 .abas{position:sticky;top:68px;z-index:20;margin-top:28px;background:rgba(23,32,42,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 .abas .trilho{display:flex;gap:8px;overflow-x:auto;padding-block:12px;scroll-snap-type:x proximity;scrollbar-width:none;-webkit-mask:linear-gradient(90deg,#000 88%,transparent);mask:linear-gradient(90deg,#000 88%,transparent)}
 .abas .trilho::-webkit-scrollbar{display:none}
-.chip{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:12px;background:var(--noite-3);color:var(--texto-2);font-weight:600;font-size:.98rem;text-decoration:none;white-space:nowrap;scroll-snap-align:start;transition:background-color .25s,color .25s}
+.chip{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:12px;background:var(--noite-3);color:var(--texto-2);font-weight:600;font-size:1rem;text-decoration:none;white-space:nowrap;scroll-snap-align:start;transition:background-color .25s,color .25s}
 .chip:hover{color:var(--texto);background:var(--noite-4)}
 .chip.ativo{background:var(--ouro);color:#1A1407}
 .chip:last-child{margin-right:40px}
@@ -160,7 +160,7 @@ svg.i{width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-wi
 .prato:hover img{transform:scale(1.045)}
 .prato h4{margin-top:12px;font-size:1.25rem;line-height:1.1}
 .prato p{margin-top:4px;font-size:1rem;line-height:1.45;color:var(--texto-2)}
-.tag{position:absolute;left:8px;top:8px;padding:6px 10px;border-radius:9px;background:rgba(16,22,29,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);font-size:.8rem;font-weight:600;color:var(--texto)}
+.tag{position:absolute;left:8px;top:8px;padding:6px 10px;border-radius:9px;background:rgba(16,22,29,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);font-size:1rem;font-weight:600;color:var(--texto)}
 .tag-ouro{background:var(--ouro);color:#1A1407}
 .prato[hidden],.secao-menu[hidden],.chip[hidden]{display:none}
 body.pausado *,body.pausado *::before,body.pausado *::after{animation-play-state:paused!important}
@@ -168,7 +168,7 @@ body.pausado *,body.pausado *::before,body.pausado *::after{animation-play-state
 .vazio.mostra{display:block}
 .vazio p{color:var(--texto-2);margin:10px auto 20px;max-width:40ch}
 .vazio strong{font-family:var(--display);font-size:1.6rem}
-.aviso-menu{margin-top:48px;font-size:.95rem;color:var(--concreto)}
+.aviso-menu{margin-top:48px;font-size:1rem;color:var(--concreto)}
 .prato{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
 .prato.visto{opacity:1;transform:none}
 .sem-js .prato{opacity:1;transform:none}
@@ -194,7 +194,7 @@ body.pausado *,body.pausado *::before,body.pausado *::after{animation-play-state
 .horas li.hoje span:first-child{color:var(--texto);font-weight:600}
 .horas li span:last-child{font-weight:600}
 @media (min-width:600px){.horas li span:last-child{text-align:right}}
-.nota{margin-top:14px;font-size:.95rem;color:var(--concreto)}
+.nota{margin-top:14px;font-size:1rem;color:var(--concreto)}
 .endereco{font-family:var(--display);font-weight:600;font-size:clamp(1.6rem,3.6vw,2.2rem);line-height:1.1;margin-top:12px}
 .cartao .acoes{animation:none;margin-top:24px}
 .cartao .acoes .btn{flex:1 1 180px}
@@ -203,17 +203,62 @@ body.pausado *,body.pausado *::before,body.pausado *::after{animation-play-state
 .contato-lista a:hover{color:var(--texto)}
 
 /* Rodapé */
-.rodape{padding-block:56px 40px;color:var(--concreto);font-size:.95rem}
+.rodape{padding-block:56px 40px;color:var(--concreto);font-size:1rem}
 .rodape .wrap{display:grid;gap:28px}
 @media (min-width:900px){.rodape .wrap{grid-template-columns:1.2fr 1fr 1fr}}
 .rodape .marca{color:var(--texto)}
 .rodape p+p{margin-top:6px}
 .rodape a{color:var(--texto-2)}
 .rodape p a{display:inline-block;padding-block:12px;margin-block:-12px}
-.rodape h2{font:600 .85rem/1 var(--corpo);letter-spacing:.14em;text-transform:uppercase;color:var(--texto);margin-bottom:12px}
+.rodape h2{font:600 1rem/1 var(--corpo);letter-spacing:.1em;text-transform:uppercase;color:var(--texto);margin-bottom:12px}
 .rodape .ul a{display:inline-flex;min-height:44px;align-items:center}
 .pendente{color:var(--ouro)}
-.credito{margin-top:28px;font-size:.9rem}
+.credito{margin-top:28px;font-size:1rem}
+
+
+/* Valores */
+.precos{display:grid;gap:14px;margin-top:36px}
+@media (min-width:900px){.precos{grid-template-columns:1fr 1fr 1.15fr;gap:18px}}
+.preco{display:flex;flex-direction:column;padding:26px;border-radius:var(--raio);background:var(--noite-2)}
+.preco .quando{font:700 1.5rem/1.1 var(--display)}
+.preco .dias{margin-top:6px;color:var(--texto-2);font-size:1rem;line-height:1.45}
+.preco .valor{margin-top:auto;padding-top:22px;font:700 clamp(2.8rem,9vw,3.6rem)/1 var(--display);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.preco .valor span{font-size:.45em;margin-right:6px;vertical-align:.7em;color:var(--texto-2)}
+.preco .inclui{margin-top:10px;font-size:1rem;color:var(--concreto)}
+.preco.destaque{background:var(--ouro);color:#1A1407}
+.preco.destaque .dias,.preco.destaque .inclui,.preco.destaque .valor span{color:#3A2E12}
+#valores .nota{margin-top:16px}
+#valores .especial{margin-top:56px}
+.sub-h{font-size:clamp(1.7rem,4.6vw,2.3rem)}
+/* A casa */
+.bar{display:grid;gap:24px;align-items:center;margin-top:40px}
+@media (min-width:900px){.bar{grid-template-columns:.9fr 1.1fr;gap:56px}}
+.bar img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--raio)}
+@media (max-width:899px){.bar img{aspect-ratio:4/3}}
+.drinks{margin-top:18px;display:grid;gap:8px}
+.drinks li{display:grid;gap:2px;padding:16px 18px;border-radius:14px;background:var(--noite-2)}
+.drinks strong{font:700 1.3rem/1.1 var(--display);color:var(--ouro)}
+.drinks span{color:var(--texto-2)}
+.galeria{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:48px}
+@media (min-width:900px){.galeria{grid-template-columns:repeat(4,1fr);gap:16px}}
+.galeria img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+.galeria span{display:block;margin-top:8px;font-size:1rem;color:var(--texto-2)}
+.link-ig{display:inline-flex;align-items:center;min-height:44px;color:var(--ouro);font-weight:600}
+/* Mapa */
+.mapa{margin-top:22px;display:grid;place-items:center;gap:14px;min-height:220px;padding:28px;border-radius:var(--raio);background:var(--noite-2);text-align:center;color:var(--texto-2)}
+.mapa iframe{width:100%;height:360px;border:0;border-radius:12px}
+.mapa.aberto{padding:8px;min-height:0}
+/* FAQ */
+.faq-wrap{display:grid;gap:28px}
+@media (min-width:900px){.faq-wrap{grid-template-columns:.8fr 1.2fr;gap:56px}}
+.faq{display:grid;gap:10px}
+.faq details{border-radius:14px;background:var(--noite-2)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;padding:14px 20px;cursor:pointer;font-weight:600;font-size:1.0625rem;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:12px;height:12px;border-radius:3px;background:var(--ouro);transform:rotate(45deg) scale(.7);transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:rotate(0) scale(1)}
+.faq details p{padding:0 20px 18px;color:var(--texto-2)}
+.faq details a{color:var(--ouro)}
 
 /* Barra do celular */
 .barra-cel{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr auto;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(16,22,29,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 -12px 30px -18px rgba(0,0,0,.9);transform:translateY(110%);transition:transform .45s var(--ease)}
@@ -246,7 +291,8 @@ body.pausado *,body.pausado *::before,body.pausado *::after{animation-play-state
     </a>
     <nav class="menu-topo" aria-label="Seções">
       <a href="#cardapio">Cardápio</a>
-      <a href="#especial">Rodízio especial</a>
+      <a href="#valores">Valores</a>
+      <a href="#perguntas">Dúvidas</a>
       <a href="#visite">Horários e endereço</a>
     </nav>
     <div style="display:flex;gap:8px">
@@ -271,6 +317,7 @@ body.pausado *,body.pausado *::before,body.pausado *::after{animation-play-state
         <a class="btn btn-vidro" href="#cardapio">Ver o cardápio</a>
       </div>
       <ul class="fatos" role="list">
+        <li><a href="#valores"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12l-8 8-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg> Almoço a partir de R$ 91,90</a></li>
         <li class="estado" id="estado-topo"><span class="ponto" aria-hidden="true"></span><span>Almoço e jantar todos os dias</span></li>
         <li><a href="https://www.google.com/maps?cid=11895138273274149931" target="_blank" rel="noopener"><svg class="i estrela" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg> 4,8 no Google · 2.619 avaliações</a></li>
       </ul>
@@ -290,7 +337,7 @@ body.pausado *,body.pausado *::before,body.pausado *::after{animation-play-state
       <p class="lead revela">O rodízio passa pelos dois lados da cozinha japonesa: peças frias de peixe e pratos quentes que saem da cozinha e da chapa.</p>
       <div class="duo">
         <a class="lado mar revela" href="#sashimis">
-          <img src="img/sashimi-salmao-320.webp" srcset="img/sashimi-salmao-320.webp 320w, img/sashimi-salmao-640.webp 371w" sizes="(min-width:820px) 50vw, 100vw" width="320" height="400" alt="Sashimi de salmão em prato de cerâmica" loading="lazy" decoding="async">
+          <img src="img/ig-sashimi-travessa-640.webp" srcset="img/ig-sashimi-travessa-640.webp 640w, img/ig-sashimi-travessa-1200.webp 1200w" sizes="(min-width:820px) 50vw, 100vw" width="640" height="800" alt="Travessa de sashimis de salmão, atum e peixe branco com flores comestíveis" loading="lazy" decoding="async">
           <span class="rotulo">Mar</span>
           <p>Sashimis de salmão, atum e toro, niguiris, jhous e carpaccio de salmão trufado.</p>
           <span class="ir">Ver as peças frias <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
@@ -301,6 +348,49 @@ body.pausado *,body.pausado *::before,body.pausado *::after{animation-play-state
           <p>Teppan de picanha, de frango e de salmão, guioza, lula à dorê e camarão catupiry.</p>
           <span class="ir">Ver os pratos quentes <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco" id="valores" aria-labelledby="t-valores" style="padding-top:0">
+    <div class="wrap">
+      <p class="kicker revela">Valores do rodízio</p>
+      <h2 id="t-valores" class="revela">Quanto custa comer à vontade</h2>
+      <p class="lead revela">Preço por pessoa, com sushi e sashimi à vontade, pratos quentes, camarão e lula empanados. E sem taxa de serviço.</p>
+      <ul class="precos" role="list">
+        <li class="preco revela">
+          <p class="quando">Almoço</p>
+          <p class="dias">Segunda a sexta, exceto feriados</p>
+          <p class="valor"><span>R$</span>91,90</p>
+          <p class="inclui">Sem lula e camarão na chapa</p>
+        </li>
+        <li class="preco revela">
+          <p class="quando">Jantar</p>
+          <p class="dias">Segunda a quinta, exceto vésperas e feriados</p>
+          <p class="valor"><span>R$</span>115,90</p>
+          <p class="inclui">Sem lula e camarão na chapa</p>
+        </li>
+        <li class="preco destaque revela">
+          <p class="quando">Rodízio especial</p>
+          <p class="dias">Jantar de sexta e de vésperas; almoço e jantar de sábado, domingo e feriados</p>
+          <p class="valor"><span>R$</span>131,90</p>
+          <p class="inclui">Com lula na chapa e camarão na chapa. Também pode ser pedido em qualquer outro dia.</p>
+        </li>
+      </ul>
+      <p class="nota revela">Valores divulgados em dezembro de 2026 e sujeitos a alteração. Confirme com a casa antes de ir.</p>
+      <div class="especial revela">
+        <div class="fotos">
+          <img src="img/camarao-chapa-320.webp" srcset="img/camarao-chapa-320.webp 320w, img/camarao-chapa-640.webp 408w" sizes="(min-width:900px) 28vw, 56vw" width="320" height="400" alt="Camarão na chapa de ferro" loading="lazy" decoding="async">
+          <img src="img/lula-chapa-320.webp" sizes="(min-width:900px) 22vw, 44vw" width="241" height="302" alt="Lula na chapa de ferro" loading="lazy" decoding="async">
+        </div>
+        <div>
+          <h3 class="sub-h">Lula e camarão, direto da chapa</h3>
+          <p class="lead">São os dois pratos que só entram no rodízio especial. Quer garantir o especial num almoço de semana? É só pedir à equipe.</p>
+          <div class="acoes">
+            <a class="btn btn-ouro" href="https://wa.me/message/7YTDZI7KG6MZA1" target="_blank" rel="noopener">Confirmar valores no WhatsApp</a>
+            <a class="btn btn-vidro" href="tel:+551639679266">Ligar (16) 3967-9266</a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -326,7 +416,7 @@ body.pausado *,body.pausado *::before,body.pausado *::after{animation-play-state
     </nav>
     <div class="wrap">
       <p class="so-leitor" id="resultado" aria-live="polite"></p>
-<section class="secao-menu" id="entradas" aria-labelledby="t-entradas"><header><h3 id="t-entradas">Entradas frias</h3><span>Para abrir a mesa</span></header><ul class="grade" role="list"><li class="prato" data-busca="tilapia ao molho ponzu  entradas frias"><figure><img src="img/tilapia-ponzu-320.webp" srcset="img/tilapia-ponzu-320.webp 320w, img/tilapia-ponzu-640.webp 552w" sizes="(min-width:1180px) 210px, (min-width:720px) 30vw, 46vw" width="320" height="400" alt="Tilápia, ao molho ponzu" loading="lazy" decoding="async"></figure><h4>Tilápia</h4><p>Ao molho ponzu</p></li><li class="prato" data-busca="carpaccio de salmao trufado  entradas frias"><figure><img src="img/carpaccio-trufado-320.webp" srcset="img/carpaccio-trufado-320.webp 320w, img/carpaccio-trufado-640.webp 466w" sizes="(min-width:1180px) 210px, (min-width:720px) 30vw, 46vw" width="320" height="400" alt="Carpaccio de salmão, trufado" loading="lazy" decoding="async"></figure><h4>Carpaccio de salmão</h4><p>Trufado</p></li><li class="prato" data-busca="carpaccio de salmao ao molho do chef  entradas frias"><figure><img src="img/carpaccio-chef-320.webp" srcset="img/carpaccio-chef-320.webp 320w, img/carpaccio-chef-640.webp 511w" sizes="(min-width:1180px) 210px, (min-width:720px) 30vw, 46vw" width="320" height="400" alt="Carpaccio de salmão, ao molho do chef" loading="lazy" decoding="async"></figure><h4>Carpaccio de salmão</h4><p>Ao molho do chef</p></li><li class="prato" data-busca="sunomono   entradas frias"><figure><img src="img/sunomono-320.webp" width="318" height="397" alt="Sunomono" loading="lazy" decoding="async"></figure><h4>Sunomono</h4></li><li class="prato" data-busca="ceviche   entradas frias"><figure><img src="img/ceviche-320.webp" width="318" height="397" alt="Ceviche" loading="lazy" decoding="async"></figure><h4>Ceviche</h4></li></ul></section>
+<section class="secao-menu" id="entradas" aria-labelledby="t-entradas"><header><h3 id="t-entradas">Entradas frias</h3><span>Para abrir a mesa</span></header><ul class="grade" role="list"><li class="prato" data-busca="tilapia ao molho ponzu da casa, com togarashi  entradas frias"><figure><img src="img/tilapia-ponzu-320.webp" srcset="img/tilapia-ponzu-320.webp 320w, img/tilapia-ponzu-640.webp 552w" sizes="(min-width:1180px) 210px, (min-width:720px) 30vw, 46vw" width="320" height="400" alt="Tilápia, ao molho ponzu da casa, com togarashi" loading="lazy" decoding="async"></figure><h4>Tilápia</h4><p>Ao molho ponzu da casa, com togarashi</p></li><li class="prato" data-busca="carpaccio de salmao trufado  entradas frias"><figure><img src="img/carpaccio-trufado-320.webp" srcset="img/carpaccio-trufado-320.webp 320w, img/carpaccio-trufado-640.webp 466w" sizes="(min-width:1180px) 210px, (min-width:720px) 30vw, 46vw" width="320" height="400" alt="Carpaccio de salmão, trufado" loading="lazy" decoding="async"></figure><h4>Carpaccio de salmão</h4><p>Trufado</p></li><li class="prato" data-busca="carpaccio de salmao ao molho do chef  entradas frias"><figure><img src="img/carpaccio-chef-320.webp" srcset="img/carpaccio-chef-320.webp 320w, img/carpaccio-chef-640.webp 511w" sizes="(min-width:1180px) 210px, (min-width:720px) 30vw, 46vw" width="320" height="400" alt="Carpaccio de salmão, ao molho do chef" loading="lazy" decoding="async"></figure><h4>Carpaccio de salmão</h4><p>Ao molho do chef</p></li><li class="prato" data-busca="sunomono   entradas frias"><figure><img src="img/sunomono-320.webp" width="318" height="397" alt="Sunomono" loading="lazy" decoding="async"></figure><h4>Sunomono</h4></li><li class="prato" data-busca="ceviche   entradas frias"><figure><img src="img/ceviche-320.webp" width="318" height="397" alt="Ceviche" loading="lazy" decoding="async"></figure><h4>Ceviche</h4></li></ul></section>
 <section class="secao-menu" id="temakis" aria-labelledby="t-temakis"><header><h3 id="t-temakis">Temakis</h3><span>Oito sabores, um cone</span></header><ul class="grade" role="list"><li class="prato" data-busca="temaki salmao, atum, filadelfia, peixe branco, kani, shimeji, skin e california  temakis"><figure><img src="img/temaki-320.webp" srcset="img/temaki-320.webp 320w, img/temaki-640.webp 459w" sizes="(min-width:1180px) 210px, (min-width:720px) 30vw, 46vw" width="320" height="400" alt="Temaki de salmão e atum" loading="lazy" decoding="async"></figure><h4>Temaki</h4><p>Salmão, atum, filadélfia, peixe branco, kani, shimeji, skin e califórnia</p></li></ul></section>
 <section class="secao-menu" id="makimonos" aria-labelledby="t-makimonos"><header><h3 id="t-makimonos">Makimonos</h3><span>Uramakis e makis</span></header><ul class="grade" role="list"><li class="prato" data-busca="hot roll   makimonos"><figure><img src="img/hot-roll-320.webp" srcset="img/hot-roll-320.webp 320w, img/hot-roll-640.webp 336w" sizes="(min-width:1180px) 210px, (min-width:720px) 30vw, 46vw" width="320" height="400" alt="Hot roll" loading="lazy" decoding="async"></figure><h4>Hot roll</h4></li><li class="prato" data-busca="uramaki salmao   makimonos"><figure><img src="img/uramaki-salmao-320.webp" width="293" height="366" alt="Uramaki salmão" loading="lazy" decoding="async"></figure><h4>Uramaki salmão</h4></li><li class="prato" data-busca="uramaki skin red   makimonos"><figure><img src="img/uramaki-skin-red-320.webp" srcset="img/uramaki-skin-red-320.webp 320w, img/uramaki-skin-red-640.webp 378w" sizes="(min-width:1180px) 210px, (min-width:720px) 30vw, 46vw" width="320" height="400" alt="Uramaki skin red" loading="lazy" decoding="async"></figure><h4>Uramaki skin red</h4></li><li class="prato" data-busca="uramaki skin couve   makimonos"><figure><img src="img/uramaki-skin-couve-320.webp" srcset="img/uramaki-skin-couve-320.webp 320w, img/uramaki-skin-couve-640.webp 355w" sizes="(min-width:1180px) 210px, (min-width:720px) 30vw, 46vw" width="320" height="400" alt="Uramaki skin couve" loading="lazy" decoding="async"></figure><h4>Uramaki skin couve</h4></li><li class="prato" data-busca="kappamaki   makimonos"><figure><img src="img/kappamaki-320.webp" srcset="img/kappamaki-320.webp 320w, img/kappamaki-640.webp 359w" sizes="(min-width:1180px) 210px, (min-width:720px) 30vw, 46vw" width="320" height="400" alt="Kappamaki" loading="lazy" decoding="async"></figure><h4>Kappamaki</h4></li><li class="prato" data-busca="salmonnaki   makimonos"><figure><img src="img/salmonnaki-320.webp" srcset="img/salmonnaki-320.webp 320w, img/salmonnaki-640.webp 384w" sizes="(min-width:1180px) 210px, (min-width:720px) 30vw, 46vw" width="320" height="400" alt="Salmonnaki" loading="lazy" decoding="async"></figure><h4>Salmonnaki</h4></li><li class="prato" data-busca="kanimaki   makimonos"><figure><img src="img/kanimaki-320.webp" srcset="img/kanimaki-320.webp 320w, img/kanimaki-640.webp 386w" sizes="(min-width:1180px) 210px, (min-width:720px) 30vw, 46vw" width="320" height="400" alt="Kanimaki" loading="lazy" decoding="async"></figure><h4>Kanimaki</h4></li><li class="prato" data-busca="tekamaki   makimonos"><figure><img src="img/tekamaki-320.webp" srcset="img/tekamaki-320.webp 320w, img/tekamaki-640.webp 354w" sizes="(min-width:1180px) 210px, (min-width:720px) 30vw, 46vw" width="320" height="400" alt="Tekamaki" loading="lazy" decoding="async"></figure><h4>Tekamaki</h4></li></ul></section>
 <section class="secao-menu" id="niguiris" aria-labelledby="t-niguiris"><header><h3 id="t-niguiris">Niguiris e jhous</h3><span>Uma peça, um bocado</span></header><ul class="grade" role="list"><li class="prato" data-busca="niguiri salmao   niguiris e jhous"><figure><img src="img/niguiri-salmao-320.webp" width="302" height="378" alt="Niguiri salmão" loading="lazy" decoding="async"></figure><h4>Niguiri salmão</h4></li><li class="prato" data-busca="niguiri atum   niguiris e jhous"><figure><img src="img/niguiri-atum-320.webp" srcset="img/niguiri-atum-320.webp 320w, img/niguiri-atum-640.webp 331w" sizes="(min-width:1180px) 210px, (min-width:720px) 30vw, 46vw" width="320" height="400" alt="Niguiri atum" loading="lazy" decoding="async"></figure><h4>Niguiri atum</h4></li><li class="prato" data-busca="niguiri peixe branco   niguiris e jhous"><figure><img src="img/niguiri-peixe-branco-320.webp" width="304" height="380" alt="Niguiri peixe branco" loading="lazy" decoding="async"></figure><h4>Niguiri peixe branco</h4></li><li class="prato" data-busca="niguiri skin   niguiris e jhous"><figure><img src="img/niguiri-skin-320.webp" width="284" height="355" alt="Niguiri skin" loading="lazy" decoding="async"></figure><h4>Niguiri skin</h4></li><li class="prato" data-busca="niguiri toro   niguiris e jhous"><figure><img src="img/niguiri-toro-320.webp" width="293" height="367" alt="Niguiri toro" loading="lazy" decoding="async"></figure><h4>Niguiri toro</h4></li><li class="prato" data-busca="jhou salmao   niguiris e jhous"><figure><img src="img/jhou-salmao-320.webp" srcset="img/jhou-salmao-320.webp 320w, img/jhou-salmao-640.webp 340w" sizes="(min-width:1180px) 210px, (min-width:720px) 30vw, 46vw" width="320" height="400" alt="Jhou salmão" loading="lazy" decoding="async"></figure><h4>Jhou salmão</h4></li><li class="prato" data-busca="jhou camarao   niguiris e jhous"><figure><img src="img/jhou-camarao-320.webp" width="232" height="291" alt="Jhou camarão" loading="lazy" decoding="async"></figure><h4>Jhou camarão</h4></li><li class="prato" data-busca="jhou shimeji   niguiris e jhous"><figure><img src="img/jhou-shimeji-320.webp" width="320" height="400" alt="Jhou shimeji" loading="lazy" decoding="async"></figure><h4>Jhou shimeji</h4></li><li class="prato" data-busca="jhou couve   niguiris e jhous"><figure><img src="img/jhou-couve-320.webp" width="299" height="374" alt="Jhou couve" loading="lazy" decoding="async"></figure><h4>Jhou couve</h4></li><li class="prato" data-busca="jhou batata   niguiris e jhous"><figure><img src="img/jhou-batata-320.webp" width="305" height="382" alt="Jhou batata" loading="lazy" decoding="async"></figure><h4>Jhou batata</h4></li></ul></section>
@@ -342,22 +432,30 @@ body.pausado *,body.pausado *::before,body.pausado *::after{animation-play-state
     </div>
   </section>
 
-  <section class="bloco" id="especial" aria-labelledby="t-especial">
-    <div class="wrap especial">
-      <div class="fotos revela">
-        <img src="img/camarao-chapa-320.webp" srcset="img/camarao-chapa-320.webp 320w, img/camarao-chapa-640.webp 408w" sizes="(min-width:900px) 28vw, 56vw" width="320" height="400" alt="Camarão na chapa de ferro" loading="lazy" decoding="async">
-        <img src="img/lula-chapa-320.webp" sizes="(min-width:900px) 22vw, 44vw" width="241" height="302" alt="Lula na chapa de ferro" loading="lazy" decoding="async">
-      </div>
-      <div>
-        <p class="kicker revela">Rodízio especial</p>
-        <h2 class="revela">Lula e camarão, direto da chapa</h2>
-        <p class="lead revela">A lula na chapa e o camarão na chapa entram só no rodízio especial. Para pedir, é só falar com a equipe na mesa ou perguntar antes pelo WhatsApp.</p>
-        <p class="lead revela">Quer saber o valor do rodízio? A equipe responde pelo WhatsApp e pelo telefone.</p>
-        <div class="acoes revela">
-          <a class="btn btn-ouro" href="https://wa.me/message/7YTDZI7KG6MZA1" target="_blank" rel="noopener">Perguntar o valor</a>
-          <a class="btn btn-vidro" href="tel:+551639679266">Ligar (16) 3967-9266</a>
+  <section class="bloco" id="casa" aria-labelledby="t-casa">
+    <div class="wrap">
+      <p class="kicker revela">A casa</p>
+      <h2 id="t-casa" class="revela">Molhos autorais e uma carta de coquetéis própria</h2>
+      <p class="lead revela">As entradas levam molhos criados na casa, como o ponzu do carpaccio de tilápia, finalizado com togarashi. No bar, os coquetéis também são autorais.</p>
+      <div class="bar revela">
+        <img src="img/ig-drink-hikari-640.webp" srcset="img/ig-drink-hikari-640.webp 640w, img/ig-drink-hikari-1200.webp 1200w" sizes="(min-width:900px) 40vw, 100vw" width="640" height="800" alt="Coquetel Hikari em copo baixo, ao lado de um quadrado de chocolate amargo" loading="lazy" decoding="async">
+        <div>
+          <h3 class="sub-h">Da carta de coquetéis</h3>
+          <ul class="drinks" role="list">
+            <li><strong>Hikari</strong><span>Bourbon, vermute temperado e chocolate Lindt dark laranja</span></li>
+            <li><strong>Oishi</strong><span>Tequila, capim-santo, limão e wasabi</span></li>
+            <li><strong>Pisco Disco</strong><span>Pisco, mix cítrico, vermute e angostura</span></li>
+          </ul>
+          <p class="nota">A carta muda com o tempo. Peça a atual à equipe.</p>
         </div>
       </div>
+      <ul class="galeria" role="list">
+        <li class="revela"><img src="img/ig-carpaccio-tilapia-640.webp" srcset="img/ig-carpaccio-tilapia-640.webp 640w, img/ig-carpaccio-tilapia-1200.webp 894w" sizes="(min-width:900px) 25vw, 50vw" width="640" height="800" alt="Carpaccio de tilápia com cebola roxa e togarashi" loading="lazy" decoding="async"><span>Carpaccio de tilápia com ponzu da casa</span></li>
+        <li class="revela"><img src="img/ig-entradas-640.webp" srcset="img/ig-entradas-640.webp 640w, img/ig-entradas-1200.webp 1152w" sizes="(min-width:900px) 25vw, 50vw" width="640" height="800" alt="Carpaccio de salmão e ceviche servidos à mesa" loading="lazy" decoding="async"><span>Entradas</span></li>
+        <li class="revela"><img src="img/ig-sashimis-prato-640.webp" srcset="img/ig-sashimis-prato-640.webp 640w, img/ig-sashimis-prato-1200.webp 1152w" sizes="(min-width:900px) 25vw, 50vw" width="640" height="800" alt="Prato azul com sashimis variados visto de cima" loading="lazy" decoding="async"><span>Sashimis variados</span></li>
+        <li class="revela"><img src="img/ig-sashimi-arranjo-640.webp" srcset="img/ig-sashimi-arranjo-640.webp 640w, img/ig-sashimi-arranjo-1200.webp 1200w" sizes="(min-width:900px) 25vw, 50vw" width="640" height="800" alt="Arranjo de sashimis com pepino e flores comestíveis" loading="lazy" decoding="async"><span>Sashimis com pepino e flores</span></li>
+      </ul>
+      <p class="revela" style="margin-top:20px"><a class="link-ig" href="https://www.instagram.com/thikosushi/" target="_blank" rel="noopener">Mais fotos no @thikosushi</a></p>
     </div>
   </section>
 
@@ -387,6 +485,28 @@ body.pausado *,body.pausado *::before,body.pausado *::after{animation-play-state
             <a href="https://www.facebook.com/thikosushi" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H5.5v3.5H8V21h3.5v-7.5H14l.5-3.5h-3V7.8c0-.7.5-1.3 1.2-1.3H15z"/></svg>/thikosushi no Facebook</a>
           </div>
         </div>
+      </div>
+      <div class="mapa revela" id="mapa">
+        <p>O mapa vem do Google Maps e só carrega quando você tocar.</p>
+        <button class="btn btn-vidro" type="button" id="ver-mapa"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Mostrar o mapa</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco" id="perguntas" aria-labelledby="t-perguntas" style="padding-top:0">
+    <div class="wrap faq-wrap">
+      <div>
+        <p class="kicker revela">Dúvidas</p>
+        <h2 id="t-perguntas" class="revela">Antes de vir</h2>
+      </div>
+      <div class="faq">
+        <details class="revela"><summary>Quanto custa o rodízio?</summary><p>Por pessoa: R$ 91,90 no almoço de segunda a sexta, R$ 115,90 no jantar de segunda a quinta e R$ 131,90 no rodízio especial. Valores de dezembro de 2026, sujeitos a alteração.</p></details>
+        <details class="revela"><summary>O que muda no rodízio especial?</summary><p>Entram a lula na chapa e o camarão na chapa. Nos outros horários, lula e camarão vêm empanados.</p></details>
+        <details class="revela"><summary>Posso pedir o especial num almoço de semana?</summary><p>Pode. Ele é o rodízio do jantar de sexta, das vésperas, dos fins de semana e feriados, mas pode ser pedido em qualquer dia.</p></details>
+        <details class="revela"><summary>Vocês cobram taxa de serviço?</summary><p>Não. O Thikô não cobra taxa de serviço.</p></details>
+        <details class="revela"><summary>Abre em feriado?</summary><p>Abre, com o horário de fim de semana: das 12h às 15h e das 18h30 às 23h.</p></details>
+        <details class="revela"><summary>Tem sobremesa e digestivo?</summary><p>No rodízio tem o jhou goiabada, um sushi doce. Depois do almoço ou do jantar, o digestivo é cortesia da casa: é só pedir.</p></details>
+        <details class="revela"><summary>Como falo com a casa?</summary><p>Pelo <a href="https://wa.me/message/7YTDZI7KG6MZA1" target="_blank" rel="noopener">WhatsApp</a> ou pelo telefone <a href="tel:+551639679266">(16) 3967-9266</a>.</p></details>
       </div>
     </div>
   </section>
@@ -537,6 +657,14 @@ body.pausado *,body.pausado *::before,body.pausado *::after{animation-play-state
   }
   campo.addEventListener('input', filtra);
   caixa.querySelector('.limpa').addEventListener('click', function(){ campo.value=''; filtra(); campo.focus(); });
+
+  // Mapa só quando pedir
+  var bm = document.getElementById('ver-mapa');
+  if (bm) bm.addEventListener('click', function(){
+    var m = document.getElementById('mapa');
+    m.innerHTML = '<iframe title="Mapa do Thikô Sushi no Google Maps" src="https://www.google.com/maps?q=Thik%C3%B4+Sushi,+Av.+Dr.+Pl%C3%ADnio+de+Castro+Prado,+577,+Ribeir%C3%A3o+Preto&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>';
+    m.classList.add('aberto');
+  });
 
   // Pausa animações com a aba escondida
   document.addEventListener('visibilitychange', function(){ document.body.classList.toggle('pausado', document.hidden); });

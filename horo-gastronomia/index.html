@@ -96,6 +96,11 @@ svg.i{width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-wi
 .passos b{display:block;color:var(--papel);font-weight:700}
 .passos span{color:var(--cinza);font-size:1rem}
 
+/* Cabeçalho das seções */
+.cab{display:grid;gap:14px;margin-bottom:34px}
+.cab h2{font-size:clamp(2rem,6.4vw,3.4rem);margin-top:14px}
+.cab p{color:var(--cinza);max-width:50ch}
+
 .preco{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:10px}
 .preco b,.preco s{white-space:nowrap}
 .preco b{font:500 1.25rem/1 var(--display);color:var(--cobre);font-variant-numeric:tabular-nums}
@@ -125,6 +130,27 @@ svg.i{width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-wi
 .aviso{margin-top:24px;color:var(--cinza);font-size:1rem}
 .ver-tudo{margin-top:22px}
 
+/* Cardápio completo */
+.completo{margin-top:clamp(48px,8vw,88px)}
+.completo h3{font-size:clamp(1.5rem,4.6vw,2.2rem)}
+.completo > p{color:var(--cinza);margin-top:10px;max-width:60ch}
+.grupos{display:grid;gap:10px;margin-top:24px}
+.grupo{background:var(--ardosia);border-radius:18px}
+.grupo summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px;padding:8px 20px;font-weight:700;font-size:1.125rem}
+.grupo summary::-webkit-details-marker{display:none}
+.grupo summary small{display:inline-flex;align-items:center;gap:12px;color:var(--cinza);font-weight:600;font-size:1rem;white-space:nowrap}
+.grupo summary small::after{content:"";width:22px;height:22px;border-radius:7px;background:var(--ardosia-3) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23EFE8DF' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/14px no-repeat;transition:transform .3s var(--ease)}
+.grupo[open] summary small::after{transform:rotate(45deg)}
+.grupo summary:hover small::after{background-color:var(--cobre-escuro)}
+.nota-grupo{padding:0 20px;color:var(--cinza)}
+.grupo ul{list-style:none;padding:6px 20px 18px;display:grid}
+.grupo li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:11px 0}
+.grupo li b{display:block;font-weight:600}
+.grupo li .d{display:block;color:var(--cinza);font-size:1rem;line-height:1.45;margin-top:2px}
+.grupo li .v{font-weight:700;color:var(--cobre);white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
+.grupo li .v s{display:block;color:var(--cinza);font-weight:400}
+.grupo[open]{background:var(--ardosia-2)}
+
 /* Teppan */
 .teppan{padding-block:clamp(56px,9vw,110px);background:var(--ardosia)}
 .teppan .grade{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -134,6 +160,32 @@ svg.i{width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-wi
 .chapa figcaption{position:absolute;left:10px;right:10px;bottom:10px;display:grid;gap:4px;background:rgba(20,21,23,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:14px;padding:12px 14px}
 .chapa figcaption span{font-weight:600;line-height:1.25}
 .chapa figcaption b{font:500 1.0625rem/1 var(--display);color:var(--cobre);white-space:nowrap}
+
+/* A casa */
+.casa{padding-block:clamp(64px,10vw,120px)}
+.casa .grade{display:grid;gap:32px;align-items:center}
+.casa .foto{border-radius:28px 28px 44% 44% / 28px 28px 30% 30%;overflow:hidden;background:var(--ardosia);aspect-ratio:1}
+.casa .foto img{width:100%;height:100%;object-fit:cover}
+.casa h2{font-size:clamp(2rem,6.4vw,3.4rem);margin-top:14px}
+.casa blockquote{margin:22px 0 0;font:400 clamp(1.25rem,3.4vw,1.6rem)/1.4 var(--texto);color:var(--papel);max-width:30ch}
+.casa blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:1rem;color:var(--cinza)}
+.casa > .wrap p.texto{color:var(--cinza);margin-top:18px;max-width:52ch}
+.servicos{list-style:none;padding:0;display:grid;gap:10px;margin-top:26px}
+.servicos li{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:start;background:var(--ardosia);border-radius:18px;padding:16px 18px}
+.servicos li::before{content:"";grid-row:span 2;width:18px;height:10px;margin-top:8px;border-radius:3px;background:var(--cobre)}
+.servicos b{font-weight:700}
+.servicos span{color:var(--cinza);font-size:1rem}
+
+/* Perguntas */
+.perguntas{padding-block:clamp(56px,9vw,110px);background:var(--ardosia)}
+.perguntas .lista{display:grid;gap:10px}
+.pergunta{background:var(--carvao);border-radius:18px}
+.pergunta summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;padding:14px 20px;font-weight:700;font-size:1.125rem;line-height:1.35}
+.pergunta summary::-webkit-details-marker{display:none}
+.pergunta summary::after{content:"";flex:none;width:22px;height:22px;border-radius:7px;background:var(--ardosia-3) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23EFE8DF' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/14px no-repeat;transition:transform .3s var(--ease)}
+.pergunta[open] summary::after{transform:rotate(45deg)}
+.pergunta p{padding:0 20px 20px;color:var(--cinza);max-width:68ch}
+.pergunta a{color:var(--cobre);font-weight:600}
 
 /* Onde */
 .onde{padding-block:clamp(64px,10vw,120px)}
@@ -149,6 +201,14 @@ svg.i{width:1.2em;height:1.2em;flex:none;fill:none;stroke:currentColor;stroke-wi
 .horas dd{font-weight:600;font-variant-numeric:tabular-nums}
 .onde .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
 .onde .links .btn{flex:1 1 180px}
+.nota-google{display:inline-flex;align-items:center;gap:10px;margin-top:18px;color:var(--cinza)}
+.nota-google b{color:var(--papel);font:500 1.125rem/1 var(--display)}
+.mapa{position:relative;margin-top:24px;border-radius:24px;overflow:hidden;background:var(--ardosia) radial-gradient(circle at 50% 46%,rgba(209,154,124,.22),rgba(209,154,124,0) 46%);aspect-ratio:4/3;display:grid;place-items:center;text-align:center}
+.mapa .pino{display:grid;place-items:center;width:58px;height:58px;border-radius:18px;background:var(--cobre);color:var(--cobre-escuro);margin:0 auto 14px}
+.mapa .pino svg{width:28px;height:28px}
+.mapa p{color:var(--cinza);padding:0 24px;font-size:1rem}
+.mapa .btn{margin-top:16px}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 
 /* Final */
 .final{padding-block:clamp(40px,8vw,80px) clamp(72px,11vw,130px);text-align:center}
@@ -199,9 +259,16 @@ footer details p{margin-top:6px;max-width:70ch}
   .prato > div{padding-inline:6px}
   .abas{margin-inline:0;padding-inline:0}
   .teppan .grade{grid-template-columns:repeat(4,1fr)}
+  .grupos{grid-template-columns:1fr 1fr;align-items:start}
+  .casa .grade{grid-template-columns:.85fr 1.15fr;gap:72px}
+  .servicos{grid-template-columns:1fr 1fr}
+  .perguntas .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+  .perguntas .cab{grid-template-columns:1fr;position:sticky;top:100px}
+  .perguntas .cab p{justify-self:start}
+  .mapa{aspect-ratio:16/7}
   .onde .grade{grid-template-columns:.9fr 1.1fr;align-items:start}
   .onde .infos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-  .onde .infos .bloco:last-child{grid-column:1/-1}
+  .onde .infos .bloco:nth-child(3),.onde .infos .mapa{grid-column:1/-1}
   .horas div{display:flex;justify-content:space-between;gap:16px}
   footer .wrap{grid-template-columns:1fr auto;align-items:start}
 }
@@ -233,6 +300,8 @@ footer details p{margin-top:6px;max-width:70ch}
     <nav aria-label="Seções">
       <a href="#rodizio">Rodízio</a>
       <a href="#cardapio">Cardápio</a>
+      <a href="#casa">A casa</a>
+      <a href="#perguntas">Perguntas</a>
       <a href="#onde">Onde fica</a>
     </nav>
     <a class="btn btn-cobre" href="https://app.cardapioweb.com/horo_gastronomia_japonesa" data-ev="delivery" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-moto"/></svg>Pedir delivery</a>
@@ -273,7 +342,7 @@ footer details p{margin-top:6px;max-width:70ch}
         <div class="corpo">
           <span class="rotulo">No salão</span>
           <h2 id="t-rodizio">Rodízio que vem até a mesa</h2>
-          <p>Nada de bufê: você pede ao garçom e as peças chegam montadas, dos clássicos aos pratos autorais da casa.</p>
+          <p>Nada de bufê: você pede ao garçom e as peças chegam montadas, dos clássicos aos pratos autorais da casa. Prefere escolher prato a prato? Também dá para pedir à la carte.</p>
           <ol class="passos">
             <li><div><b>Ligue e reserve</b><span>(16) 3771-5411. Confirme a mesa e o valor do rodízio no dia.</span></div></li>
             <li><div><b>Peça à vontade</b><span>Sashimis, niguiris, joes, hots e pratos quentes, rodada após rodada.</span></div></li>
@@ -346,6 +415,203 @@ footer details p{margin-top:6px;max-width:70ch}
 
       <p class="aviso">Preços do cardápio online em 10 de dezembro de 2026, sujeitos a alteração pela casa. Fotos dos pratos do próprio Horo.</p>
       <a class="btn btn-cobre ver-tudo" href="https://app.cardapioweb.com/horo_gastronomia_japonesa" data-ev="delivery" target="_blank" rel="noopener">Ver o cardápio completo e pedir<svg class="i" aria-hidden="true"><use href="#i-seta"/></svg></a>
+
+      <div class="completo" id="completo">
+        <h3>Todo o cardápio do delivery</h3>
+        <p>Os 107 itens publicados no delivery do Horo, com os preços de 10 de dezembro de 2026. Toque numa categoria para abrir.</p>
+        <div class="grupos">
+        <details class="grupo">
+          <summary><span>Combinados especiais</span><small>8 itens</small></summary>
+          <ul>
+            <li><div><b>Horo Salmão 21</b><span class="d">5 sashimis, 4 niguiris e 4 sake makis de salmão, 6 uramakis de salmão grelhado, 1 joe de salmão e 1 joe de amora.</span></div><span class="v">R$&nbsp;114,90 <s>R$&nbsp;135,00</s></span></li>
+            <li><div><b>Horo Mix 22</b><span class="d">2 sashimis de salmão, 2 de atum e 2 de peixe branco; 2 niguiris de salmão, 1 de atum e 1 de peixe branco; 2 uramakis de salmão grelhado, 2 de atum, 1 skin e 1 califórnia; 1 joe de salmão e 1 de atum; 2 sake makis e 2 tekka makis.</span></div><span class="v">R$&nbsp;119,90 <s>R$&nbsp;136,00</s></span></li>
+            <li><div><b>Horo Salmão 42</b><span class="d">10 sashimis de salmão, 4 niguiris de salmão, 4 niguiris de salmão com ovas, 8 sake makis, 12 uramakis de salmão grelhado, 2 joes de salmão e 2 joes de amora.</span></div><span class="v">R$&nbsp;265,00</span></li>
+            <li><div><b>Horo Mix 44</b><span class="d">Salmão, atum e peixe branco em 12 sashimis e 8 niguiris; 12 uramakis (salmão grelhado, atum, skin e califórnia); 4 joes; 4 sake makis e 4 tekka makis.</span></div><span class="v">R$&nbsp;260,00</span></li>
+            <li><div><b>Horo Gold 48</b><span class="d">Sashimis de salmão, de atum tataki e de peixe branco com ovas; niguiris de barriga de salmão trufado e com ovas; uramakis de salmão e Horo; hossomaki de salmão; tuna spicy; 10 joes variados.</span></div><span class="v">R$&nbsp;336,00</span></li>
+            <li><div><b>Horo Mix 54</b><span class="d">Sashimis de salmão, atum e peixe branco; niguiris; uramakis philadelphia, grelhado, atum, califórnia e skin; hossomakis de salmão, atum e pepino; joes; 5 hot tuna e 5 hot rolls em estojo separado.</span></div><span class="v">R$&nbsp;315,00</span></li>
+            <li><div><b>Horo Atum 42</b><span class="d">10 sashimis de atum, 4 niguiris de atum, 4 niguiris de atum com ovas, 12 uramakis de atum, 8 tekka makis, 2 joes de atum e 2 joes de atum com ovas.</span></div><span class="v">R$&nbsp;357,00</span></li>
+            <li><div><b>Horo Salmão 58</b><span class="d">Sashimis de salmão, salmão tataki e maçaricado; niguiris de salmão e maçaricado; uramakis philadelphia, grelhado e skin; 6 hossomakis de salmão; 4 joes; 10 hot rolls em estojo separado.</span></div><span class="v">R$&nbsp;385,00</span></li>
+          </ul>
+        </details>
+        <details class="grupo">
+          <summary><span>Entradas frias</span><small>5 itens</small></summary>
+          <ul>
+            <li><div><b>Ceviche de Peixe Misto</b><span class="d">Ceviche clássico de salmão e peixe branco.</span></div><span class="v">R$&nbsp;75,00</span></li>
+            <li><div><b>Ceviche Horo</b><span class="d">Lula, camarão, alho-poró e cebola roxa, com molho de mostarda e mel.</span></div><span class="v">R$&nbsp;79,00</span></li>
+            <li><div><b>Tartare de Salmão</b></div><span class="v">R$&nbsp;58,00</span></li>
+            <li><div><b>Sunomono</b><span class="d">Pepino agridoce avinagrado.</span></div><span class="v">R$&nbsp;21,00</span></li>
+            <li><div><b>Chips de Batata-Doce</b><span class="d">Batata-doce frita em lâminas.</span></div><span class="v">R$&nbsp;17,00</span></li>
+          </ul>
+        </details>
+        <details class="grupo">
+          <summary><span>Entradas quentes</span><small>18 itens</small></summary>
+          <ul>
+            <li><div><b>Edamame</b></div><span class="v">R$&nbsp;30,00</span></li>
+            <li><div><b>Missoshiro</b></div><span class="v">R$&nbsp;27,00</span></li>
+            <li><div><b>Kushiyaki de Carne</b><span class="d">3 unidades.</span></div><span class="v">R$&nbsp;59,00</span></li>
+            <li><div><b>Kushiyaki de Camarão</b><span class="d">3 unidades.</span></div><span class="v">R$&nbsp;66,00</span></li>
+            <li><div><b>Harumaki de Legumes</b><span class="d">3 unidades.</span></div><span class="v">R$&nbsp;46,00</span></li>
+            <li><div><b>Harumaki de Queijo</b><span class="d">3 unidades.</span></div><span class="v">R$&nbsp;43,00</span></li>
+            <li><div><b>Harumaki de Carne</b><span class="d">3 unidades.</span></div><span class="v">R$&nbsp;43,00</span></li>
+            <li><div><b>Harumaki de Camarão</b><span class="d">3 unidades.</span></div><span class="v">R$&nbsp;47,00</span></li>
+            <li><div><b>Guioza de Porco</b><span class="d">3 unidades.</span></div><span class="v">R$&nbsp;43,00</span></li>
+            <li><div><b>Guioza de Boi</b><span class="d">3 unidades.</span></div><span class="v">R$&nbsp;43,00</span></li>
+            <li><div><b>Guioza de Legumes</b><span class="d">3 unidades.</span></div><span class="v">R$&nbsp;41,00</span></li>
+            <li><div><b>Guioza de Cogumelo</b><span class="d">3 unidades.</span></div><span class="v">R$&nbsp;41,00</span></li>
+            <li><div><b>Guioza de Pato</b><span class="d">3 unidades.</span></div><span class="v">R$&nbsp;52,00</span></li>
+            <li><div><b>Tempurá de Camarão</b><span class="d">6 unidades.</span></div><span class="v">R$&nbsp;74,00</span></li>
+            <li><div><b>Sakana Furai</b><span class="d">6 unidades.</span></div><span class="v">R$&nbsp;46,00</span></li>
+            <li><div><b>Bao</b><span class="d">3 unidades.</span></div><span class="v">R$&nbsp;72,00</span></li>
+            <li><div><b>Katsu Sando</b><span class="d">3 unidades.</span></div><span class="v">R$&nbsp;72,00</span></li>
+            <li><div><b>Korean Corn Dog</b><span class="d">3 unidades.</span></div><span class="v">R$&nbsp;46,00</span></li>
+          </ul>
+        </details>
+        <details class="grupo">
+          <summary><span>Teppans</span><small>7 itens</small></summary>
+          <p class="nota-grupo">Servidos na chapa de ferro.</p>
+          <ul>
+            <li><div><b>Teppan de Shimeji</b></div><span class="v">R$&nbsp;48,00</span></li>
+            <li><div><b>Teppan de St. Peter</b></div><span class="v">R$&nbsp;53,00</span></li>
+            <li><div><b>Teppan de Salmão</b></div><span class="v">R$&nbsp;66,00</span></li>
+            <li><div><b>Teppan de Camarão</b></div><span class="v">R$&nbsp;78,00</span></li>
+            <li><div><b>Teppan de Lula</b></div><span class="v">R$&nbsp;78,00</span></li>
+            <li><div><b>Teppan de Camarão e Lula</b></div><span class="v">R$&nbsp;84,00</span></li>
+            <li><div><b>Teppan de Ancho</b></div><span class="v">R$&nbsp;87,00</span></li>
+          </ul>
+        </details>
+        <details class="grupo">
+          <summary><span>Yakisoba</span><small>5 itens</small></summary>
+          <ul>
+            <li><div><b>Yakisoba Horo</b><span class="d">Com frutos do mar (lula, camarão e polvo) ao molho especial da casa.</span></div><span class="v">R$&nbsp;63,00</span></li>
+            <li><div><b>Yakisoba de Carne</b><span class="d">Legumes e carne bovina ao molho especial da casa.</span></div><span class="v">R$&nbsp;48,00</span></li>
+            <li><div><b>Yakisoba Misto</b></div><span class="v">R$&nbsp;47,00</span></li>
+            <li><div><b>Yakisoba de Frango</b><span class="d">Legumes e frango ao molho especial da casa.</span></div><span class="v">R$&nbsp;46,00</span></li>
+            <li><div><b>Yakisoba de Vegetais</b><span class="d">Legumes com shimeji.</span></div><span class="v">R$&nbsp;44,00</span></li>
+          </ul>
+        </details>
+        <details class="grupo">
+          <summary><span>Temakis</span><small>7 itens</small></summary>
+          <ul>
+            <li><div><b>Monte seu Temaki</b><span class="d">Você escolhe os ingredientes.</span></div><span class="v">R$&nbsp;62,00</span></li>
+            <li><div><b>Temaki Camarão</b><span class="d">Shari, camarão e cream cheese.</span></div><span class="v">R$&nbsp;61,00</span></li>
+            <li><div><b>Temaki Hot</b><span class="d">Shari, salmão batido e cream cheese, empanado e frito.</span></div><span class="v">R$&nbsp;60,00</span></li>
+            <li><div><b>Temaki Atum</b><span class="d">Shari, atum batido, cream cheese e cebolinha.</span></div><span class="v">R$&nbsp;51,00</span></li>
+            <li><div><b>Temaki Salmão Skin</b><span class="d">Shari, pele de salmão e cream cheese.</span></div><span class="v">R$&nbsp;49,00</span></li>
+            <li><div><b>Temaki Califórnia</b><span class="d">Shari, pepino e manga.</span></div><span class="v">R$&nbsp;49,00</span></li>
+            <li><div><b>Temaki Philadelphia</b></div><span class="v">R$&nbsp;49,00</span></li>
+          </ul>
+        </details>
+        <details class="grupo">
+          <summary><span>Temakis sem arroz</span><small>8 itens</small></summary>
+          <p class="nota-grupo">Versões low carb, sem shari.</p>
+          <ul>
+            <li><div><b>Temaki Camarão</b><span class="d">Camarão.</span></div><span class="v">R$&nbsp;85,00</span></li>
+            <li><div><b>Temaki Salmão e Shimeji</b><span class="d">Salmão batido e shimeji.</span></div><span class="v">R$&nbsp;75,00</span></li>
+            <li><div><b>Temaki Skin</b><span class="d">Salmão grelhado e cream cheese.</span></div><span class="v">R$&nbsp;69,00</span></li>
+            <li><div><b>Temaki Hot</b><span class="d">Salmão batido e cream cheese, empanado e frito.</span></div><span class="v">R$&nbsp;69,00</span></li>
+            <li><div><b>Temaki Atum</b><span class="d">Atum batido, cream cheese e cebolinha.</span></div><span class="v">R$&nbsp;69,00</span></li>
+            <li><div><b>Temaki Salmão</b><span class="d">Salmão batido, cream cheese e cebolinha.</span></div><span class="v">R$&nbsp;66,00</span></li>
+            <li><div><b>Temaki Shimeji</b><span class="d">Shimeji.</span></div><span class="v">R$&nbsp;61,00</span></li>
+            <li><div><b>Temaki Califórnia</b><span class="d">Pepino e manga.</span></div><span class="v">R$&nbsp;51,00</span></li>
+          </ul>
+        </details>
+        <details class="grupo">
+          <summary><span>Pokes</span><small>2 itens</small></summary>
+          <ul>
+            <li><div><b>Poke Horo</b></div><span class="v">R$&nbsp;56,00</span></li>
+            <li><div><b>Poke Veggie</b></div><span class="v">R$&nbsp;43,00</span></li>
+          </ul>
+        </details>
+        <details class="grupo">
+          <summary><span>Niguiris</span><small>3 itens</small></summary>
+          <p class="nota-grupo">6 unidades.</p>
+          <ul>
+            <li><div><b>Niguiri de Barriga de Salmão com Ovas</b><span class="d">Bolinho de shari coberto com barriga de salmão e ovas.</span></div><span class="v">R$&nbsp;47,00</span></li>
+            <li><div><b>Niguiri de Atum</b><span class="d">Bolinho de shari coberto com atum.</span></div><span class="v">R$&nbsp;40,00</span></li>
+            <li><div><b>Niguiri de Salmão</b><span class="d">Bolinho de shari coberto com salmão.</span></div><span class="v">R$&nbsp;35,00</span></li>
+          </ul>
+        </details>
+        <details class="grupo">
+          <summary><span>Sashimis</span><small>4 itens</small></summary>
+          <p class="nota-grupo">5 unidades.</p>
+          <ul>
+            <li><div><b>Sashimi de Salmão Black</b><span class="d">Salmão marinado no molho zuke, com raspas de limão-siciliano e azeite.</span></div><span class="v">R$&nbsp;68,00</span></li>
+            <li><div><b>Sashimi de Barriga de Salmão Black</b></div><span class="v">R$&nbsp;66,00</span></li>
+            <li><div><b>Sashimi de Atum</b></div><span class="v">R$&nbsp;52,00</span></li>
+            <li><div><b>Sashimi de Salmão</b></div><span class="v">R$&nbsp;47,00</span></li>
+          </ul>
+        </details>
+        <details class="grupo">
+          <summary><span>Joes</span><small>5 itens</small></summary>
+          <p class="nota-grupo">4 unidades.</p>
+          <ul>
+            <li><div><b>Joe Maravilha</b><span class="d">Salmão com cream cheese flambado e molho tarê.</span></div><span class="v">R$&nbsp;40,00</span></li>
+            <li><div><b>Joe Maracujá</b><span class="d">Salmão envolvendo o shari, cream cheese e geleia de maracujá.</span></div><span class="v">R$&nbsp;36,00</span></li>
+            <li><div><b>Joe Pepper</b><span class="d">Salmão envolvendo o shari, cream cheese e geleia de pimenta.</span></div><span class="v">R$&nbsp;36,00</span></li>
+            <li><div><b>Joe Salmão</b><span class="d">Salmão envolvendo o shari, coberto com salmão, cream cheese e cebolinha.</span></div><span class="v">R$&nbsp;36,00</span></li>
+            <li><div><b>Joe Amora</b><span class="d">Salmão envolvendo o shari, cream cheese e geleia de amora.</span></div><span class="v">R$&nbsp;34,00</span></li>
+          </ul>
+        </details>
+        <details class="grupo">
+          <summary><span>Rolls</span><small>11 itens</small></summary>
+          <ul>
+            <li><div><b>Hot Camarão</b><span class="d">10 unidades. Camarão e cream cheese na alga nori, empanado, frito e finalizado com cebolinha.</span></div><span class="v">R$&nbsp;52,00</span></li>
+            <li><div><b>Hot Philadelphia</b><span class="d">Salmão e cream cheese na alga nori com shari, empanado, frito e coberto com tarê.</span></div><span class="v">R$&nbsp;49,00</span></li>
+            <li><div><b>Harumaki Fry</b><span class="d">10 unidades. Salmão e cream cheese na massa de harumaki, com limão e tarê.</span></div><span class="v">R$&nbsp;49,00</span></li>
+            <li><div><b>Hot Porus</b><span class="d">10 unidades. Salmão, cream cheese e alho-poró, coberto com salmão, tarê e alho-poró frito.</span></div><span class="v">R$&nbsp;47,00</span></li>
+            <li><div><b>Hot Roll</b><span class="d">10 unidades. Salmão e cream cheese na alga nori, empanado, frito e coberto com tarê.</span></div><span class="v">R$&nbsp;46,00</span></li>
+            <li><div><b>Uramaki de Salmão Especial</b><span class="d">10 unidades. Salmão e cream cheese, finalizado com lâminas de salmão, tarê e crispy de batata-doce.</span></div><span class="v">R$&nbsp;36,00</span></li>
+            <li><div><b>Spicy Tuna</b><span class="d">10 unidades. Atum e cebolinha, coberto com atum, maionese de togarashi, tarê e ovas.</span></div><span class="v">R$&nbsp;32,00</span></li>
+            <li><div><b>Uramaki Califórnia</b><span class="d">10 unidades. Gergelim por fora, recheio de manga, pepino e kani.</span></div><span class="v">R$&nbsp;28,00</span></li>
+            <li><div><b>Hossomaki de Salmão</b><span class="d">8 unidades.</span></div><span class="v">R$&nbsp;28,00</span></li>
+            <li><div><b>Hossomaki de Atum</b><span class="d">8 unidades.</span></div><span class="v">R$&nbsp;28,00</span></li>
+            <li><div><b>Hossomaki de Pepino</b><span class="d">8 unidades.</span></div><span class="v">R$&nbsp;24,00</span></li>
+          </ul>
+        </details>
+        <details class="grupo">
+          <summary><span>Sobremesas</span><small>2 itens</small></summary>
+          <p class="nota-grupo">4 unidades.</p>
+          <ul>
+            <li><div><b>Hot Banana</b><span class="d">Banana empanada e frita, finalizada com doce de leite.</span></div><span class="v">R$&nbsp;32,00</span></li>
+            <li><div><b>Joe Goiabada</b><span class="d">Cream cheese envolto em goiabada, com leite condensado e morango.</span></div><span class="v">R$&nbsp;28,00</span></li>
+          </ul>
+        </details>
+        <details class="grupo">
+          <summary><span>Bebidas</span><small>8 itens</small></summary>
+          <ul>
+            <li><div><b>Cervejas artesanais SP-330</b><span class="d">Californication IPA, Last Kiss Hop Pilsen, Superstition Pale Ale ou Satisfaction Coast IPA.</span></div><span class="v">R$&nbsp;22,00</span></li>
+            <li><div><b>Red Bull 250 ml</b><span class="d">Tradicional, Sugar Free, Melancia, Coco e Açaí ou Pitaya.</span></div><span class="v">R$&nbsp;14,00</span></li>
+            <li><div><b>Heineken Zero long neck 330 ml</b></div><span class="v">R$&nbsp;13,00</span></li>
+            <li><div><b>Heineken long neck 330 ml</b></div><span class="v">R$&nbsp;12,00</span></li>
+            <li><div><b>Corona long neck 355 ml</b></div><span class="v">R$&nbsp;12,00</span></li>
+            <li><div><b>Stella Artois long neck 330 ml</b></div><span class="v">R$&nbsp;10,00</span></li>
+            <li><div><b>H2OH! 500 ml</b><span class="d">Limão ou Limoneto.</span></div><span class="v">R$&nbsp;8,00</span></li>
+            <li><div><b>Refrigerante lata 350 ml</b><span class="d">Coca-Cola, Coca-Cola Zero, Guaraná Antarctica, Guaraná Antarctica Zero, Fanta Laranja ou Schweppes Citrus.</span></div><span class="v">R$&nbsp;7,00</span></li>
+          </ul>
+        </details>
+        <details class="grupo">
+          <summary><span>Vinhos</span><small>14 itens</small></summary>
+          <p class="nota-grupo">Garrafas de 750 ml.</p>
+          <ul>
+            <li><div><b>José de Sousa</b><span class="d">Tinto. Grand Noir, Trincadeira e Aragonês. Península de Setúbal, Portugal.</span></div><span class="v">R$&nbsp;284,00</span></li>
+            <li><div><b>Albino Armani</b><span class="d">Branco. Sauvignon Blanc. Vêneto e Trentino, Itália.</span></div><span class="v">R$&nbsp;279,00</span></li>
+            <li><div><b>Muros Antigos Escolha</b><span class="d">Branco. Alvarinho e Loureiro. Minho, Portugal.</span></div><span class="v">R$&nbsp;219,00</span></li>
+            <li><div><b>Colomé Estate</b><span class="d">Branco. Torrontés. Salta, Argentina.</span></div><span class="v">R$&nbsp;198,00</span></li>
+            <li><div><b>Saurus</b><span class="d">Rosé. Pinot Noir. Neuquén, Argentina.</span></div><span class="v">R$&nbsp;189,00</span></li>
+            <li><div><b>Finca La Linda Chardonnay</b><span class="d">Branco. Luján de Cuyo e Maipú, Argentina.</span></div><span class="v">R$&nbsp;169,00</span></li>
+            <li><div><b>Finca La Linda Cabernet Sauvignon</b><span class="d">Tinto. Luján de Cuyo e Maipú, Argentina.</span></div><span class="v">R$&nbsp;169,00</span></li>
+            <li><div><b>Paul Mas Claude Val</b><span class="d">Rosé. Grenache, Cinsault e Syrah. Languedoc, França.</span></div><span class="v">R$&nbsp;159,00</span></li>
+            <li><div><b>Lua Cheia Vinhas Velhas D.O.C.</b><span class="d">Tinto. Douro, Portugal.</span></div><span class="v">R$&nbsp;142,00</span></li>
+            <li><div><b>Crazy Tropez Branco</b><span class="d">Branco. Rolle e Ugni Blanc. Provence, França.</span></div><span class="v">R$&nbsp;139,00</span></li>
+            <li><div><b>Crazy Tropez Rosé</b><span class="d">Rosé. Grenache e Cinsault. Provence, França.</span></div><span class="v">R$&nbsp;139,00</span></li>
+            <li><div><b>Casas del Bosque Chardonnay</b><span class="d">Branco. Vale de Casablanca, Chile.</span></div><span class="v">R$&nbsp;139,00</span></li>
+            <li><div><b>Casas del Bosque Sauvignon Blanc</b><span class="d">Branco. Vale de Casablanca, Chile.</span></div><span class="v">R$&nbsp;139,00</span></li>
+            <li><div><b>Terranoble</b><span class="d">Branco. Sauvignon Blanc. Maule, Chile.</span></div><span class="v">R$&nbsp;116,00</span></li>
+          </ul>
+        </details>
+        </div>
+        <a class="btn btn-cobre ver-tudo" href="https://app.cardapioweb.com/horo_gastronomia_japonesa" data-ev="delivery" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-moto"/></svg>Fazer meu pedido</a>
+      </div>
     </div>
   </section>
 
@@ -364,6 +630,41 @@ footer details p{margin-top:6px;max-width:70ch}
     </div>
   </section>
 
+  <section class="casa" id="casa" aria-labelledby="t-casa">
+    <div class="wrap grade">
+      <div class="foto surge"><img src="img/sashimi-salmao-400.webp" srcset="img/sashimi-salmao-400.webp 400w, img/sashimi-salmao-700.webp 700w" sizes="(min-width:900px) 460px, 90vw" width="700" height="700" loading="lazy" decoding="async" alt="Sashimis de salmão arrumados em leque num prato de cerâmica azul, com flor comestível"></div>
+      <div class="surge">
+        <span class="rotulo">A casa</span>
+        <h2 id="t-casa">Cozinha japonesa no Jardim América</h2>
+        <blockquote>“Uma viagem gastronômica ao Oriente, com frescor e excelência.”<cite>Como o próprio Horo se apresenta</cite></blockquote>
+        <ul class="servicos">
+          <li><b>Rodízio ou à la carte</b><span>No salão, servido pelo garçom.</span></li>
+          <li><b>Delivery próprio</b><span>Pedido direto com a casa, pelo Cardápio Web.</span></li>
+          <li><b>Coquetéis e vinhos</b><span>Drinks no salão e carta de vinhos também no delivery.</span></li>
+          <li><b>Almoço no fim de semana</b><span>Sábado e domingo, das 11h30 às 15h.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="perguntas" id="perguntas" aria-labelledby="t-perguntas">
+    <div class="wrap">
+      <div class="cab surge">
+        <div><span class="rotulo">Antes de ir</span><h2 id="t-perguntas">Perguntas frequentes</h2></div>
+        <p>Não achou sua dúvida? Ligue para (16) 3771-5411.</p>
+      </div>
+      <div class="lista">
+        <details class="pergunta"><summary>Como funciona o rodízio?</summary><p>É servido à mesa: você pede ao garçom e as peças chegam montadas, rodada após rodada, dos clássicos aos pratos autorais. Se preferir, também dá para pedir à la carte.</p></details>
+        <details class="pergunta"><summary>Quanto custa?</summary><p>O valor do rodízio é confirmado pelo telefone (16) 3771-5411. No Google, quem já foi informa gasto médio de R$ 140 a R$ 200 por pessoa.</p></details>
+        <details class="pergunta"><summary>Preciso reservar?</summary><p>Para garantir sua mesa, principalmente em grupo, ligue antes: <a href="tel:+551637715411" data-ev="ligar">(16) 3771-5411</a>.</p></details>
+        <details class="pergunta"><summary>Abre para almoço?</summary><p>Sim, aos sábados e domingos, das 11h30 às 15h. O jantar é todos os dias, das 18h à meia-noite.</p></details>
+        <details class="pergunta"><summary>Como peço delivery?</summary><p>Pelo <a href="https://app.cardapioweb.com/horo_gastronomia_japonesa" data-ev="delivery" target="_blank" rel="noopener">delivery do Horo no Cardápio Web</a>. A taxa e o tempo de entrega são calculados pelo seu endereço antes de fechar o pedido.</p></details>
+        <details class="pergunta"><summary>Tem opção sem arroz ou vegetariana?</summary><p>Tem. São 8 temakis sem arroz, além de Poke Veggie, Yakisoba de Vegetais, Teppan de Shimeji, Guioza de Legumes ou de Cogumelo e Harumaki de Legumes.</p></details>
+        <details class="pergunta"><summary>Tem bebida alcoólica?</summary><p>Sim. No salão há coquetéis, e o delivery tem cervejas artesanais, long necks e uma carta com 14 vinhos. Venda proibida para menores de 18 anos.</p></details>
+      </div>
+    </div>
+  </section>
+
   <section class="onde" id="onde" aria-labelledby="t-onde">
     <div class="wrap grade">
       <div class="surge">
@@ -373,11 +674,12 @@ footer details p{margin-top:6px;max-width:70ch}
           <a class="btn btn-cobre" href="https://www.google.com/maps/search/?api=1&amp;query=Horo+Gastronomia+Av.+Ant%C3%B4nio+Diederichsen+911+Ribeir%C3%A3o+Preto" data-ev="rota" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-pino"/></svg>Como chegar</a>
           <a class="btn btn-ardosia" href="https://www.instagram.com/horogastronomia/" data-ev="instagram" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-insta"/></svg>@horogastronomia</a>
         </div>
+        <p class="nota-google"><b>4,3</b> no Google, com 857 avaliações (dezembro de 2026)</p>
       </div>
       <div class="infos">
         <div class="bloco surge">
           <h3>Endereço</h3>
-          <address><strong>Av. Antônio Diederichsen, 911</strong>Jardim América, Ribeirão Preto, SP</address>
+          <address><strong>Av. Antônio Diederichsen, 911</strong>Jardim América, Ribeirão Preto, SP, 14020-240</address>
         </div>
         <div class="bloco surge">
           <h3>Telefone</h3>
@@ -389,6 +691,13 @@ footer details p{margin-top:6px;max-width:70ch}
             <div><dt>Segunda a sexta</dt><dd>das 18h à meia-noite</dd></div>
             <div><dt>Sábado e domingo</dt><dd>das 11h30 às 15h e das 18h à meia-noite</dd></div>
           </dl>
+        </div>
+        <div class="mapa surge" id="mapa">
+          <div>
+            <span class="pino" aria-hidden="true"><svg class="i"><use href="#i-pino"/></svg></span>
+            <p>O mapa é do Google e só carrega quando você pedir.</p>
+            <button class="btn btn-ardosia" type="button" id="abre-mapa">Mostrar o mapa</button>
+          </div>
         </div>
       </div>
     </div>
@@ -411,13 +720,13 @@ footer details p{margin-top:6px;max-width:70ch}
   <div class="wrap">
     <div>
       <strong>Horo Gastronomia Japonesa</strong><br>
-      Av. Antônio Diederichsen, 911, Jardim América, Ribeirão Preto, SP<br>
+      Av. Antônio Diederichsen, 911, Jardim América, Ribeirão Preto, SP, 14020-240<br>
       (16) 3771-5411 · <span class="pendente">CNPJ e razão social: a preencher</span>
     </div>
     <div>
       <details>
         <summary>Privacidade</summary>
-        <p>Este site não tem formulário, não usa cookies e não pede nenhum dado seu. Os pedidos são feitos na plataforma de delivery do Horo (Cardápio Web), que tem a própria política de privacidade. Registramos apenas contagens anônimas de visitas e de toques nos botões, sem identificar quem visitou. Dúvidas: (16) 3771-5411.</p>
+        <p>Este site não tem formulário, não usa cookies e não pede nenhum dado seu. Os pedidos são feitos na plataforma de delivery do Horo (Cardápio Web), que tem a própria política de privacidade. O mapa do Google só é carregado se você tocar em “Mostrar o mapa”; a partir daí vale a política de privacidade do Google. Registramos apenas contagens anônimas de visitas e de toques nos botões, sem identificar quem visitou. Dúvidas: (16) 3771-5411.</p>
       </details>
       <p style="margin-top:8px">Site de demonstração feito pela Lince Digital</p>
     </div>
@@ -453,6 +762,17 @@ footer details p{margin-top:6px;max-width:70ch}
       var n = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
       if (n){ e.preventDefault(); abre(abas[(i + n + abas.length) % abas.length], true); }
     });
+  });
+
+  // Mapa sob demanda
+  var bm = document.getElementById('abre-mapa');
+  if (bm) bm.addEventListener('click', function(){
+    var f = document.createElement('iframe');
+    f.title = 'Mapa do Horo Gastronomia no Google Maps';
+    f.loading = 'lazy'; f.referrerPolicy = 'no-referrer-when-downgrade';
+    f.src = 'https://www.google.com/maps?q=-21.1958632,-47.8060415&z=16&output=embed';
+    document.getElementById('mapa').replaceChildren(f);
+    ev('mapa');
   });
 
   // Entradas ao rolar

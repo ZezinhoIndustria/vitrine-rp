@@ -112,6 +112,33 @@ section{padding-block:clamp(72px,11vw,132px)}
 .mao-fotos img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .mao-fotos figcaption{position:absolute;left:12px;bottom:12px;font-size:1rem;background:rgba(17,21,19,.7);color:var(--arroz);padding:4px 10px;border-radius:999px;backdrop-filter:blur(6px)}
 
+.mao-fotos .duas{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mao-fotos .duas figure{border-radius:16px}
+.mao-fotos .duas img{aspect-ratio:4/5}
+.fonte{font-size:1rem;color:var(--arroz-3)}
+
+/* Ofertas */
+.ofertas{background:var(--nori-2)}
+.ofertas-grade{display:grid;gap:16px}
+.oferta{background:var(--nori);border-radius:18px;padding:24px 22px;display:grid;gap:12px;align-content:start}
+.oferta h3{font-size:1.45rem}
+.oferta .sub{color:var(--arroz-2);font-size:1rem}
+.oferta .selo{justify-self:start;font-size:1rem;font-weight:700;background:var(--vermelho);color:#fff;padding:3px 12px;border-radius:999px}
+.linhas{padding:0;list-style:none;display:grid}
+.linhas li{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:11px 0;border-bottom:1px solid rgba(243,238,228,.09)}
+.linhas li:last-child{border-bottom:0}
+.linhas li span{color:var(--arroz)}
+.linhas li s{color:var(--arroz-3);font-weight:400;margin-right:6px}
+.linhas li b{font-family:var(--titulo);font-weight:400;color:var(--salmao);white-space:nowrap}
+.gratis-faixa{margin-top:16px;display:grid;gap:0;background:var(--vermelho);color:#fff;border-radius:18px;overflow:hidden}
+.gratis-faixa img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.gratis-faixa div{padding:24px 22px;display:grid;gap:10px;align-content:center}
+.gratis-faixa h3{font-size:clamp(1.5rem,5vw,2.1rem)}
+.gratis-faixa p{font-size:1.0625rem}
+.gratis-faixa .btn{background:var(--nori);color:var(--arroz);justify-self:start;margin-top:6px}
+.gratis-faixa .btn:hover{background:#000}
+.gratis-faixa small{font-size:1rem;opacity:.85}
+
 /* Pra quantos */
 .quantos{background:var(--arroz);color:var(--nori)}
 .quantos .cab p{color:#4C514D}
@@ -150,6 +177,25 @@ section{padding-block:clamp(72px,11vw,132px)}
 .doce li{display:flex;justify-content:space-between;gap:16px;color:var(--arroz-2)}
 .doce li b{color:var(--arroz);font-weight:600;white-space:nowrap}
 
+/* Cardápio completo */
+.cardapio{background:var(--arroz);color:var(--nori)}
+.cardapio .cab p{color:#4C514D}
+.cats{display:grid;gap:10px;max-width:860px}
+.cat{background:#fff;border-radius:16px;box-shadow:0 16px 30px -26px rgba(17,21,19,.55)}
+.cat summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:64px;padding:12px 20px;font-family:var(--titulo);font-size:1.15rem;line-height:1.2}
+.cat summary::-webkit-details-marker{display:none}
+.cat summary small{font-family:var(--texto);font-size:1rem;font-weight:600;color:#6A6F6B;white-space:nowrap;display:inline-flex;align-items:center;gap:10px}
+.cat summary small::after{content:"";width:10px;height:10px;border-right:2.5px solid var(--vermelho);border-bottom:2.5px solid var(--vermelho);transform:rotate(45deg) translateY(-3px);transition:transform .3s var(--ease)}
+.cat[open] summary small::after{transform:rotate(-135deg) translateY(-1px)}
+.cat .itens{padding:0 20px 10px;list-style:none;display:grid}
+.cat .itens li{display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:baseline;padding:12px 0;border-top:1px solid #ECE6DA}
+.cat .itens li span{font-weight:600}
+.cat .itens li b{font-family:var(--titulo);font-weight:400;color:var(--vermelho-esc);white-space:nowrap}
+.cat .itens li em{grid-column:1/-1;font-style:normal;color:#5A5F5B;font-size:1rem}
+.cat .aviso{padding:0 20px 18px;color:#5A5F5B;font-size:1rem}
+.cardapio .rodape-combos{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+.cardapio .rodape-combos p{font-size:1rem;color:#4C514D;max-width:50ch}
+
 /* Pagar e entregar */
 .pagar{background:var(--nori-2)}
 .pagar-grade{display:grid;gap:18px}
@@ -159,6 +205,15 @@ section{padding-block:clamp(72px,11vw,132px)}
 .bloco ul{padding-left:1.1em;display:grid;gap:6px}
 .bloco strong{color:var(--arroz);font-weight:600}
 .bloco a{color:var(--arroz);display:inline-flex;align-items:center;min-height:44px}
+
+/* Dúvidas */
+.faq{display:grid;gap:10px;max-width:860px}
+.faq details{background:var(--nori-2);border-radius:16px}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;padding:14px 20px;font-weight:600;font-size:1.0625rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--titulo);font-size:1.4rem;color:var(--salmao);flex:none;transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 20px 18px;color:var(--arroz-2)}
 
 /* Fim */
 .fim{text-align:center;padding-bottom:clamp(64px,9vw,110px)}
@@ -197,6 +252,10 @@ footer a{color:var(--arroz-2)}
   .monte-grade{grid-template-columns:1.3fr .7fr;gap:48px}
   .pecas{grid-template-columns:repeat(4,1fr)}
   .pagar-grade{grid-template-columns:repeat(3,1fr)}
+  .ofertas-grade{grid-template-columns:repeat(3,1fr)}
+  .gratis-faixa{grid-template-columns:1fr 1fr}
+  .gratis-faixa img{height:100%;aspect-ratio:auto}
+  .gratis-faixa div{padding:40px}
   footer .wrap{grid-template-columns:1.3fr 1fr 1fr}
   .pedir-fixo{display:none}
 }
@@ -294,12 +353,69 @@ footer a{color:var(--arroz-2)}
           </li>
         </ul>
         <div class="mao-fotos">
-          <figure>
-            <img src="img/hot-roll-640.webp" width="640" height="480" loading="lazy" decoding="async" alt="Hot rolls empanados com cream cheese, molho tarê e cebolinha num prato">
-            <figcaption>Foto do cardápio do Tokyo</figcaption>
-          </figure>
+          <div class="duas">
+            <figure><img src="img/ig-sushi-dog-640.webp" srcset="img/ig-sushi-dog-640.webp 640w, img/ig-sushi-dog-1080.webp 1080w" sizes="(min-width:900px) 19vw, 50vw" width="640" height="616" loading="lazy" decoding="async" alt="Sushi dog empanado e aberto, recheado com salmão, coberto com creme e cebolinha"></figure>
+            <figure><img src="img/ig-big-temaki-640.webp" srcset="img/ig-big-temaki-640.webp 640w, img/ig-big-temaki-1080.webp 1080w" sizes="(min-width:900px) 19vw, 50vw" width="640" height="800" loading="lazy" decoding="async" alt="Big temaki empanado numa barca preta, com uma fileira de creme por cima"></figure>
+          </div>
+          <p class="fonte">Sushi dog e big temaki empanado. Fotos do Instagram do Tokyo.</p>
           <a class="btn btn-pedir" href="https://app.anota.ai/m/_LyMSoC2w" target="_blank" rel="noopener">Pedir no cardápio
             <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="ofertas" class="ofertas">
+    <div class="wrap">
+      <div class="cab">
+        <h2>Ofertas que estão no cardápio</h2>
+        <p>Três jeitos de pagar menos no Tokyo. Preços conferidos no cardápio digital em 10/12/2026.</p>
+      </div>
+      <div class="ofertas-grade">
+        <div class="oferta">
+          <span class="selo">Almoço</span>
+          <h3>Desconto no almoço</h3>
+          <p class="sub">Categoria em destaque no topo do cardápio.</p>
+          <ul class="linhas">
+            <li><span>Sushi dog + crocante quentinho</span><b class="tab">R$ 39,99</b></li>
+            <li><span>2 copos de sushi de salmão cru, 300 g cada</span><b class="tab">R$ 39,99</b></li>
+            <li><span>10 hot rolls + temaki empanado + Coca-Cola 220 ml</span><b class="tab">R$ 36,99</b></li>
+            <li><span>Mini temaki empanado</span><b class="tab">R$ 14,99</b></li>
+          </ul>
+        </div>
+        <div class="oferta">
+          <span class="selo">Quinta a domingo</span>
+          <h3>Promoção de fim de semana</h3>
+          <p class="sub">Vale de quinta-feira a domingo.</p>
+          <ul class="linhas">
+            <li><span>10 hot rolls</span><b class="tab">R$ 14,99</b></li>
+            <li><span>Temaki empanado</span><b class="tab"><s>R$ 29,90</s>R$ 24,90</b></li>
+            <li><span>Temaki especial de salmão</span><b class="tab">R$ 24,99</b></li>
+            <li><span>30 hot rolls + Coca-Cola lata</span><b class="tab">R$ 42,90</b></li>
+            <li><span>Combo casal: 2 sushi burguers, 2 Coca-Colas lata e um Sonho de Valsa, com entrega grátis</span><b class="tab">R$ 54,90</b></li>
+          </ul>
+        </div>
+        <div class="oferta">
+          <span class="selo">Fidelidade Tokyo</span>
+          <h3>Compre e ganhe</h3>
+          <p class="sub">Categoria do cardápio com estes itens. As condições aparecem na hora do pedido.</p>
+          <ul class="linhas">
+            <li><span>10 hots de banana com Nutella</span><b class="tab">R$ 20,00</b></li>
+            <li><span>Sushi dog de Nutella e M&amp;M</span><b class="tab">R$ 29,99</b></li>
+            <li><span>Hot temaki de avelã</span><b class="tab">R$ 30,00</b></li>
+            <li><span>30 hot rolls + Coca-Cola lata</span><b class="tab">R$ 55,00</b></li>
+            <li><span>35 peças só salmão + sushi burguer + Coca-Cola lata</span><b class="tab">R$ 60,00</b></li>
+          </ul>
+        </div>
+      </div>
+      <div class="gratis-faixa">
+        <img src="img/ig-quinta-640.webp" width="640" height="640" loading="lazy" decoding="async" alt="Peça empanada recheada com salmão cru e cebolinha, numa embalagem preta">
+        <div>
+          <h3>Combos Gourmet chegam com entrega grátis</h3>
+          <p>Toda a categoria Combos Gourmet, servida na barca, tem entrega grátis. São 13 opções, de R$ 59,90 a R$ 149,99.</p>
+          <a class="btn" href="https://app.anota.ai/m/_LyMSoC2w" target="_blank" rel="noopener">Ver os Combos Gourmet</a>
+          <small>Foto do Instagram do Tokyo.</small>
         </div>
       </div>
     </div>
@@ -363,7 +479,7 @@ footer a{color:var(--arroz-2)}
           <div class="rodape-combos">
             <a class="btn btn-pedir" href="https://app.anota.ai/m/_LyMSoC2w" target="_blank" rel="noopener">Escolher meu combo
               <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            <p>São dezenas de combos no cardápio. Preços conferidos em 10/12/2026; o valor que vale é o que aparece no pedido.</p>
+            <a class="btn btn-claro" href="#cardapio">Ver todos os combos</a>
           </div>
         </div>
       </div>
@@ -399,6 +515,169 @@ footer a{color:var(--arroz-2)}
     </div>
   </section>
 
+
+  <section id="cardapio" class="cardapio">
+    <div class="wrap">
+      <div class="cab">
+        <h2>O cardápio inteiro, com preço</h2>
+        <p>Toque numa categoria para abrir. Para pedir, é só escolher no cardápio digital.</p>
+      </div>
+      <div class="cats">
+        <details class="cat" open>
+          <summary>Sushi dog e sushi burguer<small>3 itens</small></summary>
+          <ul class="itens">
+            <li><span>Sushi dog</span><b class="tab">R$ 41,90</b><em>Rolo empanado de 20 cm com 120 g de salmão batido, cebola roxa, alface, tarê e gergelim.</em></li>
+            <li><span>Sushi burguer</span><b class="tab">R$ 24,90</b><em>Salmão cru com cream cheese e cebola roxa.</em></li>
+            <li><span>X Salmão</span><b class="tab">R$ 24,90</b><em>A versão do sushi burguer com salmão grelhado.</em></li>
+          </ul>
+        </details>
+        <details class="cat">
+          <summary>Temakis<small>8 itens</small></summary>
+          <ul class="itens">
+            <li><span>Big temaki empanado</span><b class="tab">R$ 60,00</b><em>Mais de meio quilo, recheado com salmão e cebolinha.</em></li>
+            <li><span>Big temaki especial</span><b class="tab">R$ 60,00</b><em>Feito com uma folha inteira de nori: salmão cru, cream cheese e cebolinha.</em></li>
+            <li><span>Temaki supremo</span><b class="tab">R$ 69,90</b><em>Salmão grelhado no maçarico, recheado com cream cheese e salmão.</em></li>
+            <li><span>Temaki hot especial</span><b class="tab">R$ 33,99</b><em>Com hot roll sem arroz e molho tarê.</em></li>
+            <li><span>Temaki empanado sem arroz</span><b class="tab">R$ 34,90</b></li>
+            <li><span>Temaki empanado com salmão grelhado e Doritos</span><b class="tab">R$ 34,90</b><em>Arroz, salmão grelhado, cream cheese, Doritos e tarê.</em></li>
+            <li><span>Temaki de salmão empanado</span><b class="tab">R$ 24,90</b><em>Salmão grelhado com cream cheese, empanado e frito.</em></li>
+            <li><span>Temaki skin</span><b class="tab">R$ 24,90</b><em>Pele de salmão grelhada e molho tarê.</em></li>
+          </ul>
+        </details>
+        <details class="cat">
+          <summary>Copo de sushi<small>7 itens</small></summary>
+          <ul class="itens">
+            <li><span>Copo de sushi 300 g</span><b class="tab">R$ 27,00</b><em>Salmão cru ou grelhado, arroz, cream cheese, cebolinha e gergelim. O grelhado leva Doritos.</em></li>
+            <li><span>Copo de sushi 300 g + Coca-Cola 220 ml</span><b class="tab">R$ 29,90</b></li>
+            <li><span>Copo de morango e salmão 300 g</span><b class="tab">R$ 29,99</b><em>Arroz, salmão, morango, couve e cream cheese.</em></li>
+            <li><span>2 copos de sushi, 300 g cada</span><b class="tab">R$ 44,90</b></li>
+            <li><span>2 copos de morango e salmão, 300 g cada</span><b class="tab">R$ 44,90</b></li>
+            <li><span>Copo grande 600 g</span><b class="tab">R$ 44,90</b><em>Salmão cru ou grelhado, como o de 300 g.</em></li>
+            <li><span>Copo tropical califórnia 600 g</span><b class="tab">R$ 44,90</b><em>Salmão, manga, pepino, kani, cream cheese e gergelim.</em></li>
+          </ul>
+        </details>
+        <details class="cat">
+          <summary>Hot roll<small>11 itens</small></summary>
+          <ul class="itens">
+            <li><span>10 hot rolls com Doritos</span><b class="tab">R$ 24,90</b><em>Salmão, cream cheese e Doritos.</em></li>
+            <li><span>10 hot rolls sem arroz, só salmão</span><b class="tab">R$ 26,99</b></li>
+            <li><span>15 hot rolls + 5 hots de banana</span><b class="tab">R$ 30,00</b></li>
+            <li><span>10 hot rolls + sushi burguer grelhado + Coca-Cola lata</span><b class="tab">R$ 39,99</b></li>
+            <li><span>30 hot rolls + Coca-Cola lata</span><b class="tab">R$ 41,90</b><em>Tem também a versão com couve frita e tarê, por R$ 50,00.</em></li>
+            <li><span>30 hot rolls sortidos + Coca-Cola lata</span><b class="tab">R$ 49,99</b><em>10 com salmão grelhado por cima, 10 com alho-poró e 10 com couve.</em></li>
+            <li><span>10 hot rolls + temaki empanado + Coca-Cola</span><b class="tab">R$ 49,99</b></li>
+            <li><span>20 hot rolls + temaki empanado + Coca-Cola lata</span><b class="tab">R$ 50,00</b><em>Com entrega grátis.</em></li>
+            <li><span>50 hot rolls + bombom</span><b class="tab">R$ 54,99</b></li>
+            <li><span>40 hot rolls + Coca-Cola 2 litros</span><b class="tab">R$ 64,99</b><em>Com entrega grátis e 5 hots de banana com Nutella de cortesia.</em></li>
+            <li><span>Hot completo: 30 peças + 2 mini temakis + Coca-Cola lata</span><b class="tab">R$ 64,99</b><em>10 hots sem arroz, 10 com alho-poró, 5 com couve e 5 fry cheese.</em></li>
+          </ul>
+        </details>
+        <details class="cat">
+          <summary>Combinados até 70 peças<small>12 itens</small></summary>
+          <ul class="itens">
+            <li><span>27 peças de salmão</span><b class="tab">R$ 39,99</b><em>7 niguiris, 5 hossomakis, 5 uramakis, 5 sashimis e 5 hot rolls.</em></li>
+            <li><span>35 peças só salmão + sushi burguer</span><b class="tab">R$ 54,99</b></li>
+            <li><span>40 peças só salmão</span><b class="tab">R$ 54,90</b></li>
+            <li><span>40 peças de salmão + mini temaki empanado</span><b class="tab">R$ 59,90</b><em>Com entrega grátis.</em></li>
+            <li><span>50 peças só salmão</span><b class="tab">R$ 59,90</b></li>
+            <li><span>55 peças + 4 hots de banana com Nutella</span><b class="tab">R$ 64,99</b></li>
+            <li><span>55 peças + 4 sushis doces + refrigerante lata</span><b class="tab">R$ 66,99</b></li>
+            <li><span>40 peças só salmão + sushi burguer</span><b class="tab">R$ 74,90</b></li>
+            <li><span>Tokyo Combo: 60 peças só salmão + sushi burguer</span><b class="tab">R$ 74,99</b></li>
+            <li><span>70 peças, o favorito só salmão</span><b class="tab">R$ 74,99</b></li>
+            <li><span>Inverno maçaricado, 40 peças</span><b class="tab">R$ 74,99</b><em>Sashimis, joes e niguiris maçaricados, niguiris skin, baterás e 15 hot rolls.</em></li>
+            <li><span>Low carb, 40 peças sem arroz + H2O Limoneto</span><b class="tab">R$ 80,00</b></li>
+          </ul>
+        </details>
+        <details class="cat">
+          <summary>Combinados de 100 peças ou mais<small>14 itens</small></summary>
+          <ul class="itens">
+            <li><span>Oferta 100 peças + 5 hots de morango com Nutella</span><b class="tab">R$ 94,90</b><em>Com entrega grátis.</em></li>
+            <li><span>Oferta 100 peças + mini temaki de avelã</span><b class="tab">R$ 94,90</b><em>Com entrega grátis.</em></li>
+            <li><span>Econômico 100 peças</span><b class="tab">R$ 99,90</b><em>Também sai com guaraná de 1 litro pelo mesmo preço.</em></li>
+            <li><span>Combo Chef 100 peças + 10 hots de banana com creme de avelã</span><b class="tab">R$ 99,90</b></li>
+            <li><span>100 peças especial</span><b class="tab">R$ 109,90</b></li>
+            <li><span>100 peças + Coca-Cola 2 litros</span><b class="tab">R$ 109,90</b><em>Com entrega grátis.</em></li>
+            <li><span>100 peças + 4 fry cheese</span><b class="tab">R$ 109,99</b></li>
+            <li><span>100 peças só salmão</span><b class="tab">R$ 114,90</b></li>
+            <li><span>100 peças + Coca-Cola 2 litros ou Fanta Laranja</span><b class="tab">R$ 114,90</b><em>Com entrega grátis.</em></li>
+            <li><span>Combo família: 100 peças + Coca-Cola 2 litros</span><b class="tab">R$ 119,90</b><em>Com entrega grátis e 5 hots de Nutella de brinde.</em></li>
+            <li><span>100 peças + 4 fry cheese + 2 mini temakis especiais</span><b class="tab">R$ 119,99</b></li>
+            <li><span>100 peças + 4 temakis da sua escolha</span><b class="tab">R$ 170,00</b></li>
+            <li><span>100 peças + 4 mini temakis da sua escolha</span><b class="tab">R$ 174,90</b></li>
+            <li><span>Faça a festa: 200 peças</span><b class="tab">R$ 199,90</b></li>
+          </ul>
+        </details>
+        <details class="cat">
+          <summary>Combos Gourmet na barca<small>13 itens</small></summary>
+          <ul class="itens">
+            <li><span>Só salmão, 20 peças</span><b class="tab">R$ 59,90</b></li>
+            <li><span>Combo Maitê, 20 peças</span><b class="tab">R$ 59,99</b><em>Sashimis, sushis flambados, joes com geleia de morango e de maracujá e 6 hot rolls.</em></li>
+            <li><span>Só salmão, 25 peças</span><b class="tab">R$ 64,99</b></li>
+            <li><span>Inverno maçaricado, 40 peças</span><b class="tab">R$ 71,90</b></li>
+            <li><span>Supreme salmão, 35 peças</span><b class="tab">R$ 74,99</b><em>Hots crus ou flambados, é só avisar na observação.</em></li>
+            <li><span>Sushi Love Casal: 30 peças + 2 temakis</span><b class="tab">R$ 84,99</b></li>
+            <li><span>Só salmão maçaricado, 30 peças</span><b class="tab">R$ 89,90</b></li>
+            <li><span>Somente salmão, 50 peças</span><b class="tab">R$ 99,90</b></li>
+            <li><span>Só salmão, 50 peças</span><b class="tab">R$ 99,99</b></li>
+            <li><span>Só salmão, 30 peças + temaki</span><b class="tab">R$ 100,00</b></li>
+            <li><span>Só salmão, 55 peças</span><b class="tab">R$ 119,99</b></li>
+            <li><span>Só salmão maçaricado, 40 peças</span><b class="tab">R$ 124,99</b></li>
+            <li><span>Barca descartável com 50 peças</span><b class="tab">R$ 149,99</b></li>
+          </ul>
+          <p class="aviso">Toda esta categoria tem entrega grátis.</p>
+        </details>
+        <details class="cat">
+          <summary>Peças avulsas<small>16 itens</small></summary>
+          <ul class="itens">
+            <li><span>Sashimi de salmão</span><b class="tab">R$ 4,00</b></li>
+            <li><span>Joe kiuri de salmão</span><b class="tab">R$ 4,00</b></li>
+            <li><span>Joe de salmão com geleia de morango</span><b class="tab">R$ 4,00</b></li>
+            <li><span>Joe de salmão com geleia de goiaba</span><b class="tab">R$ 4,00</b></li>
+            <li><span>Niguiri de salmão</span><b class="tab">R$ 3,50</b></li>
+            <li><span>Niguiri de salmão maçaricado</span><b class="tab">R$ 3,50</b></li>
+            <li><span>Uramaki de salmão</span><b class="tab">R$ 3,00</b></li>
+            <li><span>Fry cheese de salmão</span><b class="tab">R$ 2,50</b></li>
+            <li><span>Uramaki skin</span><b class="tab">R$ 2,00</b></li>
+            <li><span>Hossomaki de pepino</span><b class="tab">R$ 1,75</b></li>
+            <li><span>Hossomaki de salmão</span><b class="tab">R$ 1,50</b></li>
+            <li><span>Hot roll de salmão com couve</span><b class="tab">R$ 1,50</b></li>
+            <li><span>Tomato roll</span><b class="tab">R$ 1,50</b></li>
+            <li><span>Hossomaki de kani</span><b class="tab">R$ 1,25</b></li>
+            <li><span>Hossomaki skin</span><b class="tab">R$ 1,25</b></li>
+            <li><span>Uramaki califórnia, 10 unidades</span><b class="tab">R$ 15,00</b><em>Manga, pepino e kani.</em></li>
+          </ul>
+          <p class="aviso">Preço por unidade, a não ser onde diz a quantidade.</p>
+        </details>
+        <details class="cat">
+          <summary>Doces<small>4 itens</small></summary>
+          <ul class="itens">
+            <li><span>10 hots de banana com Nutella</span><b class="tab">R$ 25,00</b></li>
+            <li><span>Sushi dog de morango com creme de avelã</span><b class="tab">R$ 24,99</b><em>Recheio de banana.</em></li>
+            <li><span>Sushi dog de Nutella e M&amp;M</span><b class="tab">R$ 30,00</b></li>
+            <li><span>Hot temaki de avelã</span><b class="tab">R$ 30,00</b><em>Arroz, banana e Nutella, empanado no açúcar com canela.</em></li>
+          </ul>
+        </details>
+        <details class="cat">
+          <summary>Bebidas<small>5 itens</small></summary>
+          <ul class="itens">
+            <li><span>Guaraná Antarctica 350 ml</span><b class="tab">R$ 7,90</b></li>
+            <li><span>Coca-Cola 350 ml</span><b class="tab">R$ 8,00</b></li>
+            <li><span>H2O Limoneto</span><b class="tab">R$ 12,00</b></li>
+            <li><span>Cerveja Stella Artois 330 ml</span><b class="tab">R$ 14,90</b></li>
+            <li><span>Coca-Cola 2 litros</span><b class="tab">R$ 15,00</b></li>
+          </ul>
+          <p class="aviso">Venda de bebida alcoólica só para maiores de 18 anos.</p>
+        </details>
+      </div>
+      <div class="rodape-combos">
+        <a class="btn btn-pedir" href="https://app.anota.ai/m/_LyMSoC2w" target="_blank" rel="noopener">Pedir no cardápio digital
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <p>Preços conferidos no cardápio digital em 10/12/2026. O valor que vale é o que aparece no pedido.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="pagar">
     <div class="wrap">
       <div class="cab">
@@ -408,6 +687,7 @@ footer a{color:var(--arroz-2)}
         <div class="bloco">
           <h3>Pedido</h3>
           <p>Pelo cardápio digital, <strong>sem pedido mínimo</strong>. Você vê a taxa de entrega do seu endereço antes de confirmar e acompanha o status do pedido.</p>
+          <p style="margin-top:10px">Entrega em Ribeirão Preto. Ao digitar o endereço, o cardápio mostra se atende o seu bairro e quanto custa. Os combos marcados com entrega grátis não pagam taxa.</p>
         </div>
         <div class="bloco">
           <h3>Pagamento</h3>
@@ -419,11 +699,58 @@ footer a{color:var(--arroz-2)}
         <div class="bloco">
           <h3>Onde estamos</h3>
           <p>Av. Presidente Kennedy, 1500, Ribeirânia, Ribeirão Preto, SP, CEP 14025-480.</p>
-          <p style="margin-top:10px">Das 10h às 23h30.</p>
-          <!-- PENDENTE JOSÉ: confirmar se abre todos os dias (a bio e o cardápio só dizem 10h às 23h30); o aviso de aberto/fechado considera todos os dias -->
+          <p style="margin-top:10px"><strong>Todos os dias, das 10h às 23h30.</strong></p>
+          <!-- PENDENTE JOSÉ: a bio e o cardápio dizem 10h às 23h30; o destaque "horários" do Instagram (antigo) mostra todos os dias, das 10h30 às 23h30. Confirmar com a casa. -->
           <p style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Presidente+Kennedy+1500+Ribeir%C3%A3o+Preto" target="_blank" rel="noopener">Abrir no mapa</a> · <a href="https://www.instagram.com/tokyo.sushi.deliivery/" target="_blank" rel="noopener">Instagram</a></p>
           <!-- PENDENTE JOSÉ: número de WhatsApp da casa (a bio diz "peça no WhatsApp", mas o número não aparece em público). Quando tiver, criar botão https://wa.me/55DDDNUMERO -->
         </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="duvidas">
+    <div class="wrap">
+      <div class="cab">
+        <h2>Perguntas frequentes</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Tem pedido mínimo?</summary>
+          <p>Não. O cardápio digital do Tokyo não tem pedido mínimo: dá pra pedir um copo de sushi ou um combo de 200 peças.</p>
+        </details>
+        <details>
+          <summary>Que horas o Tokyo abre?</summary>
+          <p>Todos os dias, das 10h às 23h30. O aviso no topo desta página mostra se está aberto agora, pelo horário de Brasília.</p>
+        </details>
+        <details>
+          <summary>Quanto custa a entrega e vocês entregam no meu bairro?</summary>
+          <p>Depende do endereço. Ao digitar o seu no cardápio digital, ele mostra se entrega no seu bairro e o valor da taxa antes de você confirmar. Os Combos Gourmet e os combos marcados com entrega grátis não pagam taxa.</p>
+        </details>
+        <details>
+          <summary>Como posso pagar?</summary>
+          <p>Pelo cardápio, com Pix, cartão de crédito, Google Pay ou Nubank. Na entrega, em dinheiro ou cartão: Visa, Mastercard, Elo, Amex, Hipercard, Diners e outras bandeiras.</p>
+        </details>
+        <details>
+          <summary>Tem opção sem arroz?</summary>
+          <p>Tem. O combinado low carb de 40 peças, os 10 hot rolls sem arroz, o temaki empanado sem arroz e o temaki hot especial, feito com hot roll sem arroz.</p>
+        </details>
+        <details>
+          <summary>Não como peixe cru. O que eu peço?</summary>
+          <p>Tem bastante coisa grelhada ou frita: hot rolls, temaki empanado de salmão grelhado, X Salmão, copo de sushi grelhado e temaki skin. Os maçaricados também passam pelo fogo.</p>
+        </details>
+        <details>
+          <summary>Dá pra montar o meu combinado?</summary>
+          <p>Dá. Na categoria Monte seu combinado você escolhe peça por peça, de R$ 1,25 a R$ 4,00 a unidade.</p>
+        </details>
+        <details>
+          <summary>Tem sobremesa?</summary>
+          <p>Tem: hot de banana com Nutella, sushi dog de Nutella e M&amp;M, sushi dog de morango com creme de avelã e hot temaki de avelã.</p>
+        </details>
+        <details>
+          <summary>O que é o Fidelidade Tokyo?</summary>
+          <p>É uma categoria do cardápio chamada Compre e Ganhe, com doces, hot rolls e um combinado a preço especial. As condições aparecem no próprio cardápio, na hora do pedido.</p>
+        </details>
       </div>
     </div>
   </section>

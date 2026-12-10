@@ -173,7 +173,52 @@ section{padding-block:clamp(72px,11vw,128px)}
 .delivery .acoes{margin-top:22px}
 .delivery .letra{margin-top:14px}
 
+/* Almoço */
+.almoco{background:var(--arroz-2)}
+.almoco .grade{display:grid;gap:32px;margin-top:40px;align-items:start}
+.fotos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fotos figure:first-child{grid-column:1/-1}
+.fotos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:18px}
+.fotos figure:first-child img{aspect-ratio:16/11}
+.fotos figcaption{grid-column:1/-1;font-size:1rem;color:var(--tinta-2)}
+.preco-almoco{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-top:4px}
+.preco-almoco b{font-family:var(--disp);font-weight:400;font-size:2.4rem;line-height:1;color:var(--laca);font-variant-numeric:tabular-nums}
+.preco-almoco span{color:var(--tinta-2)}
+.pista{display:grid;gap:8px;margin-top:6px}
+.pista li{display:flex;gap:12px;align-items:flex-start}
+.pista li svg{color:var(--laca);margin-top:3px}
+.almoco .texto{display:grid;gap:18px}
+.almoco .texto h3{font-family:var(--disp);font-weight:400;font-size:1.4rem}
+
+/* Cardápio completo do delivery */
+.menu{margin-top:56px}
+.menu > h3{font-family:var(--disp);font-weight:400;font-size:clamp(1.7rem,5.6vw,2.4rem);line-height:1.1}
+.menu > p{margin-top:10px;color:var(--tinta-2);max-width:52ch}
+.menu .cats{display:grid;gap:10px;margin-top:22px}
+.menu details{background:var(--arroz);border-radius:16px}
+.menu summary{font-size:1.0625rem}
+.menu summary small{white-space:nowrap;font-weight:500;color:var(--tinta-2);font-size:1rem;margin-left:auto}
+.menu summary svg{color:var(--laca)}
+.menu details .nota{padding:0 20px 12px;color:var(--tinta-2);font-size:1rem}
+.itens{display:grid;gap:2px;padding:0 12px 14px}
+.itens li{display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:baseline;padding:12px 8px;border-radius:12px}
+.itens li:nth-child(odd){background:rgba(238,228,216,.6)}
+.itens b{font-weight:700}
+.itens .p{font-weight:800;font-variant-numeric:tabular-nums;color:var(--laca);white-space:nowrap}
+.itens li span.d{grid-column:1/-1;color:var(--tinta-2);font-size:1rem}
+
+/* História e eventos */
+.historia .grade{display:grid;gap:20px;margin-top:40px}
+.historia .bloco{background:#fff;border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:12px;box-shadow:0 18px 40px -32px rgba(34,26,26,.5)}
+.historia .bloco h3{font-family:var(--disp);font-weight:400;font-size:1.55rem;line-height:1.12}
+.historia .bloco p{color:var(--tinta-2)}
+.historia .bloco.escuro{background:var(--noite);color:#fff}
+.historia .bloco.escuro p{color:#CDBEB9}
+.historia .bloco .acoes{margin-top:8px}
+.ano{font-family:var(--disp);font-size:3.4rem;line-height:1;color:var(--laca)}
+
 /* Casa */
+.casa{background:var(--arroz-2)}
 .casa .grade{display:grid;gap:32px;margin-top:40px;align-items:start}
 .casa figure img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:22px}
 .casa figcaption{margin-top:10px;font-size:1rem;color:var(--tinta-2)}
@@ -187,6 +232,9 @@ section{padding-block:clamp(72px,11vw,128px)}
 .mimos{display:grid;gap:10px}
 .mimos li{display:flex;gap:12px;align-items:flex-start}
 .mimos li svg{color:var(--laca);margin-top:3px}
+.pagar{background:#fff;border-radius:16px;padding:16px 18px}
+.pagar h3{font-size:1.0625rem;margin-bottom:6px}
+.pagar p{color:var(--tinta-2)}
 .info .acoes{margin-top:0}
 
 /* Dúvidas */
@@ -239,6 +287,7 @@ footer .pe{margin-top:32px;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 
   .semana .cartoes{grid-template-columns:repeat(3,1fr)}
   .montar{padding:30px}
   footer .grade{grid-template-columns:1.4fr 1fr 1fr 1fr}
+  .fotos{grid-template-columns:1fr 1fr}
 }
 @media (min-width:960px){
   body{padding-bottom:0}
@@ -254,6 +303,9 @@ footer .pe{margin-top:32px;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 
   .mesa .grade{grid-template-columns:1fr 1fr;gap:40px;align-items:start}
   .delivery .grade{grid-template-columns:.9fr 1.1fr;align-items:start}
   .casa .grade{grid-template-columns:1.1fr .9fr;gap:48px}
+  .almoco .grade{grid-template-columns:1fr 1fr;gap:56px}
+  .menu .cats{grid-template-columns:1fr 1fr;align-items:start}
+  .historia .grade{grid-template-columns:1.2fr 1fr}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;transition-delay:0s!important}
@@ -279,6 +331,7 @@ footer .pe{margin-top:32px;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 
   <div class="wrap barra">
     <a class="marca" href="#" aria-label="Umai Sushi Bar, início"><b>Umai</b><span>Sushi Bar</span></a>
     <nav aria-label="Seções">
+      <a href="#almoco">Almoço</a>
       <a href="#mesa">Rodízio</a>
       <a href="#delivery">Delivery</a>
       <a href="#casa">Como chegar</a>
@@ -325,17 +378,18 @@ footer .pe{margin-top:32px;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 
           <img src="img/pista-640.webp" srcset="img/pista-640.webp 640w, img/pista-725.webp 725w" sizes="(min-width:760px) 33vw, 100vw" width="725" height="469" alt="Pista de self-service do almoço com bandejas de sushi, niguiri e sashimi" loading="lazy">
           <div class="corpo">
             <span class="hora">ALMOÇO · 11h às 14h</span>
-            <h3>Self-service completo</h3>
-            <p>Pista com mais de 40 opções. Todo cliente ganha um ceviche.</p>
-            <p class="valor">R$ 49,99 <small>por pessoa, chegando até 11h40</small></p>
+            <h3>Self-service à vontade</h3>
+            <p>Joe, niguiri e hot de salmão, shimeji, harumaki, guioza, tempurá, carnes, massas e sobremesas.</p>
+            <p class="valor">R$ 54,99 <small>por pessoa</small></p>
+            <a class="mais" href="#almoco">Ver o almoço <svg class="i" aria-hidden="true"><use href="#i-seta"/></svg></a>
           </div>
         </article>
         <article class="momento revela">
           <img src="img/sashimi-640.webp" srcset="img/sashimi-640.webp 640w, img/sashimi-681.webp 681w" sizes="(min-width:760px) 33vw, 100vw" width="681" height="432" alt="Sashimi de salmão e salmão flambado com gergelim, decorado com flores" loading="lazy">
           <div class="corpo">
-            <span class="hora">JANTAR · 19h às 23h</span>
+            <span class="hora">JANTAR · 18h às 23h</span>
             <h3>Rodízio à vontade</h3>
-            <p>Três rodízios, do Completo ao Low Carb, com sobremesa e uma taça de sorvete inclusas.</p>
+            <p>Três rodízios, do Completo ao Low Carb, todos com sobremesa inclusa.</p>
             <p class="valor">A partir de R$ 114,99 <small>por adulto</small></p>
             <a class="mais" href="#mesa">Ver os rodízios <svg class="i" aria-hidden="true"><use href="#i-seta"/></svg></a>
           </div>
@@ -354,44 +408,77 @@ footer .pe{margin-top:32px;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 
     </div>
   </section>
 
+  <section class="almoco" id="almoco" aria-labelledby="t-almoco">
+    <div class="wrap">
+      <div class="cab">
+        <span class="olho">Almoço · 11h às 14h</span>
+        <h2 id="t-almoco">Almoço japonês à vontade, sem pressa e sem taxa.</h2>
+      </div>
+      <div class="grade">
+        <div class="fotos">
+          <figure><img src="img/pista-sushi-640.webp" srcset="img/pista-sushi-640.webp 640w, img/pista-sushi-1000.webp 1000w" sizes="(min-width:960px) 45vw, 100vw" width="1000" height="1000" alt="Pista do self-service com bandejas de joe, niguiri e uramaki de salmão" loading="lazy"></figure>
+          <figure><img src="img/pista-hot-640.webp" srcset="img/pista-hot-640.webp 640w, img/pista-hot-1000.webp 1000w" sizes="(min-width:960px) 22vw, 50vw" width="1000" height="1000" alt="Bandeja de hot roll de salmão na pista do self-service" loading="lazy"></figure>
+          <figure><img src="img/pista-quentes-640.webp" srcset="img/pista-quentes-640.webp 640w, img/pista-quentes-1000.webp 1000w" sizes="(min-width:960px) 22vw, 50vw" width="1000" height="1000" alt="Bandejas de harumaki e salgadinhos fritos na pista do self-service" loading="lazy"></figure>
+          <figcaption>Fotos da pista do self-service, publicadas pelo Umai.</figcaption>
+        </div>
+        <div class="texto">
+          <div class="preco-almoco"><b>R$ 54,99</b><span>por pessoa, homem ou mulher</span></div>
+          <p>Criança de 7 a 10 anos paga R$ 34,99. Vale de segunda a sábado, inclusive nos feriados.</p>
+          <h3>O que tem na pista</h3>
+          <ul class="pista">
+            <li><svg class="i" aria-hidden="true"><use href="#i-ok"/></svg><span>Variedades de joe, niguiri e hot de salmão</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-ok"/></svg><span>Shimeji, harumaki e guioza</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-ok"/></svg><span>Tempurá de peixe e de legumes</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-ok"/></svg><span>Salgadinhos, carnes e massas</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-ok"/></svg><span>Sobremesas à vontade</span></li>
+          </ul>
+          <p>Estacionamento gratuito e nada de taxa de 10%. Aniversariante que traz 5 amigos não paga o almoço e ainda ganha um brownie.</p>
+          <div class="acoes">
+            <a class="btn btn-laca" href="#casa"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>Como chegar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="mesa" id="mesa" aria-labelledby="t-mesa">
     <div class="wrap">
       <div class="cab">
         <span class="olho">Rodízio do jantar</span>
         <h2 id="t-mesa">Escolha o rodízio e reserve sua mesa.</h2>
-        <p>Valores por pessoa, iguais para homem e mulher. Diga quantos vão e a mensagem de reserva sai pronta para o WhatsApp.</p>
+        <p>De segunda a sábado, inclusive feriados, das 18h às 23h. Diga quantos vão e a mensagem de reserva sai pronta para o WhatsApp.</p>
       </div>
       <form class="grade" id="form-mesa" novalidate>
         <fieldset class="planos">
           <legend>1. Qual rodízio?</legend>
           <label class="plano">
-            <input type="radio" name="plano" value="completo" data-adulto="114.99" data-crianca="59.99" data-casal="209.99" data-nome="Rodízio Completo">
+            <input type="radio" name="plano" value="completo" data-adulto="114.99" data-crianca="59.99" data-casal="219.99" data-casal-fds="229.99" data-nome="Rodízio Completo">
             <span class="caixa">
               <h3>Completo</h3>
               <span class="preco">R$ 114,99<small>por adulto</small></span>
-              <p>Mais de 80 pratos à vontade, sem frutos do mar.</p>
-              <span class="kid">Criança: R$ 59,99</span>
+              <p>Mais de 100 pratos à vontade, sem frutos do mar.</p>
+              <span class="kid">Casal: R$ 219,99 de seg a qui e R$ 229,99 na sex e no sáb. Criança: R$ 59,99</span>
             </span>
           </label>
           <label class="plano">
-            <input type="radio" name="plano" value="premium" data-adulto="134.99" data-crianca="69.99" data-casal="249.99" data-nome="Rodízio Premium" checked>
+            <input type="radio" name="plano" value="premium" data-adulto="139.99" data-crianca="69.99" data-casal="269.99" data-nome="Rodízio Premium" checked>
             <span class="caixa">
               <h3>Premium</h3>
-              <span class="preco">R$ 134,99<small>por adulto</small></span>
-              <p>Mais de 100 pratos, com polvo, lula e camarão, e pratos que não estão no Completo.</p>
-              <span class="kid">Criança: R$ 69,99</span>
+              <span class="preco">R$ 139,99<small>por adulto</small></span>
+              <p>Mais de 120 pratos à vontade, com frutos do mar.</p>
+              <span class="kid">Casal: R$ 269,99. Criança: R$ 69,99</span>
             </span>
           </label>
           <label class="plano">
-            <input type="radio" name="plano" value="lowcarb" data-adulto="154.99" data-crianca="69.99" data-nome="Rodízio Low Carb">
+            <input type="radio" name="plano" value="lowcarb" data-adulto="164.99" data-crianca="69.99" data-casal="319.99" data-nome="Rodízio Low Carb">
             <span class="caixa">
               <h3>Low Carb</h3>
-              <span class="preco">R$ 154,99<small>por adulto</small></span>
-              <p>Mais de 100 pratos, com polvo, lula e camarão, e opções sem arroz.</p>
-              <span class="kid">Criança: R$ 69,99</span>
+              <span class="preco">R$ 164,99<small>por adulto</small></span>
+              <p>Mais de 120 pratos à vontade, com frutos do mar e opções sem arroz.</p>
+              <span class="kid">Casal: R$ 319,99. Criança: R$ 69,99</span>
             </span>
           </label>
-          <p class="letra">Sobremesa e uma taça de sorvete inclusas. Não cobramos taxa de serviço.</p>
+          <p class="letra">Sobremesa inclusa nos três rodízios. Preço infantil para crianças de 7 a 10 anos. Não cobramos taxa de serviço.</p>
         </fieldset>
 
         <div class="montar">
@@ -405,7 +492,7 @@ footer .pe{margin-top:32px;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 
             </div>
           </div>
           <div class="linha">
-            <span class="rot" id="r-criancas"><b>Crianças</b><small>Preço infantil do rodízio</small></span>
+            <span class="rot" id="r-criancas"><b>Crianças</b><small>De 7 a 10 anos, preço infantil</small></span>
             <div class="passo" role="group" aria-labelledby="r-criancas">
               <button type="button" data-alvo="criancas" data-d="-1" aria-label="Menos uma criança">−</button>
               <output id="criancas" aria-live="polite">0</output>
@@ -418,14 +505,14 @@ footer .pe{margin-top:32px;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 
             </label>
             <label>Chegada
               <select id="hora">
-                <option>19h</option><option>19h30</option><option selected>20h</option><option>20h30</option><option>21h</option><option>21h30</option><option>22h</option>
+                <option>18h</option><option>18h30</option><option>19h</option><option>19h30</option><option selected>20h</option><option>20h30</option><option>21h</option><option>21h30</option><option>22h</option>
               </select>
             </label>
           </div>
           <p class="aviso" id="aviso-dia" role="alert">O Umai abre de segunda a sábado. Escolha outro dia para o jantar.</p>
           <div class="total" id="total" aria-live="polite">
             <small>Estimativa da mesa</small>
-            <span class="v" id="valor">R$ 269,98</span>
+            <span class="v" id="valor">R$ 269,99</span>
             <span class="casal" id="casal"></span>
             <small id="resumo">2 adultos no Rodízio Premium</small>
           </div>
@@ -444,20 +531,20 @@ footer .pe{margin-top:32px;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 
       </div>
       <div class="cartoes">
         <article class="cartao destaque revela">
-          <span class="tag">Casal · seg a qui</span>
+          <span class="tag">Casal · seg a sáb</span>
           <h3>Rodízio para dois com preço fechado</h3>
-          <p class="numeros">Completo: R$ 209,99<br>Premium: R$ 249,99</p>
-          <p>Para o casal que chega até 19h30, no jantar de segunda a quinta.</p>
+          <p class="numeros">Completo: R$ 219,99 de seg a qui<br>Completo: R$ 229,99 na sex e no sáb<br>Premium: R$ 269,99<br>Low Carb: R$ 319,99</p>
+          <p>Preço do casal no jantar, de segunda a sábado, inclusive feriados.</p>
         </article>
         <article class="cartao revela">
           <span class="tag">Aniversariante</span>
           <h3>Traga 5 amigos e não pague o seu rodízio</h3>
-          <p>No jantar, com 5 amigos no mesmo rodízio, o aniversariante não paga e ainda ganha um brownie. No almoço, ganha o brownie.</p>
+          <p>Com 5 amigos no mesmo rodízio do jantar ou no self-service do almoço, o aniversariante não paga e ainda ganha um brownie.</p>
         </article>
         <article class="cartao revela">
           <span class="tag">Novidade do chef</span>
           <h3>Joe de polvo no Rodízio Premium</h3>
-          <p>A criação mais nova do Umai entra no rodízio do jantar, de segunda a sábado, das 19h às 23h.</p>
+          <p>A criação mais nova do Umai entra no rodízio do jantar, de segunda a sábado, das 18h às 23h.</p>
         </article>
       </div>
     </div>
@@ -468,7 +555,7 @@ footer .pe{margin-top:32px;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 
       <div class="cab">
         <span class="olho">Delivery · seg a sáb, 18h às 22h30</span>
         <h2 id="t-delivery">Peça o Umai sem sair de casa.</h2>
-        <p>O cardápio completo está no app do Umai. Estes são alguns dos pedidos que mais combinam com uma noite em casa.</p>
+        <p>Estes são alguns dos pedidos que mais combinam com uma noite em casa. Logo abaixo está o cardápio completo, com preços.</p>
       </div>
       <div class="grade">
         <figure>
@@ -489,6 +576,187 @@ footer .pe{margin-top:32px;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 
           </div>
           <p class="letra">Preços do app de delivery do Umai, conferidos em 10/12/2026.</p>
         </div>
+      </div>
+      <div class="menu" id="cardapio">
+        <h3>Cardápio completo do delivery</h3>
+        <p>Toque numa categoria para ver os pratos e os preços. O pedido é feito no app do Umai ou pelo WhatsApp.</p>
+        <div class="cats">
+          <details><summary>Pokes<small>3 itens</small><svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+            <ul class="itens">
+              <li><b>Poke Salmão 1, 350 g</b><span class="p">R$ 34,99</span><span class="d">Arroz, 100 g de salmão em cubos, gergelim, sunomono, manga, batata-doce crisp e couve crisp.</span></li>
+              <li><b>Poke Salmão 2</b><span class="p">R$ 34,99</span></li>
+              <li><b>Poke Camarão, 350 g</b><span class="p">R$ 39,99</span></li>
+            </ul>
+          </details>
+          <details><summary>Combinados Happy Hour<small>4 itens</small><svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+            <ul class="itens">
+              <li><b>Happy Umai, 50 peças</b><span class="p">R$ 64,99</span><span class="d">Sashimi de salmão e saint peter, califórnia, uramaki, niguiri, sakemaki, kanimaki e hot skin.</span></li>
+              <li><b>Happy Umai, 60 peças</b><span class="p">R$ 74,99</span><span class="d">Serve 2 pessoas.</span></li>
+              <li><b>Happy Umai, 70 peças</b><span class="p">R$ 84,99</span><span class="d">Serve de 2 a 3 pessoas.</span></li>
+              <li><b>Happy Umai, 80 peças</b><span class="p">R$ 94,99</span></li>
+            </ul>
+          </details>
+          <details><summary>Combinados de salmão<small>4 itens</small><svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+            <ul class="itens">
+              <li><b>Combinado Salmão 1, 16 peças</b><span class="p">R$ 56,99</span><span class="d">Serve 1 pessoa.</span></li>
+              <li><b>Combinado Salmão 2, 24 peças</b><span class="p">R$ 84,99</span><span class="d">Sashimi, sashimi flambado, joe, niguiri e hot de salmão. Serve de 2 a 3 pessoas.</span></li>
+              <li><b>Combinado Salmão 3, 42 peças</b><span class="p">R$ 139,99</span><span class="d">Serve 3 pessoas.</span></li>
+              <li><b>Combinado Salmão 4, 60 peças</b><span class="p">R$ 199,99</span></li>
+            </ul>
+          </details>
+          <details><summary>Combinados Low Carb<small>4 itens</small><svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+            <ul class="itens">
+              <li><b>Low Carb Salmão 1, 18 peças</b><span class="p">R$ 59,99</span><span class="d">Sashimi de salmão, sashimi especial e quatro tipos de joe. Serve 1 pessoa.</span></li>
+              <li><b>Low Carb Salmão 2, 22 peças</b><span class="p">R$ 76,99</span><span class="d">Serve 1 pessoa.</span></li>
+              <li><b>Low Carb Salmão 3, 33 peças</b><span class="p">R$ 114,99</span><span class="d">Serve 2 pessoas.</span></li>
+              <li><b>Low Carb Salmão 4, 49 peças e 3 temakis</b><span class="p">R$ 199,99</span></li>
+            </ul>
+          </details>
+          <details><summary>Rodízio em Casa<small>5 itens</small><svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+            <ul class="itens">
+              <li><b>Rodízio em Casa 1</b><span class="p">R$ 99,99</span><span class="d">Ceviche e sunomono de entrada, sashimi, uramaki skin, joe, niguiri, sakemaki, hot e teppan de salmão, harumaki, guioza, shimeji e joe de goiabada de sobremesa.</span></li>
+              <li><b>Rodízio em Casa 2</b><span class="p">R$ 189,99</span></li>
+              <li><b>Rodízio em Casa 3</b><span class="p">R$ 169,99</span></li>
+              <li><b>Rodízio em Casa 4</b><span class="p">R$ 219,99</span></li>
+              <li><b>Rodízio em Casa Família</b><span class="p">R$ 269,99</span></li>
+            </ul>
+          </details>
+          <details><summary>Outros combinados<small>5 itens</small><svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+            <ul class="itens">
+              <li><b>Combinado Grande, 123 peças</b><span class="p">R$ 219,99</span><span class="d">Serve de 4 a 5 pessoas.</span></li>
+              <li><b>Combinado Joe 1, 16 peças</b><span class="p">R$ 39,99</span></li>
+              <li><b>Combinado Joe Low Carb, 16 peças</b><span class="p">R$ 54,99</span></li>
+              <li><b>Combinado Hot Fry 1, 15 peças</b><span class="p">R$ 49,99</span></li>
+              <li><b>Combinado Hot Fry 2, 30 peças</b><span class="p">R$ 89,99</span></li>
+            </ul>
+          </details>
+          <details><summary>Sashimis e ceviche<small>7 itens</small><svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><p class="nota">Sashimis com 10 peças.</p>
+            <ul class="itens">
+              <li><b>Sashimi de saint peter</b><span class="p">R$ 39,99</span></li>
+              <li><b>Sashimi de atum flambado</b><span class="p">R$ 47,90</span></li>
+              <li><b>Sashimi de atum</b><span class="p">R$ 54,90</span></li>
+              <li><b>Sashimi de salmão</b><span class="p">R$ 49,99</span></li>
+              <li><b>Sashimi de salmão especial</b><span class="p">R$ 54,99</span><span class="d">Com tarê e gergelim.</span></li>
+              <li><b>Tataki de salmão</b><span class="p">R$ 49,90</span></li>
+              <li><b>Ceviche na mostarda, 300 g</b><span class="p">R$ 39,90</span></li>
+            </ul>
+          </details>
+          <details><summary>Temakis<small>13 itens</small><svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><p class="nota">Todos com 150 g de recheio.</p>
+            <ul class="itens">
+              <li><b>Salmão grelhado especial</b><span class="p">R$ 34,99</span></li>
+              <li><b>Salmão batido especial, com arroz</b><span class="p">R$ 34,99</span></li>
+              <li><b>Salmão batido, com arroz</b><span class="p">R$ 36,99</span></li>
+              <li><b>Salmão especial, sem arroz</b><span class="p">R$ 38,99</span></li>
+              <li><b>Salmão grelhado, sem arroz</b><span class="p">R$ 39,99</span></li>
+              <li><b>Salmão grelhado com couve</b><span class="p">R$ 39,99</span></li>
+              <li><b>Salmão batido, sem arroz</b><span class="p">R$ 39,99</span></li>
+              <li><b>Empanado, com arroz</b><span class="p">R$ 39,99</span></li>
+              <li><b>Empanado, sem arroz</b><span class="p">R$ 41,99</span></li>
+              <li><b>Salmão em cubos, com arroz</b><span class="p">R$ 46,99</span></li>
+              <li><b>Salmão em cubos especial, com arroz</b><span class="p">R$ 49,99</span></li>
+              <li><b>Salmão em cubos, sem arroz</b><span class="p">R$ 49,99</span></li>
+              <li><b>Salmão em cubos especial, sem arroz</b><span class="p">R$ 52,99</span></li>
+            </ul>
+          </details>
+          <details><summary>Joe, niguiri, uramaki e hossomaki<small>13 itens</small><svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><p class="nota">Joe e niguiri com 6 peças, uramaki com 10 e hossomaki com 8.</p>
+            <ul class="itens">
+              <li><b>Joe de salmão</b><span class="p">R$ 38,99</span></li>
+              <li><b>Joe de camarão rosa</b><span class="p">R$ 42,99</span></li>
+              <li><b>Joe de amêndoas</b><span class="p">R$ 36,99</span></li>
+              <li><b>Niguiri de salmão</b><span class="p">R$ 37,99</span></li>
+              <li><b>Niguiri flambado com alho frito</b><span class="p">R$ 39,99</span></li>
+              <li><b>Niguiri flambado especial</b><span class="p">R$ 39,99</span></li>
+              <li><b>Uramaki de salmão com batido</b><span class="p">R$ 39,99</span></li>
+              <li><b>Uramaki de salmão especial</b><span class="p">R$ 34,99</span></li>
+              <li><b>Tomato roll</b><span class="p">R$ 29,99</span></li>
+              <li><b>Skin roll</b><span class="p">R$ 19,99</span></li>
+              <li><b>Califórnia</b><span class="p">R$ 19,90</span></li>
+              <li><b>Sakemaki</b><span class="p">R$ 27,99</span></li>
+              <li><b>Sakemaki especial</b><span class="p">R$ 29,99</span></li>
+            </ul>
+          </details>
+          <details><summary>Sushis fritos<small>3 itens</small><svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+            <ul class="itens">
+              <li><b>Hot roll de salmão com couve, 10 peças</b><span class="p">R$ 49,99</span></li>
+              <li><b>Hot de salmão, 10 peças</b><span class="p">R$ 44,99</span></li>
+              <li><b>Fry cheese de salmão, 12 peças</b><span class="p">R$ 44,99</span></li>
+            </ul>
+          </details>
+          <details><summary>Teppan yaki<small>7 itens</small><svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+            <ul class="itens">
+              <li><b>Salmão com molho de maracujá, 200 g</b><span class="p">R$ 89,99</span><span class="d">Com legumes, gohan e missô.</span></li>
+              <li><b>Salmão, 200 g</b><span class="p">R$ 79,99</span></li>
+              <li><b>Camarão médio, 15 unidades</b><span class="p">R$ 109,99</span></li>
+              <li><b>Lula, de 300 a 350 g</b><span class="p">R$ 79,99</span></li>
+              <li><b>Filé mignon</b><span class="p">R$ 84,99</span></li>
+              <li><b>Saint peter</b><span class="p">R$ 69,99</span></li>
+              <li><b>Frango</b><span class="p">R$ 59,99</span></li>
+            </ul>
+          </details>
+          <details><summary>Yakissobas<small>3 itens</small><svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><p class="nota">700 g, serve 1 pessoa.</p>
+            <ul class="itens">
+              <li><b>Yakissoba de frango</b><span class="p">R$ 54,99</span></li>
+              <li><b>Yakissoba misto</b><span class="p">R$ 59,99</span></li>
+              <li><b>Yakissoba de filé mignon</b><span class="p">R$ 69,99</span></li>
+            </ul>
+          </details>
+          <details><summary>Entradas e tempurás<small>7 itens</small><svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary>
+            <ul class="itens">
+              <li><b>Sunomono, 150 g</b><span class="p">R$ 24,99</span></li>
+              <li><b>Harumaki de frango com legumes, 5 unidades</b><span class="p">R$ 19,99</span></li>
+              <li><b>Harumaki de provolone com alecrim, 5 unidades</b><span class="p">R$ 34,99</span></li>
+              <li><b>Guioza suíno frito, 6 unidades</b><span class="p">R$ 34,99</span></li>
+              <li><b>Tempurá de camarão médio, 15 unidades</b><span class="p">R$ 99,99</span><span class="d">Serve 2 pessoas.</span></li>
+              <li><b>Tempurá de saint peter, de 300 a 350 g</b><span class="p">R$ 69,99</span></li>
+              <li><b>Tempurá de lula</b><span class="p">R$ 79,99</span></li>
+            </ul>
+          </details>
+          <details><summary>Bebidas e molhos<small>12 itens</small><svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><p class="nota">Venda de bebida alcoólica só para maiores de 18 anos.</p>
+            <ul class="itens">
+              <li><b>Heineken</b><span class="p">R$ 11,99</span></li>
+              <li><b>Stella Artois</b><span class="p">R$ 9,99</span></li>
+              <li><b>Coca-Cola, lata</b><span class="p">R$ 11,99</span></li>
+              <li><b>Coca-Cola Zero, lata</b><span class="p">R$ 11,99</span></li>
+              <li><b>Guaraná, lata</b><span class="p">R$ 11,99</span></li>
+              <li><b>Guaraná Zero, lata</b><span class="p">R$ 9,97</span></li>
+              <li><b>Coca-Cola, 2 litros</b><span class="p">R$ 18,99</span></li>
+              <li><b>Coca-Cola Zero, 2 litros</b><span class="p">R$ 18,99</span></li>
+              <li><b>Shoyu extra</b><span class="p">R$ 3,99</span></li>
+              <li><b>Tarê extra</b><span class="p">R$ 5,00</span></li>
+              <li><b>Wasabi extra</b><span class="p">R$ 5,99</span></li>
+              <li><b>Gengibre extra</b><span class="p">R$ 5,99</span></li>
+            </ul>
+          </details>
+        </div>
+        <div class="acoes">
+          <a class="btn btn-laca" href="https://deliveryapp.neemo.com.br/delivery/3921/menu" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-moto"/></svg>Pedir pelo app</a>
+        </div>
+        <p class="letra">Preços do app conferidos em 10/12/2026 e sujeitos a mudança. O valor final, com a entrega, aparece no app antes de fechar o pedido.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="historia" aria-labelledby="t-historia">
+    <div class="wrap">
+      <div class="cab">
+        <span class="olho">Desde 2012</span>
+        <h2 id="t-historia">14 anos de sushi no Alto da Boa Vista.</h2>
+      </div>
+      <div class="grade">
+        <article class="bloco revela">
+          <span class="ano">2012</span>
+          <h3>Uma casa que não para de criar</h3>
+          <p>O Umai completou 14 anos de história em 26 de novembro de 2026. De lá para cá, manteve o que fez a casa crescer: grande variedade de pratos, novidades constantes no cardápio e atendimento de segunda a sábado, no almoço, no jantar e no delivery.</p>
+        </article>
+        <article class="bloco escuro revela">
+          <span class="olho" style="color:var(--salmao)">Umai Eventos</span>
+          <h3>Sushi do Umai na sua festa</h3>
+          <p>O parceiro Umai Eventos leva o sushi da casa para aniversários, casamentos e feiras. Peça um orçamento pelo WhatsApp (16) 99122-8883.</p>
+          <div class="acoes">
+            <a class="btn btn-salmao" href="https://wa.me/5516991228883?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20do%20Umai%20Eventos." target="_blank" rel="noopener"><svg class="i zap" aria-hidden="true"><use href="#i-zap"/></svg>Pedir orçamento</a>
+            <a class="btn btn-vidro" href="https://www.instagram.com/umaieventos_/" target="_blank" rel="noopener">Ver @umaieventos_</a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -511,14 +779,19 @@ footer .pe{margin-top:32px;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 
           </address>
           <dl class="horas">
             <div><dt>Almoço</dt><dd>Seg a sáb, 11h às 14h</dd></div>
-            <div><dt>Jantar</dt><dd>Seg a sáb, 19h às 23h</dd></div>
+            <div><dt>Jantar</dt><dd>Seg a sáb, 18h às 23h</dd></div>
             <div><dt>Delivery</dt><dd>Seg a sáb, 18h às 22h30</dd></div>
           </dl>
           <ul class="mimos">
             <li><svg class="i" aria-hidden="true"><use href="#i-ok"/></svg><span>Estacionamento grátis no jantar, na Rua Eliseu Guilherme, esquina com a Rua 7 de Setembro.</span></li>
             <li><svg class="i" aria-hidden="true"><use href="#i-ok"/></svg><span>Espaço Kids com monitor, de segunda a sábado, das 19h às 23h.</span></li>
             <li><svg class="i" aria-hidden="true"><use href="#i-ok"/></svg><span>Sem taxa de serviço de 10%.</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-ok"/></svg><span>Aberto nos feriados de segunda a sábado.</span></li>
           </ul>
+          <div class="pagar">
+            <h3>Formas de pagamento</h3>
+            <p>Pix, cartão de débito e de crédito e vale-refeição ou alimentação: VR, Sodexo, Ticket, Ticket Flex, Verocard, Pluxee Refeição e Alelo Refeição.</p>
+          </div>
           <div class="acoes">
             <a class="btn btn-laca" href="https://www.google.com/maps/search/?api=1&query=Umai%20Sushi%20Bar%2C%20Rua%20Marechal%20Deodoro%2C%201440%2C%20Ribeir%C3%A3o%20Preto" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>Abrir no Google Maps</a>
             <a class="btn btn-claro" href="tel:+551636041900"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg>Ligar (16) 3604-1900</a>
@@ -536,11 +809,14 @@ footer .pe{margin-top:32px;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 
       </div>
       <div class="lista">
         <details><summary>Vocês cobram taxa de serviço de 10%?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><p>Não. O Umai não cobra a taxa de 10% do serviço de atendimento.</p></details>
-        <details><summary>Qual rodízio tem frutos do mar?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><p>O Premium e o Low Carb têm polvo, lula e camarão. O Completo não tem frutos do mar. O Low Carb ainda inclui pratos sem arroz.</p></details>
-        <details><summary>Abre no domingo?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><p>Não. O Umai funciona de segunda a sábado: almoço das 11h às 14h, jantar das 19h às 23h e delivery das 18h às 22h30.</p></details>
+        <details><summary>Qual rodízio tem frutos do mar?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><p>O Premium e o Low Carb, com mais de 120 pratos, têm frutos do mar. O Completo, com mais de 100 pratos, não tem. O Low Carb ainda inclui opções sem arroz.</p></details>
+        <details><summary>Abre no domingo?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><p>Não. O Umai funciona de segunda a sábado, inclusive feriados: almoço das 11h às 14h, jantar das 18h às 23h e delivery das 18h às 22h30.</p></details>
         <details><summary>Tem estacionamento?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><p>Sim. No jantar, de segunda a sábado, o estacionamento é grátis na Rua Eliseu Guilherme, esquina com a Rua 7 de Setembro. No almoço o estacionamento também é gratuito.</p></details>
-        <details><summary>Posso levar as crianças?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><p>Pode. O Espaço Kids tem monitor de segunda a sábado, das 19h às 23h, com jogos, brinquedos e games. Criança paga o preço infantil do rodízio.</p></details>
-        <details><summary>Como funciona a promoção do aniversariante?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><p>No jantar, trazendo 5 amigos no mesmo rodízio, o aniversariante não paga e ganha um brownie. No almoço, o aniversariante ganha um brownie.</p></details>
+        <details><summary>Posso levar as crianças?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><p>Pode. O Espaço Kids tem monitor de segunda a sábado, das 19h às 23h, com jogos, brinquedos e games. Criança de 7 a 10 anos paga preço infantil: R$ 34,99 no almoço e de R$ 59,99 a R$ 69,99 no rodízio. Para crianças menores, confirme com a casa pelo WhatsApp.</p></details>
+        <details><summary>Como funciona a promoção do aniversariante?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><p>Trazendo 5 amigos no mesmo rodízio do jantar ou no self-service do almoço, o aniversariante não paga e ainda ganha um brownie.</p></details>
+        <details><summary>Como funciona o preço de casal?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><p>No jantar, o casal paga um valor fechado: Completo a R$ 219,99 de segunda a quinta e R$ 229,99 na sexta e no sábado, Premium a R$ 269,99 e Low Carb a R$ 319,99, de segunda a sábado, inclusive feriados.</p></details>
+        <details><summary>Quais formas de pagamento vocês aceitam?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><p>Pix, cartão de débito e de crédito e vale-refeição ou alimentação: VR, Sodexo, Ticket, Ticket Flex, Verocard, Pluxee Refeição e Alelo Refeição.</p></details>
+        <details><summary>Vocês fazem eventos?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><p>Sim, pelo parceiro Umai Eventos, que atende aniversários, casamentos e feiras. O orçamento é pelo WhatsApp (16) 99122-8883.</p></details>
         <details><summary>Como reservo uma mesa?<svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></summary><p>Pelo WhatsApp (16) 99733-1900 ou pelo telefone (16) 3604-1900. Se preferir, monte a mesa nesta página e a mensagem já vai pronta.</p></details>
       </div>
     </div>
@@ -550,7 +826,7 @@ footer .pe{margin-top:32px;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 
     <div class="uma2" aria-hidden="true">うまい</div>
     <div class="wrap">
       <h2 id="t-final">Umai quer dizer gostoso. Venha conferir.</h2>
-      <p>Jantar de segunda a sábado, a partir das 19h. Peça sua mesa em uma mensagem.</p>
+      <p>Jantar de segunda a sábado, a partir das 18h. Peça sua mesa em uma mensagem.</p>
       <div class="acoes">
         <a class="btn btn-salmao" href="https://wa.me/5516997331900?text=Ol%C3%A1%2C%20Umai!%20Quero%20reservar%20uma%20mesa." target="_blank" rel="noopener"><svg class="i zap" aria-hidden="true"><use href="#i-zap"/></svg>Reservar pelo WhatsApp</a>
         <a class="btn btn-vidro" href="tel:+551636041900"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg>Ligar (16) 3604-1900</a>
@@ -572,6 +848,8 @@ footer .pe{margin-top:32px;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 
           <li><a href="https://wa.me/5516997331900" target="_blank" rel="noopener">WhatsApp (16) 99733-1900</a></li>
           <li><a href="tel:+551636041900">Telefone (16) 3604-1900</a></li>
           <li><a href="https://www.instagram.com/umaisushibar/" target="_blank" rel="noopener">Instagram @umaisushibar</a></li>
+          <li><a href="https://www.facebook.com/umaisushibar.ribeiraopreto" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://wa.me/5516991228883" target="_blank" rel="noopener">Eventos (16) 99122-8883</a></li>
         </ul>
       </div>
       <div>
@@ -618,10 +896,10 @@ footer .pe{margin-top:32px;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 
     const {dia,min}=agoraRP(); const txt=el.querySelector('span');
     const h=m=>Math.floor(m/60)+'h'+(m%60?String(m%60).padStart(2,'0'):'');
     if(dia===0){ txt.textContent='Hoje é domingo: abrimos amanhã, às 11h'; return; }
-    const faixas=[[660,840,'Almoço aberto agora, até 14h'],[1080,1140,'Delivery aberto agora, até 22h30'],[1140,1380,'Jantar aberto agora, até 23h']];
+    const faixas=[[660,840,'Almoço aberto agora, até 14h'],[1080,1350,'Jantar e delivery abertos agora'],[1350,1380,'Jantar aberto agora, até 23h']];
     for(const [a,b,t] of faixas){ if(min>=a&&min<b){ el.classList.add('aberto'); txt.textContent=t; return; } }
-    if(min<660) txt.textContent='Hoje: almoço às 11h e jantar às 19h';
-    else if(min<1080) txt.textContent='Hoje: delivery a partir das 18h e jantar às 19h';
+    if(min<660) txt.textContent='Hoje: almoço às 11h e jantar às 18h';
+    else if(min<1080) txt.textContent='Hoje: jantar e delivery a partir das 18h';
     else txt.textContent=(dia===6?'Fechado agora. Voltamos na segunda, às 11h':'Fechado agora. Amanhã, almoço às 11h');
   })();
 
@@ -639,15 +917,15 @@ footer .pe{margin-top:32px;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 
 
   function calc(){
     const pl=form.querySelector('input[name=plano]:checked');
-    const ad=+pl.dataset.adulto, cr=+pl.dataset.crianca, cs=pl.dataset.casal?+pl.dataset.casal:0;
-    const ds=diaSemana();
-    const chegaCedo=hora.value==='19h'||hora.value==='19h30';
-    const ehCasal=cs&&st.adultos===2&&st.criancas===0&&ds>=1&&ds<=4&&chegaCedo;
-    const soma=ehCasal?cs:st.adultos*ad+st.criancas*cr;
+    const ad=+pl.dataset.adulto, cr=+pl.dataset.crianca;
+    const ds=diaSemana(), fds=ds===5||ds===6;
+    const cs=+((fds&&pl.dataset.casalFds)||pl.dataset.casal||0);
+    const ehCasal=!!cs&&st.adultos===2&&ds!==0;
+    const soma=(ehCasal?cs:st.adultos*ad)+st.criancas*cr;
     const txt=brl(soma);
     if(txt!==ultimo){ valor.textContent=txt; valor.classList.remove('bate'); void valor.offsetWidth; valor.classList.add('bate'); ultimo=txt; }
     total.classList.toggle('tem-casal',!!ehCasal);
-    casal.textContent=ehCasal?'Preço de casal aplicado: seg a qui, chegando até 19h30.':'';
+    casal.textContent=ehCasal?'Preço de casal aplicado: '+brl(cs)+(pl.dataset.casalFds?(fds?' na sexta e no sábado.':' de segunda a quinta.'):' de segunda a sábado.'):'';
     let r=plural(st.adultos,'adulto','adultos'); if(st.criancas) r+=' e '+plural(st.criancas,'criança','crianças');
     resumo.textContent=r+' no '+pl.dataset.nome;
     aviso.classList.toggle('on',ds===0);

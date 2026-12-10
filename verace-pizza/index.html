@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <title>Verace Pizza | Pizzaria em Ribeirão Preto, delivery e salão</title>
-<meta name="description" content="Pizzas da Verace em Ribeirão Preto: massa de receita própria, molho de tomates frescos e 64 sabores de pizza. Peça online ou ligue (16) 3441-1102. Quatro unidades na cidade.">
+<meta name="description" content="Pizzas da Verace em Ribeirão Preto: massa de receita própria, molho de tomates frescos e 67 sabores de pizza, com preços. Peça online ou ligue (16) 3441-1102. Quatro unidades na cidade.">
 <meta name="theme-color" content="#A3231B">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23A3231B'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23F7EFE3' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
@@ -200,6 +200,61 @@ h1 span{display:block;color:var(--ocra)}
 .festa .fotos img:first-child{grid-column:1/-1;aspect-ratio:16/9}
 @media (min-width:900px){.festa .wrap{grid-template-columns:1.05fr 1fr;align-items:center;gap:64px}}
 
+/* Preços no cardápio */
+.preco{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:6px!important;font-size:.9375rem;color:var(--tinta-2);font-variant-numeric:tabular-nums}
+.preco b{color:var(--tinta);font-weight:700}
+
+/* Combos e promoções */
+.combos{background:var(--pomodoro);color:var(--massa);padding-block:clamp(72px,11vw,130px)}
+.combos .wrap{display:grid;gap:34px}
+.combos .olho{color:var(--ocra)}
+.combos h2{margin-top:12px}
+.combos p.texto{margin-top:18px;max-width:46ch;color:#F6E2D2}
+.lista-c{display:grid;gap:12px;margin-top:26px;padding:0;list-style:none}
+.lista-c li{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 16px;background:var(--pomodoro-2);border-radius:20px;padding:16px 18px}
+.lista-c b{font-family:var(--serif);font-weight:400;font-size:1.25rem;color:#fff;line-height:1.25}
+.lista-c span{grid-column:1;font-size:.9375rem;color:#F0D5C6}
+.lista-c .por{grid-column:2;grid-row:1/span 2;text-align:right;font-weight:700;font-size:1.25rem;color:var(--ocra-2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.lista-c .por s{display:block;font-weight:500;font-size:.875rem;color:#E9C2B3}
+.do-dia{margin-top:14px;background:rgba(0,0,0,.18);border-radius:20px;padding:16px 18px}
+.do-dia b{display:block;font-family:var(--serif);font-weight:400;font-size:1.25rem;color:#fff}
+.do-dia ul{list-style:none;padding:0;margin-top:8px;display:grid;gap:4px;font-size:.9375rem;color:#F6E2D2;font-variant-numeric:tabular-nums}
+.letra{margin-top:16px;font-size:.875rem;color:#EBC9B9;max-width:60ch}
+.combos figure img{border-radius:26px;width:100%;aspect-ratio:4/5;object-fit:cover}
+.combos figcaption{margin-top:10px;font-size:.875rem;color:#EBC9B9}
+@media (min-width:900px){.combos .wrap{grid-template-columns:1.1fr .9fr;align-items:center;gap:64px}}
+
+/* Pizza & Pasta */
+.pasta{padding-block:clamp(72px,11vw,130px)}
+.doces+.pasta{padding-top:0}
+.pasta .wrap{display:grid;gap:34px}
+.pasta .olho{color:var(--pomodoro)}
+.pasta h2{margin-top:12px}
+.pasta p.texto{margin-top:18px;max-width:48ch;color:var(--tinta-2)}
+.pasta .fotos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pasta .fotos img{border-radius:20px;width:100%;aspect-ratio:4/5;object-fit:cover}
+.pasta .fotos figcaption{grid-column:1/-1;font-size:.875rem;color:var(--tinta-2)}
+.pasta .acoes .btn-linha{background:var(--massa-2);color:var(--tinta);box-shadow:none}
+.pasta .acoes .btn-linha:hover{background:var(--massa-3)}
+@media (min-width:900px){.pasta .wrap{grid-template-columns:1fr 1fr;align-items:center;gap:64px}}
+
+/* Horário nas unidades */
+.u .hora{font-size:.9375rem;color:var(--tinta);font-variant-numeric:tabular-nums}
+.u .hora b{display:block;font-size:.8125rem;letter-spacing:.06em;text-transform:uppercase;color:var(--tinta-2)}
+
+/* Perguntas */
+.faq{background:var(--massa);padding-block:clamp(72px,11vw,130px)}
+.faq .cab .olho{color:var(--pomodoro)}
+.faq .cab p{color:var(--tinta-2)}
+.faq details{border-radius:20px;background:#FCF8F1;margin-top:12px;box-shadow:0 14px 30px -26px rgba(35,26,22,.6)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:14px 22px;cursor:pointer;list-style:none;font-family:var(--serif);font-size:1.2rem;line-height:1.3}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:11px;height:11px;border-right:2.5px solid var(--tinta-2);border-bottom:2.5px solid var(--tinta-2);transform:rotate(45deg) translateY(-3px);transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:rotate(225deg) translate(-2px,-2px)}
+.faq details p{padding:0 22px 18px;color:var(--tinta-2);max-width:68ch}
+.faq details a{display:inline-block;padding-block:11px;color:var(--pomodoro-2);font-weight:700;text-underline-offset:3px}
+@media (min-width:900px){.faq .perguntas{columns:2;column-gap:16px}.faq details{break-inside:avoid;margin-top:0;margin-bottom:12px}}
+
 /* Rodapé */
 footer{background:var(--forno);color:#B9A897;font-size:.9375rem;border-top:1px solid var(--forno-3)}
 footer .wrap{display:grid;gap:18px;padding-block:34px calc(30px + env(safe-area-inset-bottom))}
@@ -253,6 +308,7 @@ body.pausa *,body.pausa *::before,body.pausa *::after{animation-play-state:pause
     <a class="marca" href="#main" aria-label="Verace Pizza, início">Verace <small>Pizza</small></a>
     <nav aria-label="Seções">
       <a href="#cardapio">Cardápio</a>
+      <a href="#combos">Combos</a>
       <a href="#unidades">Unidades</a>
       <a href="#festa">Festas e eventos</a>
     </nav>
@@ -262,7 +318,7 @@ body.pausa *,body.pausa *::before,body.pausa *::after{animation-play-state:pause
     <div>
       <p class="olho">Pizzaria em Ribeirão Preto desde 2012</p>
       <h1>Verdadeiramente <span>gostosa.</span></h1>
-      <p class="chamada">Massa de receita própria, molho de tomates frescos e 64 sabores de pizza no cardápio. Peça para chegar em casa ou venha a uma das quatro casas.</p>
+      <p class="chamada">Massa de receita própria, molho de tomates frescos e 67 sabores de pizza no cardápio. Peça para chegar em casa ou venha a uma das quatro casas.</p>
       <div class="acoes">
         <a class="btn btn-ocra" href="https://www.xmenu.com.br/pedidos/index.html?loja=1102&amp;inicio=1&amp;camp=SITE" target="_blank" rel="noopener" data-ev="pedido"><svg class="i" aria-hidden="true"><use href="#i-pedido"/></svg>Fazer pedido online</a>
         <a class="btn btn-linha" href="#cardapio">Ver o cardápio</a>
@@ -296,9 +352,41 @@ body.pausa *,body.pausa *::before,body.pausa *::after{animation-play-state:pause
         <article class="sabor revela"><img src="img/emiliana-400.webp" width="400" height="400" loading="lazy" alt="Pizza Emiliana vista de cima"><h3>Emiliana</h3><p>Mozzarella, gorgonzola, presunto e geleia de pimenta.</p></article>
         <article class="sabor revela"><img src="img/grana-padano-400.webp" width="400" height="400" loading="lazy" alt="Pizza Grana Padano vista de cima"><h3>Grana Padano</h3><p>Camada de grana padano finalizada com azeite trufado.</p></article>
         <article class="sabor revela"><img src="img/reali-400.webp" width="400" height="400" loading="lazy" alt="Pizza Reali vista de cima"><h3>Reali</h3><p>Disco recheado com cream cheese, azeite trufado, alecrim e sal marinho.</p></article>
-        <article class="sabor sabor-todos revela"><h3>Ver todos</h3><p>As 80 opções do cardápio: pizzas salgadas e doces, calzones, crostinis e sobremesas.</p><a class="btn btn-ocra" href="#cardapio" style="margin-top:auto">Abrir o cardápio</a></article>
+        <article class="sabor sabor-todos revela"><h3>Ver todos</h3><p>As 88 opções do cardápio: pizzas salgadas, veganas e doces, entradas, calzones, crostinis e sobremesas.</p><a class="btn btn-ocra" href="#cardapio" style="margin-top:auto">Abrir o cardápio</a></article>
       </div>
       <p class="foto-real">Fotos de pizzas da própria Verace.</p>
+    </div>
+  </section>
+
+  <section class="combos" id="combos" aria-labelledby="t-combos">
+    <div class="wrap">
+      <div class="revela">
+        <p class="olho">Pedido online</p>
+        <h2 id="t-combos">Combos que valem o pedido.</h2>
+        <p class="texto">No pedido online da Verace tem combo de pizza com crostini e bebida, desconto para quem pede pelo site e uma lista de pizzas grandes em promoção no dia.</p>
+        <ul class="lista-c">
+          <li><b>Combo Family</b><span>Pizza, crostini e Coca-Cola de 2 litros.</span><p class="por"><s>R$ 143,90</s>R$ 115,90</p></li>
+          <li><b>Pizza, crostini e 2 Stella</b><span>Pizza, crostini e duas Stella Artois long neck.</span><p class="por"><s>R$ 155,90</s>R$ 129,50</p></li>
+          <li><b>Sai Fora, Larica</b><span>Pizza broto, crostini e refrigerante em lata.</span><p class="por"><s>R$ 103,70</s>R$ 85,90</p></li>
+        </ul>
+        <div class="do-dia">
+          <b>Promoções do dia em 10/12</b>
+          <ul>
+            <li>Alho-Poró grande por R$ 59,90</li>
+            <li>Calabresa, Presunto ou A Italiana por R$ 69,90</li>
+            <li>Margherita ou Lombinho com Catupiry por R$ 75,90</li>
+            <li>Portuguesa ou 4 Queijos por R$ 79,90</li>
+          </ul>
+        </div>
+        <div class="acoes">
+          <a class="btn btn-ocra" href="https://www.xmenu.com.br/pedidos/index.html?loja=1102&amp;inicio=1&amp;camp=SITE" target="_blank" rel="noopener" data-ev="pedido"><svg class="i" aria-hidden="true"><use href="#i-pedido"/></svg>Ver combos e promoções</a>
+        </div>
+        <p class="letra">Valores do pedido online da Unidade I em 10/12/2026. As promoções mudam de um dia para o outro e podem variar por unidade. Combos valem para os sabores participantes e enquanto durarem os estoques. O Sai Fora, Larica não é cumulativo e não vale em feriados e vésperas.</p>
+      </div>
+      <figure class="revela">
+        <img src="img/mesa-pizzas-640.webp" srcset="img/mesa-pizzas-640.webp 640w, img/mesa-pizzas-720.webp 720w" sizes="(min-width:900px) 40vw, 92vw" width="720" height="950" loading="lazy" alt="Duas pizzas da Verace sobre a mesa: uma salgada com pimenta e uma doce de brigadeiro belga">
+        <figcaption>Foto do Instagram da Verace. Na frente, a pizza de Brigadeiro Belga com Brownie, feita com a Çikolata.</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -307,12 +395,13 @@ body.pausa *,body.pausa *::before,body.pausa *::after{animation-play-state:pause
       <div class="cab">
         <p class="olho">Cardápio</p>
         <h2 id="t-cardapio">O que vai na sua hoje?</h2>
-        <p>Digite um ingrediente e o cardápio mostra só os sabores com esse ingrediente. Preços e disponibilidade de cada unidade aparecem no pedido online.</p>
+        <p>Digite um ingrediente e o cardápio mostra só os sabores com esse ingrediente. Preços da Unidade I no pedido online em 10/12/2026; podem mudar e variar por unidade.</p>
       </div>
       <div class="busca">
         <label class="sr" for="q">Buscar sabor ou ingrediente</label>
         <div class="campo-busca"><svg class="i" aria-hidden="true"><use href="#i-busca"/></svg><input id="q" type="search" placeholder="Ex.: gorgonzola, brie, bacon" autocomplete="off" enterkeyhint="search"></div>
         <div class="chips" role="group" aria-label="Ingredientes mais buscados">
+          <button type="button" data-q="vegana" aria-pressed="false">Vegana</button>
           <button type="button" data-q="gorgonzola" aria-pressed="false">Gorgonzola</button>
           <button type="button" data-q="catupiry" aria-pressed="false">Catupiry</button>
           <button type="button" data-q="brie" aria-pressed="false">Brie</button>
@@ -325,118 +414,138 @@ body.pausa *,body.pausa *::before,body.pausa *::after{animation-play-state:pause
         <p class="resultado" id="resultado" aria-live="polite"></p>
       </div>
 <details class="grupo" id="g-especiais">
-<summary><span class="g-t">Especiais da casa</span><span class="g-n">15</span></summary>
+<summary><span class="g-t">Especiais da casa</span><span class="g-n">13</span></summary>
 <p class="g-sub">Combinações criadas na Verace.</p>
 <ul class="sabores">
-<li data-busca="omega camada generosa de cream cheese, salmao defumado, alho-poro salteado na manteiga e um toque de limao-siciliano."><h4>Ômega</h4><p>Camada generosa de cream cheese, salmão defumado, alho-poró salteado na manteiga e um toque de limão-siciliano.</p></li>
-<li data-busca="sensazione molho de tomates frescos, mozzarella, gorgonzola, pepperoni, tomate-cereja marinado na salvia, manjericao, azeitonas verdes recheadas e gotas de cream cheese."><h4>Sensazione</h4><p>Molho de tomates frescos, mozzarella, gorgonzola, pepperoni, tomate-cereja marinado na sálvia, manjericão, azeitonas verdes recheadas e gotas de cream cheese.</p></li>
-<li data-busca="a italiana molho de tomates frescos, oregano, leve camada de mozzarella especial, fatias de mortadela italiana marba, tomate-cereja, manjericao e molho pesto."><h4>A Italiana</h4><p>Molho de tomates frescos, orégano, leve camada de mozzarella especial, fatias de mortadela italiana Marba, tomate-cereja, manjericão e molho pesto.</p></li>
-<li data-busca="emiliana molho de tomates frescos, mozzarella, gorgonzola, presunto e geleia de pimenta."><h4>Emiliana</h4><p>Molho de tomates frescos, mozzarella, gorgonzola, presunto e geleia de pimenta.</p></li>
-<li data-busca="viena delicada camada de queijo brie, rodelas de palmito, alface americana picada, gotas de mostarda dijon, mel, balsamico e tomate-cereja."><h4>Viena</h4><p>Delicada camada de queijo brie, rodelas de palmito, alface americana picada, gotas de mostarda dijon, mel, balsâmico e tomate-cereja.</p></li>
-<li data-busca="grana padano molho de tomates frescos, camada de grana padano, finalizada com azeite trufado."><h4>Grana Padano</h4><p>Molho de tomates frescos, camada de grana padano, finalizada com azeite trufado.</p></li>
-<li data-busca="reali alecrim disco de pizza recheado com cream cheese, azeite trufado, alecrim e sal marinho."><h4>Reali Alecrim</h4><p>Disco de pizza recheado com cream cheese, azeite trufado, alecrim e sal marinho.</p></li>
-<li data-busca="reali papoula disco de pizza recheado com cream cheese, azeite trufado, sementes de papoula e sal marinho."><h4>Reali Papoula</h4><p>Disco de pizza recheado com cream cheese, azeite trufado, sementes de papoula e sal marinho.</p></li>
-<li data-busca="perla camada de cream cheese, molho de tomates frescos, manjericao, pepperoni, tomates em rodelas e azeitonas pretas."><h4>Perla</h4><p>Camada de cream cheese, molho de tomates frescos, manjericão, pepperoni, tomates em rodelas e azeitonas pretas.</p></li>
-<li data-busca="divina molho de tomates frescos, oregano, mozzarella, fatias de presunto alemao defumado, champignon e molho a base de mostarda."><h4>Divina</h4><p>Molho de tomates frescos, orégano, mozzarella, fatias de presunto alemão defumado, champignon e molho à base de mostarda.</p></li>
-<li data-busca="melanzana molho de tomates frescos, mozzarella, berinjela fatiada, queijo brie e um toque de parmesao."><h4>Melanzana</h4><p>Molho de tomates frescos, mozzarella, berinjela fatiada, queijo brie e um toque de parmesão.</p></li>
-<li data-busca="brie com amendoas molho de tomates frescos, mozzarella, queijo brie, leve camada de amendoas laminadas e um fio de mel."><h4>Brie com Amêndoas</h4><p>Molho de tomates frescos, mozzarella, queijo brie, leve camada de amêndoas laminadas e um fio de mel.</p></li>
-<li data-busca="piacentina molho de tomates frescos, mozzarella scala, escarola salpicada com parmesao e cubos de pancetta polegatto regados ao limao-siciliano."><h4>Piacentina</h4><p>Molho de tomates frescos, mozzarella Scala, escarola salpicada com parmesão e cubos de pancetta Polegatto regados ao limão-siciliano.</p></li>
-<li data-busca="imperial molho de tomates frescos, camada fina de mozzarella, fatias de presunto alemao defumado, queijo brie e um toque de limao-siciliano."><h4>Imperial</h4><p>Molho de tomates frescos, camada fina de mozzarella, fatias de presunto alemão defumado, queijo brie e um toque de limão-siciliano.</p></li>
-<li data-busca="ravenna molho de tomates frescos, fina camada de mozzarella scala, fatias de pera caramelizadas na manteiga, parmesao e um toque de gorgonzola, finalizada com mel."><h4>Ravenna</h4><p>Molho de tomates frescos, fina camada de mozzarella Scala, fatias de pera caramelizadas na manteiga, parmesão e um toque de gorgonzola, finalizada com mel.</p></li>
+<li data-busca="omega camada generosa de cream cheese, salmao defumado, alho-poro salteado na manteiga e um toque de limao-siciliano."><h4>Ômega</h4><p>Camada generosa de cream cheese, salmão defumado, alho-poró salteado na manteiga e um toque de limão-siciliano.</p><p class="preco"><span>Grande <b>R$ 112,90</b></span><span>Broto <b>R$ 63,90</b></span></p></li>
+<li data-busca="sensazione molho de tomates frescos, mozzarella, gorgonzola, pepperoni, tomate-cereja marinado na salvia, manjericao, azeitonas verdes recheadas e gotas de cream cheese."><h4>Sensazione</h4><p>Molho de tomates frescos, mozzarella, gorgonzola, pepperoni, tomate-cereja marinado na sálvia, manjericão, azeitonas verdes recheadas e gotas de cream cheese.</p><p class="preco"><span>Grande <b>R$ 106,90</b></span><span>Broto <b>R$ 55,90</b></span></p></li>
+<li data-busca="a italiana molho de tomates frescos, oregano, leve camada de mozzarella especial, fatias de mortadela italiana marba, tomate-cereja, manjericao e molho pesto."><h4>A Italiana</h4><p>Molho de tomates frescos, orégano, leve camada de mozzarella especial, fatias de mortadela italiana Marba, tomate-cereja, manjericão e molho pesto.</p><p class="preco"><span>Grande <b>R$ 96,90</b></span><span>Broto <b>R$ 51,90</b></span></p></li>
+<li data-busca="emiliana molho de tomates frescos, mozzarella, gorgonzola, presunto e geleia de pimenta."><h4>Emiliana</h4><p>Molho de tomates frescos, mozzarella, gorgonzola, presunto e geleia de pimenta.</p><p class="preco"><span>Grande <b>R$ 104,90</b></span><span>Broto <b>R$ 55,90</b></span></p></li>
+<li data-busca="viena delicada camada de queijo brie, rodelas de palmito, alface americana picada, gotas de mostarda dijon, mel, balsamico e tomate-cereja."><h4>Viena</h4><p>Delicada camada de queijo brie, rodelas de palmito, alface americana picada, gotas de mostarda dijon, mel, balsâmico e tomate-cereja.</p><p class="preco"><span>Grande <b>R$ 106,90</b></span><span>Broto <b>R$ 57,90</b></span></p></li>
+<li data-busca="grana padano molho de tomates frescos, camada de grana padano, finalizada com azeite trufado."><h4>Grana Padano</h4><p>Molho de tomates frescos, camada de grana padano, finalizada com azeite trufado.</p><p class="preco"><span>Grande <b>R$ 112,90</b></span><span>Broto <b>R$ 57,90</b></span></p></li>
+<li data-busca="perla camada de cream cheese, molho de tomates frescos, manjericao, pepperoni, tomates em rodelas e azeitonas pretas."><h4>Perla</h4><p>Camada de cream cheese, molho de tomates frescos, manjericão, pepperoni, tomates em rodelas e azeitonas pretas.</p><p class="preco"><span>Grande <b>R$ 104,90</b></span><span>Broto <b>R$ 53,90</b></span></p></li>
+<li data-busca="divina molho de tomates frescos, oregano, mozzarella, fatias de presunto alemao defumado, champignon e molho a base de mostarda."><h4>Divina</h4><p>Molho de tomates frescos, orégano, mozzarella, fatias de presunto alemão defumado, champignon e molho à base de mostarda.</p><p class="preco"><span>Grande <b>R$ 114,90</b></span><span>Broto <b>R$ 57,90</b></span></p></li>
+<li data-busca="melanzana molho de tomates frescos, mozzarella, berinjela fatiada, queijo brie e um toque de parmesao."><h4>Melanzana</h4><p>Molho de tomates frescos, mozzarella, berinjela fatiada, queijo brie e um toque de parmesão.</p><p class="preco"><span>Grande <b>R$ 100,90</b></span><span>Broto <b>R$ 53,90</b></span></p></li>
+<li data-busca="brie com amendoas molho de tomates frescos, mozzarella, queijo brie, leve camada de amendoas laminadas e um fio de mel."><h4>Brie com Amêndoas</h4><p>Molho de tomates frescos, mozzarella, queijo brie, leve camada de amêndoas laminadas e um fio de mel.</p><p class="preco"><span>Grande <b>R$ 106,90</b></span><span>Broto <b>R$ 57,90</b></span></p></li>
+<li data-busca="piacentina molho de tomates frescos, mozzarella scala, escarola salpicada com parmesao e cubos de pancetta polegatto regados ao limao-siciliano."><h4>Piacentina</h4><p>Molho de tomates frescos, mozzarella Scala, escarola salpicada com parmesão e cubos de pancetta Polegatto regados ao limão-siciliano.</p><p class="preco"><span>Grande <b>R$ 106,90</b></span><span>Broto <b>R$ 55,90</b></span></p></li>
+<li data-busca="imperial molho de tomates frescos, camada fina de mozzarella, fatias de presunto alemao defumado, queijo brie e um toque de limao-siciliano."><h4>Imperial</h4><p>Molho de tomates frescos, camada fina de mozzarella, fatias de presunto alemão defumado, queijo brie e um toque de limão-siciliano.</p><p class="preco"><span>Grande <b>R$ 117,90</b></span><span>Broto <b>R$ 59,90</b></span></p></li>
+<li data-busca="ravenna molho de tomates frescos, fina camada de mozzarella scala, fatias de pera caramelizadas na manteiga, parmesao e um toque de gorgonzola, finalizada com mel."><h4>Ravenna</h4><p>Molho de tomates frescos, fina camada de mozzarella Scala, fatias de pera caramelizadas na manteiga, parmesão e um toque de gorgonzola, finalizada com mel.</p><p class="preco"><span>Grande <b>R$ 104,90</b></span><span>Broto <b>R$ 57,90</b></span></p></li>
 </ul>
 </details>
 <details class="grupo" id="g-salgadas">
 <summary><span class="g-t">Pizzas salgadas</span><span class="g-n">42</span></summary>
 <p class="g-sub">Do clássico ao da casa, sempre com molho de tomates frescos.</p>
 <ul class="sabores">
-<li data-busca="mozzarella molho de tomates frescos, oregano e mozzarella."><h4>Mozzarella</h4><p>Molho de tomates frescos, orégano e mozzarella.</p></li>
-<li data-busca="margherita molho de tomates frescos, manjericao, parmesao, mozzarella e rodelas de tomate."><h4>Margherita</h4><p>Molho de tomates frescos, manjericão, parmesão, mozzarella e rodelas de tomate.</p></li>
-<li data-busca="4 queijos molho de tomates frescos, oregano, mozzarella, catupiry, gorgonzola e parmesao scala."><h4>4 Queijos</h4><p>Molho de tomates frescos, orégano, mozzarella, catupiry, gorgonzola e parmesão Scala.</p></li>
-<li data-busca="alho molho de tomates frescos, alho, oregano, mozzarella e parmesao."><h4>Alho</h4><p>Molho de tomates frescos, alho, orégano, mozzarella e parmesão.</p></li>
-<li data-busca="alho-poro camada generosa de cream cheese e alho-poro puxado na manteiga com um toque de vinho branco."><h4>Alho-Poró</h4><p>Camada generosa de cream cheese e alho-poró puxado na manteiga com um toque de vinho branco.</p></li>
-<li data-busca="anchovas com tomate seco oregano, files de anchovas importadas, tomate seco, mozzarella e parmesao."><h4>Anchovas com Tomate Seco</h4><p>Orégano, filés de anchovas importadas, tomate seco, mozzarella e parmesão.</p></li>
-<li data-busca="atum especial pasta de azeitonas pretas com alcaparras, lascas de atum, cebola, tomate em rodelas e mozzarella scala."><h4>Atum Especial</h4><p>Pasta de azeitonas pretas com alcaparras, lascas de atum, cebola, tomate em rodelas e mozzarella Scala.</p></li>
-<li data-busca="bacalhau molho de tomates frescos, oregano, bacalhau desfiado e marinado em azeite, mix de pimentoes, cebola, azeitonas pretas e mozzarella."><h4>Bacalhau</h4><p>Molho de tomates frescos, orégano, bacalhau desfiado e marinado em azeite, mix de pimentões, cebola, azeitonas pretas e mozzarella.</p></li>
-<li data-busca="baiana molho de tomates frescos, calabresa defumada, cebola, tomate em rodelas, mix de pimentoes, ovo, pimenta dedo-de-moca e mozzarella scala."><h4>Baiana</h4><p>Molho de tomates frescos, calabresa defumada, cebola, tomate em rodelas, mix de pimentões, ovo, pimenta dedo-de-moça e mozzarella Scala.</p></li>
-<li data-busca="bella molho de tomates frescos, oregano, catupiry, brocolis, palmito, tomate seco artesanal e mozzarella scala."><h4>Bella</h4><p>Molho de tomates frescos, orégano, catupiry, brócolis, palmito, tomate seco artesanal e mozzarella Scala.</p></li>
-<li data-busca="berinjela molho de tomates frescos, oregano, berinjela em cubos, pimentao em tres cores, uva-passa branca e preta, mozzarella e castanha de caju."><h4>Berinjela</h4><p>Molho de tomates frescos, orégano, berinjela em cubos, pimentão em três cores, uva-passa branca e preta, mozzarella e castanha de caju.</p></li>
-<li data-busca="brocolis com bacon molho de tomates frescos, oregano, brocolis, bacon em cubos, requeijao e mozzarella."><h4>Brócolis com Bacon</h4><p>Molho de tomates frescos, orégano, brócolis, bacon em cubos, requeijão e mozzarella.</p></li>
-<li data-busca="bufala com anchovas molho de tomates frescos, oregano, manjericao, mozzarella de bufala, files de anchovas importadas e rodelas de tomate."><h4>Búfala com Anchovas</h4><p>Molho de tomates frescos, orégano, manjericão, mozzarella de búfala, filés de anchovas importadas e rodelas de tomate.</p></li>
-<li data-busca="calabresa molho de tomates frescos, oregano, mozzarella, calabresa defumada e parmesao."><h4>Calabresa</h4><p>Molho de tomates frescos, orégano, mozzarella, calabresa defumada e parmesão.</p></li>
-<li data-busca="calabresa com catupiry molho de tomates frescos, oregano, requeijao, mozzarella, calabresa defumada e parmesao."><h4>Calabresa com Catupiry</h4><p>Molho de tomates frescos, orégano, requeijão, mozzarella, calabresa defumada e parmesão.</p></li>
-<li data-busca="california presunto, mozzarella, pessego, figo e abacaxi em compota, cobertos por requeijao cremoso."><h4>Califórnia</h4><p>Presunto, mozzarella, pêssego, figo e abacaxi em compota, cobertos por requeijão cremoso.</p></li>
-<li data-busca="carne seca molho de tomates frescos, oregano, catupiry, carne-seca e mozzarella."><h4>Carne Seca</h4><p>Molho de tomates frescos, orégano, catupiry, carne-seca e mozzarella.</p></li>
-<li data-busca="catupiry molho de tomates frescos, oregano, mozzarella e generosa camada de catupiry."><h4>Catupiry</h4><p>Molho de tomates frescos, orégano, mozzarella e generosa camada de catupiry.</p></li>
-<li data-busca="crema di palma base de creme de palmito, frango desfiado, mozzarella e oregano."><h4>Crema di Palma</h4><p>Base de creme de palmito, frango desfiado, mozzarella e orégano.</p></li>
-<li data-busca="escarola molho de tomates frescos, oregano, mozzarella e escarola puxada no azeite."><h4>Escarola</h4><p>Molho de tomates frescos, orégano, mozzarella e escarola puxada no azeite.</p></li>
-<li data-busca="escarola com aliche molho de tomates frescos, oregano, files de anchovas importadas, mozzarella e escarola."><h4>Escarola com Aliche</h4><p>Molho de tomates frescos, orégano, filés de anchovas importadas, mozzarella e escarola.</p></li>
-<li data-busca="file mignon molho de tomates frescos, oregano, file-mignon em cubos e catupiry."><h4>Filé Mignon</h4><p>Molho de tomates frescos, orégano, filé-mignon em cubos e catupiry.</p></li>
-<li data-busca="frango com catupiry molho de tomates frescos, mozzarella, frango desfiado e camada de catupiry."><h4>Frango com Catupiry</h4><p>Molho de tomates frescos, mozzarella, frango desfiado e camada de catupiry.</p></li>
-<li data-busca="jessica molho de tomates frescos, oregano, catupiry, shimeji, brocolis e bacon, coberta com mozzarella scala."><h4>Jéssica</h4><p>Molho de tomates frescos, orégano, catupiry, shimeji, brócolis e bacon, coberta com mozzarella Scala.</p></li>
-<li data-busca="lenheira molho de tomates frescos, oregano, lascas de atum, ervilha fresca, palmito, ovo, cebola e mozzarella."><h4>Lenheira</h4><p>Molho de tomates frescos, orégano, lascas de atum, ervilha fresca, palmito, ovo, cebola e mozzarella.</p></li>
-<li data-busca="lombinho canadense com catupiry molho de tomates frescos, oregano, mozzarella, lombinho canadense e catupiry."><h4>Lombinho Canadense com Catupiry</h4><p>Molho de tomates frescos, orégano, mozzarella, lombinho canadense e catupiry.</p></li>
-<li data-busca="milho verde molho de tomates frescos, oregano, milho-verde, catupiry e bacon em cubinhos."><h4>Milho Verde</h4><p>Molho de tomates frescos, orégano, milho-verde, catupiry e bacon em cubinhos.</p></li>
-<li data-busca="olivia molho de tomates frescos, oregano, mozzarella de bufala, fatias de peito de peru e tomate-cereja, salpicada de alho-poro."><h4>Olivia</h4><p>Molho de tomates frescos, orégano, mozzarella de búfala, fatias de peito de peru e tomate-cereja, salpicada de alho-poró.</p></li>
-<li data-busca="palmito molho de tomates frescos, oregano, mozzarella, requeijao cremoso e rodelas de palmito."><h4>Palmito</h4><p>Molho de tomates frescos, orégano, mozzarella, requeijão cremoso e rodelas de palmito.</p></li>
-<li data-busca="pepperoni molho de tomates frescos, oregano, pepperoni e mozzarella."><h4>Pepperoni</h4><p>Molho de tomates frescos, orégano, pepperoni e mozzarella.</p></li>
-<li data-busca="pimenta dedo-de-moca molho de tomates frescos, oregano, mozzarella e fatias de pimenta dedo-de-moca."><h4>Pimenta Dedo-de-Moça</h4><p>Molho de tomates frescos, orégano, mozzarella e fatias de pimenta dedo-de-moça.</p></li>
-<li data-busca="portuguesa molho de tomates frescos, oregano, presunto, ovo, palmito, ervilha fresca, tomate em rodelas, cebola temperada, azeitonas pretas e mozzarella."><h4>Portuguesa</h4><p>Molho de tomates frescos, orégano, presunto, ovo, palmito, ervilha fresca, tomate em rodelas, cebola temperada, azeitonas pretas e mozzarella.</p></li>
-<li data-busca="presunto molho de tomates frescos, oregano, mozzarella, presunto magro e azeitonas verdes recheadas com pimentao."><h4>Presunto</h4><p>Molho de tomates frescos, orégano, mozzarella, presunto magro e azeitonas verdes recheadas com pimentão.</p></li>
-<li data-busca="presunto parma molho de tomates frescos, oregano, tomate em rodelas, mozzarella scala, fatias de presunto parma e rucula."><h4>Presunto Parma</h4><p>Molho de tomates frescos, orégano, tomate em rodelas, mozzarella Scala, fatias de presunto Parma e rúcula.</p></li>
-<li data-busca="rucula molho de tomates frescos, oregano, mozzarella, tomate seco, queijo cottage e rucula com molho de mostarda dijon, aceto balsamico e mel."><h4>Rúcula</h4><p>Molho de tomates frescos, orégano, mozzarella, tomate seco, queijo cottage e rúcula com molho de mostarda dijon, aceto balsâmico e mel.</p></li>
-<li data-busca="senhor filetto molho de tomates frescos, oregano, mozzarella, catupiry, lombinho canadense e cubos de abacaxi."><h4>Senhor Filetto</h4><p>Molho de tomates frescos, orégano, mozzarella, catupiry, lombinho canadense e cubos de abacaxi.</p></li>
-<li data-busca="siciliana molho de tomates frescos, manjericao, mozzarella scala, champignon fatiado, bacon em cubos e alho frito crocante."><h4>Siciliana</h4><p>Molho de tomates frescos, manjericão, mozzarella Scala, champignon fatiado, bacon em cubos e alho frito crocante.</p></li>
-<li data-busca="shimeji molho de tomates frescos, oregano, shimeji puxado na manteiga e mozzarella."><h4>Shimeji</h4><p>Molho de tomates frescos, orégano, shimeji puxado na manteiga e mozzarella.</p></li>
-<li data-busca="speciale molho de tomates frescos, oregano, mozzarella, lombinho canadense, milho-verde, bacon em cubos e requeijao."><h4>Speciale</h4><p>Molho de tomates frescos, orégano, mozzarella, lombinho canadense, milho-verde, bacon em cubos e requeijão.</p></li>
-<li data-busca="strogonoff molho de tomates frescos, oregano, fios de catupiry e cubos de file-mignon com champignon ao molho rose."><h4>Strogonoff</h4><p>Molho de tomates frescos, orégano, fios de catupiry e cubos de filé-mignon com champignon ao molho rosé.</p></li>
-<li data-busca="tonno formaggio molho de tomates frescos, oregano, atum em lascas, cebola, mozzarella, catupiry e gorgonzola."><h4>Tonno Formaggio</h4><p>Molho de tomates frescos, orégano, atum em lascas, cebola, mozzarella, catupiry e gorgonzola.</p></li>
-<li data-busca="zuchini molho de tomates frescos, oregano, mozzarella, rodelas de abobrinha italiana temperada e um toque de parmesao."><h4>Zuchini</h4><p>Molho de tomates frescos, orégano, mozzarella, rodelas de abobrinha italiana temperada e um toque de parmesão.</p></li>
+<li data-busca="mozzarella molho de tomates frescos, oregano e mozzarella."><h4>Mozzarella</h4><p>Molho de tomates frescos, orégano e mozzarella.</p><p class="preco"><span>Grande <b>R$ 92,90</b></span><span>Broto <b>R$ 47,90</b></span></p></li>
+<li data-busca="margherita molho de tomates frescos, manjericao, parmesao, mozzarella e rodelas de tomate."><h4>Margherita</h4><p>Molho de tomates frescos, manjericão, parmesão, mozzarella e rodelas de tomate.</p><p class="preco"><span>Grande <b>R$ 92,90</b></span><span>Broto <b>R$ 47,90</b></span></p></li>
+<li data-busca="4 queijos molho de tomates frescos, oregano, mozzarella, catupiry, gorgonzola e parmesao scala."><h4>4 Queijos</h4><p>Molho de tomates frescos, orégano, mozzarella, catupiry, gorgonzola e parmesão Scala.</p><p class="preco"><span>Grande <b>R$ 104,90</b></span><span>Broto <b>R$ 53,90</b></span></p></li>
+<li data-busca="alho frito molho de tomates frescos, oregano, alho frito crocante, mozzarella e parmesao levemente gratinado."><h4>Alho Frito</h4><p>Molho de tomates frescos, orégano, alho frito crocante, mozzarella e parmesão levemente gratinado.</p><p class="preco"><span>Grande <b>R$ 82,90</b></span><span>Broto <b>R$ 45,90</b></span></p></li>
+<li data-busca="alho-poro camada generosa de cream cheese e alho-poro puxado na manteiga com um toque de vinho branco."><h4>Alho-Poró</h4><p>Camada generosa de cream cheese e alho-poró puxado na manteiga com um toque de vinho branco.</p><p class="preco"><span>Grande <b>R$ 98,90</b></span><span>Broto <b>R$ 51,90</b></span></p></li>
+<li data-busca="anchovas com tomate seco oregano, files de anchovas importadas, tomate seco, mozzarella e parmesao."><h4>Anchovas com Tomate Seco</h4><p>Orégano, filés de anchovas importadas, tomate seco, mozzarella e parmesão.</p><p class="preco"><span>Grande <b>R$ 101,90</b></span><span>Broto <b>R$ 51,90</b></span></p></li>
+<li data-busca="atum especial pasta de azeitonas pretas com alcaparras, lascas de atum, cebola, tomate em rodelas e mozzarella scala."><h4>Atum Especial</h4><p>Pasta de azeitonas pretas com alcaparras, lascas de atum, cebola, tomate em rodelas e mozzarella Scala.</p><p class="preco"><span>Grande <b>R$ 102,90</b></span><span>Broto <b>R$ 53,90</b></span></p></li>
+<li data-busca="bacalhau molho de tomates frescos, oregano, bacalhau desfiado e marinado em azeite, mix de pimentoes, cebola, azeitonas pretas e mozzarella."><h4>Bacalhau</h4><p>Molho de tomates frescos, orégano, bacalhau desfiado e marinado em azeite, mix de pimentões, cebola, azeitonas pretas e mozzarella.</p><p class="preco"><span>Grande <b>R$ 106,90</b></span><span>Broto <b>R$ 55,90</b></span></p></li>
+<li data-busca="baiana molho de tomates frescos, calabresa defumada, cebola, tomate em rodelas, mix de pimentoes, ovo, pimenta dedo-de-moca e mozzarella scala."><h4>Baiana</h4><p>Molho de tomates frescos, calabresa defumada, cebola, tomate em rodelas, mix de pimentões, ovo, pimenta dedo-de-moça e mozzarella Scala.</p><p class="preco"><span>Grande <b>R$ 96,90</b></span><span>Broto <b>R$ 51,90</b></span></p></li>
+<li data-busca="bella molho de tomates frescos, oregano, catupiry, brocolis, palmito, tomate seco artesanal e mozzarella scala."><h4>Bella</h4><p>Molho de tomates frescos, orégano, catupiry, brócolis, palmito, tomate seco artesanal e mozzarella Scala.</p><p class="preco"><span>Grande <b>R$ 102,90</b></span><span>Broto <b>R$ 53,90</b></span></p></li>
+<li data-busca="berinjela molho de tomates frescos, oregano, berinjela em cubos, pimentao em tres cores, uva-passa branca e preta, mozzarella e castanha de caju."><h4>Berinjela</h4><p>Molho de tomates frescos, orégano, berinjela em cubos, pimentão em três cores, uva-passa branca e preta, mozzarella e castanha de caju.</p><p class="preco"><span>Grande <b>R$ 92,90</b></span><span>Broto <b>R$ 47,90</b></span></p></li>
+<li data-busca="brocolis com bacon molho de tomates frescos, oregano, brocolis, bacon em cubos, requeijao e mozzarella."><h4>Brócolis com Bacon</h4><p>Molho de tomates frescos, orégano, brócolis, bacon em cubos, requeijão e mozzarella.</p><p class="preco"><span>Grande <b>R$ 96,90</b></span><span>Broto <b>R$ 51,90</b></span></p></li>
+<li data-busca="bufala com anchovas molho de tomates frescos, oregano, manjericao, mozzarella de bufala, files de anchovas importadas e rodelas de tomate."><h4>Búfala com Anchovas</h4><p>Molho de tomates frescos, orégano, manjericão, mozzarella de búfala, filés de anchovas importadas e rodelas de tomate.</p><p class="preco"><span>Grande <b>R$ 102,90</b></span><span>Broto <b>R$ 53,90</b></span></p></li>
+<li data-busca="calabresa molho de tomates frescos, oregano, mozzarella, calabresa defumada e parmesao."><h4>Calabresa</h4><p>Molho de tomates frescos, orégano, mozzarella, calabresa defumada e parmesão.</p><p class="preco"><span>Grande <b>R$ 92,90</b></span><span>Broto <b>R$ 47,90</b></span></p></li>
+<li data-busca="calabresa com catupiry molho de tomates frescos, oregano, requeijao, mozzarella, calabresa defumada e parmesao."><h4>Calabresa com Catupiry</h4><p>Molho de tomates frescos, orégano, requeijão, mozzarella, calabresa defumada e parmesão.</p><p class="preco"><span>Grande <b>R$ 96,90</b></span><span>Broto <b>R$ 49,90</b></span></p></li>
+<li data-busca="california presunto, mozzarella, pessego, figo e abacaxi em compota, cobertos por requeijao cremoso."><h4>Califórnia</h4><p>Presunto, mozzarella, pêssego, figo e abacaxi em compota, cobertos por requeijão cremoso.</p><p class="preco"><span>Grande <b>R$ 100,90</b></span><span>Broto <b>R$ 53,90</b></span></p></li>
+<li data-busca="carne seca molho de tomates frescos, oregano, catupiry, carne-seca e mozzarella."><h4>Carne Seca</h4><p>Molho de tomates frescos, orégano, catupiry, carne-seca e mozzarella.</p><p class="preco"><span>Grande <b>R$ 106,90</b></span><span>Broto <b>R$ 57,90</b></span></p></li>
+<li data-busca="catupiry molho de tomates frescos, oregano, mozzarella e generosa camada de catupiry."><h4>Catupiry</h4><p>Molho de tomates frescos, orégano, mozzarella e generosa camada de catupiry.</p><p class="preco"><span>Grande <b>R$ 92,90</b></span><span>Broto <b>R$ 47,90</b></span></p></li>
+<li data-busca="cipolla molho de tomates frescos, oregano, cebola levemente temperada, champignon, molho pesto e mozzarella."><h4>Cipolla</h4><p>Molho de tomates frescos, orégano, cebola levemente temperada, champignon, molho pesto e mozzarella.</p><p class="preco"><span>Grande <b>R$ 73,90</b></span><span>Broto <b>R$ 39,90</b></span></p></li>
+<li data-busca="crema di palma base de creme de palmito, frango desfiado, mozzarella e oregano."><h4>Crema di Palma</h4><p>Base de creme de palmito, frango desfiado, mozzarella e orégano.</p><p class="preco"><span>Grande <b>R$ 102,90</b></span><span>Broto <b>R$ 51,90</b></span></p></li>
+<li data-busca="escarola molho de tomates frescos, oregano, mozzarella e escarola puxada no azeite."><h4>Escarola</h4><p>Molho de tomates frescos, orégano, mozzarella e escarola puxada no azeite.</p><p class="preco"><span>Grande <b>R$ 92,90</b></span><span>Broto <b>R$ 47,90</b></span></p></li>
+<li data-busca="escarola com aliche molho de tomates frescos, oregano, files de anchovas importadas, mozzarella e escarola."><h4>Escarola com Aliche</h4><p>Molho de tomates frescos, orégano, filés de anchovas importadas, mozzarella e escarola.</p><p class="preco"><span>Grande <b>R$ 98,90</b></span><span>Broto <b>R$ 53,90</b></span></p></li>
+<li data-busca="file mignon molho de tomates frescos, oregano, file-mignon em cubos e catupiry."><h4>Filé Mignon</h4><p>Molho de tomates frescos, orégano, filé-mignon em cubos e catupiry.</p><p class="preco"><span>Grande <b>R$ 128,90</b></span><span>Broto <b>R$ 67,90</b></span></p></li>
+<li data-busca="frango com catupiry molho de tomates frescos, mozzarella, frango desfiado e camada de catupiry."><h4>Frango com Catupiry</h4><p>Molho de tomates frescos, mozzarella, frango desfiado e camada de catupiry.</p><p class="preco"><span>Grande <b>R$ 96,90</b></span><span>Broto <b>R$ 51,90</b></span></p></li>
+<li data-busca="jessica molho de tomates frescos, oregano, catupiry, shimeji, brocolis e bacon, coberta com mozzarella scala."><h4>Jéssica</h4><p>Molho de tomates frescos, orégano, catupiry, shimeji, brócolis e bacon, coberta com mozzarella Scala.</p><p class="preco"><span>Grande <b>R$ 104,90</b></span><span>Broto <b>R$ 55,90</b></span></p></li>
+<li data-busca="lenheira molho de tomates frescos, oregano, lascas de atum, ervilha fresca, palmito, ovo, cebola e mozzarella."><h4>Lenheira</h4><p>Molho de tomates frescos, orégano, lascas de atum, ervilha fresca, palmito, ovo, cebola e mozzarella.</p><p class="preco"><span>Grande <b>R$ 106,90</b></span><span>Broto <b>R$ 55,90</b></span></p></li>
+<li data-busca="lombinho canadense com catupiry molho de tomates frescos, oregano, mozzarella, lombinho canadense e catupiry."><h4>Lombinho Canadense com Catupiry</h4><p>Molho de tomates frescos, orégano, mozzarella, lombinho canadense e catupiry.</p><p class="preco"><span>Grande <b>R$ 92,90</b></span><span>Broto <b>R$ 49,90</b></span></p></li>
+<li data-busca="milho verde molho de tomates frescos, oregano, milho-verde, catupiry e bacon em cubinhos."><h4>Milho Verde</h4><p>Molho de tomates frescos, orégano, milho-verde, catupiry e bacon em cubinhos.</p><p class="preco"><span>Grande <b>R$ 92,90</b></span><span>Broto <b>R$ 47,90</b></span></p></li>
+<li data-busca="palmito molho de tomates frescos, oregano, mozzarella, requeijao cremoso e rodelas de palmito."><h4>Palmito</h4><p>Molho de tomates frescos, orégano, mozzarella, requeijão cremoso e rodelas de palmito.</p><p class="preco"><span>Grande <b>R$ 106,90</b></span><span>Broto <b>R$ 55,90</b></span></p></li>
+<li data-busca="pepperoni molho de tomates frescos, oregano, pepperoni e mozzarella."><h4>Pepperoni</h4><p>Molho de tomates frescos, orégano, pepperoni e mozzarella.</p><p class="preco"><span>Grande <b>R$ 102,90</b></span><span>Broto <b>R$ 53,90</b></span></p></li>
+<li data-busca="pimenta dedo-de-moca molho de tomates frescos, oregano, mozzarella e fatias de pimenta dedo-de-moca."><h4>Pimenta Dedo-de-Moça</h4><p>Molho de tomates frescos, orégano, mozzarella e fatias de pimenta dedo-de-moça.</p><p class="preco"><span>Grande <b>R$ 92,90</b></span><span>Broto <b>R$ 47,90</b></span></p></li>
+<li data-busca="portuguesa molho de tomates frescos, oregano, presunto, ovo, palmito, ervilha fresca, tomate em rodelas, cebola temperada, azeitonas pretas e mozzarella."><h4>Portuguesa</h4><p>Molho de tomates frescos, orégano, presunto, ovo, palmito, ervilha fresca, tomate em rodelas, cebola temperada, azeitonas pretas e mozzarella.</p><p class="preco"><span>Grande <b>R$ 102,90</b></span><span>Broto <b>R$ 53,90</b></span></p></li>
+<li data-busca="presunto molho de tomates frescos, oregano, mozzarella, presunto magro e azeitonas verdes recheadas com pimentao."><h4>Presunto</h4><p>Molho de tomates frescos, orégano, mozzarella, presunto magro e azeitonas verdes recheadas com pimentão.</p><p class="preco"><span>Grande <b>R$ 92,90</b></span><span>Broto <b>R$ 47,90</b></span></p></li>
+<li data-busca="presunto parma molho de tomates frescos, oregano, tomate em rodelas, mozzarella scala, fatias de presunto parma e rucula."><h4>Presunto Parma</h4><p>Molho de tomates frescos, orégano, tomate em rodelas, mozzarella Scala, fatias de presunto Parma e rúcula.</p><p class="preco"><span>Grande <b>R$ 118,90</b></span><span>Broto <b>R$ 61,90</b></span></p></li>
+<li data-busca="rucula molho de tomates frescos, oregano, mozzarella, tomate seco, queijo cottage e rucula com molho de mostarda dijon, aceto balsamico e mel."><h4>Rúcula</h4><p>Molho de tomates frescos, orégano, mozzarella, tomate seco, queijo cottage e rúcula com molho de mostarda dijon, aceto balsâmico e mel.</p><p class="preco"><span>Grande <b>R$ 102,90</b></span><span>Broto <b>R$ 53,90</b></span></p></li>
+<li data-busca="senhor filetto molho de tomates frescos, oregano, mozzarella, catupiry, lombinho canadense e cubos de abacaxi."><h4>Senhor Filetto</h4><p>Molho de tomates frescos, orégano, mozzarella, catupiry, lombinho canadense e cubos de abacaxi.</p><p class="preco"><span>Grande <b>R$ 102,90</b></span><span>Broto <b>R$ 53,90</b></span></p></li>
+<li data-busca="siciliana molho de tomates frescos, manjericao, mozzarella scala, champignon fatiado, bacon em cubos e alho frito crocante."><h4>Siciliana</h4><p>Molho de tomates frescos, manjericão, mozzarella Scala, champignon fatiado, bacon em cubos e alho frito crocante.</p><p class="preco"><span>Grande <b>R$ 100,90</b></span><span>Broto <b>R$ 51,90</b></span></p></li>
+<li data-busca="shimeji molho de tomates frescos, oregano, shimeji puxado na manteiga e mozzarella."><h4>Shimeji</h4><p>Molho de tomates frescos, orégano, shimeji puxado na manteiga e mozzarella.</p><p class="preco"><span>Grande <b>R$ 104,90</b></span><span>Broto <b>R$ 53,90</b></span></p></li>
+<li data-busca="speciale molho de tomates frescos, oregano, mozzarella, lombinho canadense, milho-verde, bacon em cubos e requeijao."><h4>Speciale</h4><p>Molho de tomates frescos, orégano, mozzarella, lombinho canadense, milho-verde, bacon em cubos e requeijão.</p><p class="preco"><span>Grande <b>R$ 102,90</b></span><span>Broto <b>R$ 53,90</b></span></p></li>
+<li data-busca="strogonoff molho de tomates frescos, oregano, fios de catupiry e cubos de file-mignon com champignon ao molho rose."><h4>Strogonoff</h4><p>Molho de tomates frescos, orégano, fios de catupiry e cubos de filé-mignon com champignon ao molho rosé.</p><p class="preco"><span>Grande <b>R$ 116,90</b></span><span>Broto <b>R$ 57,90</b></span></p></li>
+<li data-busca="tonno formaggio molho de tomates frescos, oregano, atum em lascas, cebola, mozzarella, catupiry e gorgonzola."><h4>Tonno Formaggio</h4><p>Molho de tomates frescos, orégano, atum em lascas, cebola, mozzarella, catupiry e gorgonzola.</p><p class="preco"><span>Grande <b>R$ 106,90</b></span><span>Broto <b>R$ 55,90</b></span></p></li>
+<li data-busca="zuchini molho de tomates frescos, oregano, mozzarella, rodelas de abobrinha italiana temperada e um toque de parmesao."><h4>Zuchini</h4><p>Molho de tomates frescos, orégano, mozzarella, rodelas de abobrinha italiana temperada e um toque de parmesão.</p><p class="preco"><span>Grande <b>R$ 96,90</b></span><span>Broto <b>R$ 51,90</b></span></p></li>
+</ul>
+</details>
+<details class="grupo" id="g-veganas">
+<summary><span class="g-t">Pizzas veganas</span><span class="g-n">4</span></summary>
+<p class="g-sub">Molho de tomate pelado italiano e mozzarella vegana.</p>
+<ul class="sabores">
+<li data-busca="caprese vegana mozzarella vegana, oregano, pesto vegano, tomate-cereja, azeitonas pretas e manjericao fresco. vegana"><h4>Caprese Vegana</h4><p>Mozzarella vegana, orégano, pesto vegano, tomate-cereja, azeitonas pretas e manjericão fresco.</p><p class="preco"><span>Grande <b>R$ 98,90</b></span><span>Broto <b>R$ 49,90</b></span></p></li>
+<li data-busca="portuguesa vegana presunto vegetal defumado, palmito, tomate-cereja, cebola, dois tipos de azeitona, ervilha fresca e mozzarella vegana. vegana"><h4>Portuguesa Vegana</h4><p>Presunto vegetal defumado, palmito, tomate-cereja, cebola, dois tipos de azeitona, ervilha fresca e mozzarella vegana.</p><p class="preco"><span>Grande <b>R$ 102,90</b></span><span>Broto <b>R$ 49,90</b></span></p></li>
+<li data-busca="shimeji vegana shimeji e shitake salteados na manteiga vegana, com mozzarella vegana. vegana"><h4>Shimeji Vegana</h4><p>Shimeji e shitake salteados na manteiga vegana, com mozzarella vegana.</p><p class="preco"><span>Grande <b>R$ 98,90</b></span><span>Broto <b>R$ 49,90</b></span></p></li>
+<li data-busca="rucula vegana rucula sobre mozzarella vegana, mostarda em graos e tomate seco artesanal da casa. vegana"><h4>Rúcula Vegana</h4><p>Rúcula sobre mozzarella vegana, mostarda em grãos e tomate seco artesanal da casa.</p><p class="preco"><span>Grande <b>R$ 98,90</b></span><span>Broto <b>R$ 49,90</b></span></p></li>
 </ul>
 </details>
 <details class="grupo" id="g-doces">
-<summary><span class="g-t">Pizzas doces</span><span class="g-n">7</span></summary>
+<summary><span class="g-t">Pizzas doces</span><span class="g-n">8</span></summary>
 <p class="g-sub">Para fechar a noite.</p>
 <ul class="sabores">
-<li data-busca="churros acucar e canela na massa, doce de leite e amendoim crocante."><h4>Churros</h4><p>Açúcar e canela na massa, doce de leite e amendoim crocante.</p></li>
-<li data-busca="chocolate de avela com morango chocolate de avela, fios de creme de leite e morangos."><h4>Chocolate de Avelã com Morango</h4><p>Chocolate de avelã, fios de creme de leite e morangos.</p></li>
-<li data-busca="banana acucar, canela e rodelas de banana caramelizada com nevoa de rum."><h4>Banana</h4><p>Açúcar, canela e rodelas de banana caramelizada com névoa de rum.</p></li>
-<li data-busca="framboesa cream cheese com geleia de framboesa."><h4>Framboesa</h4><p>Cream cheese com geleia de framboesa.</p></li>
-<li data-busca="romeu e julieta mozzarella, requeijao e goiabada."><h4>Romeu e Julieta</h4><p>Mozzarella, requeijão e goiabada.</p></li>
-<li data-busca="marshlove chocolate cacau show, marshmallow gratinado, farofa de bolacha e ganache de nutella."><h4>Marshlove</h4><p>Chocolate Cacau Show, marshmallow gratinado, farofa de bolacha e ganache de Nutella.</p></li>
-<li data-busca="cacau show chocolate ao leite cacau show com 34% de cacau, mesclado com chocolate branco."><h4>Cacau Show</h4><p>Chocolate ao leite Cacau Show com 34% de cacau, mesclado com chocolate branco.</p></li>
+<li data-busca="nutella com chocolate branco lancamento. camada generosa de nutella com fios de chocolate branco."><h4>Nutella com Chocolate Branco</h4><p>Lançamento. Camada generosa de Nutella com fios de chocolate branco.</p><p class="preco"><span>Grande <b>R$ 89,90</b></span><span>Broto <b>R$ 65,90</b></span></p></li>
+<li data-busca="brigadeiro belga com brownie feita com a cikolata: brigadeiro belga, crocante de castanha de caju, caramelo salgado e pedacos de brownie."><h4>Brigadeiro Belga com Brownie</h4><p>Feita com a Çikolata: brigadeiro belga, crocante de castanha de caju, caramelo salgado e pedaços de brownie.</p><p class="preco"><span>Grande <b>R$ 87,90</b></span><span>Broto <b>R$ 69,90</b></span></p></li>
+<li data-busca="pistache pizza doce de pistache."><h4>Pistache</h4><p>Pizza doce de pistache.</p><p class="preco"><span>Grande <b>R$ 80,90</b></span><span>Broto <b>R$ 66,90</b></span></p></li>
+<li data-busca="chocolate de avela com morango creme de avela, fios de creme de leite e morangos frescos."><h4>Chocolate de Avelã com Morango</h4><p>Creme de avelã, fios de creme de leite e morangos frescos.</p><p class="preco"><span>Grande <b>R$ 80,90</b></span><span>Broto <b>R$ 66,90</b></span></p></li>
+<li data-busca="framboesa cream cheese com geleia de framboesa da casa madeira."><h4>Framboesa</h4><p>Cream cheese com geleia de framboesa da Casa Madeira.</p><p class="preco"><span>Grande <b>R$ 80,90</b></span><span>Broto <b>R$ 66,90</b></span></p></li>
+<li data-busca="churros acucar e canela na massa, doce de leite e amendoim crocante."><h4>Churros</h4><p>Açúcar e canela na massa, doce de leite e amendoim crocante.</p><p class="preco"><span>Grande <b>R$ 77,90</b></span><span>Broto <b>R$ 66,90</b></span></p></li>
+<li data-busca="banana acucar, canela e rodelas de banana caramelizada com nevoa de rum."><h4>Banana</h4><p>Açúcar, canela e rodelas de banana caramelizada com névoa de rum.</p><p class="preco"><span>Grande <b>R$ 71,90</b></span><span>Broto <b>R$ 57,90</b></span></p></li>
+<li data-busca="romeu e julieta mozzarella, requeijao e goiabada."><h4>Romeu e Julieta</h4><p>Mozzarella, requeijão e goiabada.</p><p class="preco"><span>Grande <b>R$ 71,90</b></span><span>Broto <b>R$ 57,90</b></span></p></li>
+</ul>
+</details>
+<details class="grupo" id="g-entradas">
+<summary><span class="g-t">Entradas</span><span class="g-n">5</span></summary>
+<p class="g-sub">Para dividir enquanto a pizza sai do forno.</p>
+<ul class="sabores">
+<li data-busca="burrata com parma burrata de bufala organica de 170 g, presunto parma crocante, tomate-cereja, manjericao e pesto artesanal, com torradinhas."><h4>Burrata com Parma</h4><p>Burrata de búfala orgânica de 170 g, presunto Parma crocante, tomate-cereja, manjericão e pesto artesanal, com torradinhas.</p><p class="preco"><span><b>R$ 59,90</b></span></p></li>
+<li data-busca="burrata com aliche burrata de bufala organica de 170 g, aliche, tomate-cereja, manjericao e pesto artesanal, com torradinhas."><h4>Burrata com Aliche</h4><p>Burrata de búfala orgânica de 170 g, aliche, tomate-cereja, manjericão e pesto artesanal, com torradinhas.</p><p class="preco"><span><b>R$ 59,90</b></span></p></li>
+<li data-busca="reali com presunto parma disco de pizza recheado com cream cheese, azeite trufado, alecrim, presunto parma e sal marinho."><h4>Reali com Presunto Parma</h4><p>Disco de pizza recheado com cream cheese, azeite trufado, alecrim, presunto Parma e sal marinho.</p><p class="preco"><span><b>R$ 79,90</b></span></p></li>
+<li data-busca="reali alecrim disco de pizza recheado com cream cheese, azeite trufado, alecrim e sal marinho."><h4>Reali Alecrim</h4><p>Disco de pizza recheado com cream cheese, azeite trufado, alecrim e sal marinho.</p><p class="preco"><span><b>R$ 75,90</b></span></p></li>
+<li data-busca="reali papoula disco de pizza recheado com cream cheese, azeite trufado, sementes de papoula e sal marinho."><h4>Reali Papoula</h4><p>Disco de pizza recheado com cream cheese, azeite trufado, sementes de papoula e sal marinho.</p><p class="preco"><span><b>R$ 75,90</b></span></p></li>
 </ul>
 </details>
 <details class="grupo" id="g-calzones">
 <summary><span class="g-t">Calzones</span><span class="g-n">3</span></summary>
 <ul class="sabores">
-<li data-busca="strogonoff molho de tomates frescos, oregano, catupiry, mozzarella e strogonoff de file-mignon."><h4>Strogonoff</h4><p>Molho de tomates frescos, orégano, catupiry, mozzarella e strogonoff de filé-mignon.</p></li>
-<li data-busca="belfort molho de tomates frescos, oregano, file-mignon, brocolis, mozzarella e catupiry."><h4>Belfort</h4><p>Molho de tomates frescos, orégano, filé-mignon, brócolis, mozzarella e catupiry.</p></li>
-<li data-busca="verace molho de tomates frescos, oregano, tomate em rodelas, calabresa, catupiry, ervilha, azeitona preta, palmito, ovo e mozzarella."><h4>Verace</h4><p>Molho de tomates frescos, orégano, tomate em rodelas, calabresa, catupiry, ervilha, azeitona preta, palmito, ovo e mozzarella.</p></li>
+<li data-busca="belfort molho de tomates frescos, oregano, file-mignon, brocolis, mozzarella e catupiry."><h4>Belfort</h4><p>Molho de tomates frescos, orégano, filé-mignon, brócolis, mozzarella e catupiry.</p><p class="preco"><span><b>R$ 89,90</b></span></p></li>
+<li data-busca="strogonoff molho de tomates frescos, oregano, catupiry, mozzarella e strogonoff de file-mignon."><h4>Strogonoff</h4><p>Molho de tomates frescos, orégano, catupiry, mozzarella e strogonoff de filé-mignon.</p><p class="preco"><span><b>R$ 85,90</b></span></p></li>
+<li data-busca="verace molho de tomates frescos, oregano, tomate em rodelas, calabresa, catupiry, ervilha, azeitona preta, palmito, ovo e mozzarella."><h4>Verace</h4><p>Molho de tomates frescos, orégano, tomate em rodelas, calabresa, catupiry, ervilha, azeitona preta, palmito, ovo e mozzarella.</p><p class="preco"><span><b>R$ 81,90</b></span></p></li>
 </ul>
 </details>
 <details class="grupo" id="g-crostinis">
 <summary><span class="g-t">Crostinis</span><span class="g-n">6</span></summary>
 <p class="g-sub">A massa da casa, assada para beliscar.</p>
 <ul class="sabores">
-<li data-busca="alecrim massa regada no azeite, parmesao ralado, alecrim e uma pitada de sal grosso."><h4>Alecrim</h4><p>Massa regada no azeite, parmesão ralado, alecrim e uma pitada de sal grosso.</p></li>
-<li data-busca="aliche azeite, oregano, fina camada de mozzarella, aliche e parmesao."><h4>Aliche</h4><p>Azeite, orégano, fina camada de mozzarella, aliche e parmesão.</p></li>
-<li data-busca="picante azeite de oliva, gotas de pimenta tabasco, parmesao e oregano."><h4>Picante</h4><p>Azeite de oliva, gotas de pimenta tabasco, parmesão e orégano.</p></li>
-<li data-busca="lemon azeite de oliva e ervas finas com limao."><h4>Lemon</h4><p>Azeite de oliva e ervas finas com limão.</p></li>
-<li data-busca="parmesao azeite de oliva e queijo parmesao."><h4>Parmesão</h4><p>Azeite de oliva e queijo parmesão.</p></li>
-<li data-busca="premium azeite, fina camada de mozzarella, parmesao, gorgonzola e cubinhos de bacon."><h4>Premium</h4><p>Azeite, fina camada de mozzarella, parmesão, gorgonzola e cubinhos de bacon.</p></li>
+<li data-busca="premium azeite, fina camada de mozzarella, parmesao, gorgonzola e cubinhos de bacon."><h4>Premium</h4><p>Azeite, fina camada de mozzarella, parmesão, gorgonzola e cubinhos de bacon.</p><p class="preco"><span><b>R$ 29,90</b></span></p></li>
+<li data-busca="alecrim massa regada no azeite, parmesao ralado, alecrim e uma pitada de sal grosso."><h4>Alecrim</h4><p>Massa regada no azeite, parmesão ralado, alecrim e uma pitada de sal grosso.</p><p class="preco"><span><b>R$ 26,90</b></span></p></li>
+<li data-busca="aliche azeite, oregano, fina camada de mozzarella, aliche e parmesao."><h4>Aliche</h4><p>Azeite, orégano, fina camada de mozzarella, aliche e parmesão.</p><p class="preco"><span><b>R$ 26,90</b></span></p></li>
+<li data-busca="parmesao azeite de oliva e queijo parmesao."><h4>Parmesão</h4><p>Azeite de oliva e queijo parmesão.</p><p class="preco"><span><b>R$ 26,90</b></span></p></li>
+<li data-busca="picante azeite de oliva, gotas de pimenta tabasco, parmesao e oregano."><h4>Picante</h4><p>Azeite de oliva, gotas de pimenta tabasco, parmesão e orégano.</p><p class="preco"><span><b>R$ 26,90</b></span></p></li>
+<li data-busca="lemon azeite de oliva e ervas finas com limao."><h4>Lemon</h4><p>Azeite de oliva e ervas finas com limão.</p><p class="preco"><span><b>R$ 25,90</b></span></p></li>
 </ul>
 </details>
 <details class="grupo" id="g-sobremesas">
 <summary><span class="g-t">Sobremesas e saladas</span><span class="g-n">7</span></summary>
-<p class="g-sub">Saladas servidas só na Unidade II.</p>
+<p class="g-sub">Sobremesas servidas no salão. Saladas só na Unidade II.</p>
 <ul class="sabores">
 <li data-busca="grand gateau bolo de chocolate, calda de chocolate de avela, morangos, leite condensado, amendoim crocante, farofa de pacoca e um picole a escolha."><h4>Grand Gateau</h4><p>Bolo de chocolate, calda de chocolate de avelã, morangos, leite condensado, amendoim crocante, farofa de paçoca e um picolé à escolha.</p></li>
 <li data-busca="banana caramelada ao forno banana caramelada, sorvete de baunilha, calda de chocolate e farofa de amendoim."><h4>Banana Caramelada ao Forno</h4><p>Banana caramelada, sorvete de baunilha, calda de chocolate e farofa de amendoim.</p></li>
 <li data-busca="torta holandesa especial da verace, servida na taca."><h4>Torta Holandesa</h4><p>Especial da Verace, servida na taça.</p></li>
 <li data-busca="sorvetes ice by nice picoles, taca de 1 bola ou de 2 bolas."><h4>Sorvetes Ice by Nice</h4><p>Picolés, taça de 1 bola ou de 2 bolas.</p></li>
-<li data-busca="salada caesar so na unidade ii."><h4>Salada Caesar</h4><p>Só na Unidade II.</p></li>
-<li data-busca="caprese com rucula so na unidade ii."><h4>Caprese com Rúcula</h4><p>Só na Unidade II.</p></li>
-<li data-busca="salada egg so na unidade ii."><h4>Salada Egg</h4><p>Só na Unidade II.</p></li>
+<li data-busca="salada caesar alface, frango grelhado, tomate seco artesanal, mozzarella de bufala, lascas de parmesao, croutons e molho caesar."><h4>Salada Caesar</h4><p>Alface, frango grelhado, tomate seco artesanal, mozzarella de búfala, lascas de parmesão, croutons e molho Caesar.</p><p class="preco"><span><b>R$ 35,90</b></span></p></li>
+<li data-busca="caprese com rucula rucula, tomate, mozzarella de bufala e manjericao, com molho de rucula e parmesao."><h4>Caprese com Rúcula</h4><p>Rúcula, tomate, mozzarella de búfala e manjericão, com molho de rúcula e parmesão.</p><p class="preco"><span><b>R$ 29,90</b></span></p></li>
+<li data-busca="salada egg alface americana, tomate-cereja, lascas de parmesao, cenoura ralada, ovo cozido e molho rose."><h4>Salada Egg</h4><p>Alface americana, tomate-cereja, lascas de parmesão, cenoura ralada, ovo cozido e molho rosé.</p><p class="preco"><span><b>R$ 29,90</b></span></p></li>
 </ul>
 </details>
       <div class="nada" id="nada"><p>Nenhum sabor com esse ingrediente no cardápio do site. Vale perguntar para a casa: <a href="tel:+551634411102">(16) 3441-1102</a>.</p></div>
@@ -457,10 +566,11 @@ body.pausa *,body.pausa *::before,body.pausa *::after{animation-play-state:pause
         <p class="olho">A casa</p>
         <h2 id="t-casa">Pizza napolitana, do jeito de Ribeirão.</h2>
         <p class="texto">A Verace abriu em 2012 para fazer pizza na forma napolitana, com ingredientes escolhidos e cuidado em cada etapa. A massa segue uma receita própria, o molho é de tomates frescos e os sabores combinam o clássico italiano com criações da casa.</p>
+        <p class="texto">Em 2025, a Verace foi premiada como melhor pizzaria no Prêmio Comer Bem Ribeirão Preto e voltou à votação popular em 2026.</p>
         <ul class="pilares">
           <li><b>Delivery</b><span>Entrega própria nas unidades, com pedido online ou por telefone.</span></li>
           <li><b>Salão</b><span>Espaço para jantar com calma, carta de vinhos e drinks da casa.</span></li>
-          <li><b>Espaço Kids</b><span>Na Unidade II, com brinquedos, videogames e monitores.</span></li>
+          <li><b>Espaço Kids</b><span>Na Unidade II, com brinquedos, videogames e monitores, e também na Unidade IV.</span></li>
           <li><b>Festa da Pizza</b><span>A estrutura da pizzaria levada até a sua casa.</span></li>
         </ul>
       </div>
@@ -472,12 +582,31 @@ body.pausa *,body.pausa *::before,body.pausa *::after{animation-play-state:pause
       <div class="cab">
         <p class="olho">Sobremesa</p>
         <h2 id="t-doces">Guarde espaço para a pizza doce.</h2>
-        <p>Pizza de churros com doce de leite, chocolate de avelã com morango e o Grand Gateau, que fecha a mesa com sorvete.</p>
+        <p>Pizza de churros com doce de leite, chocolate de avelã com morango e o Grand Gateau, que fecha a mesa com sorvete. As novidades são a de Nutella com chocolate branco e a de brigadeiro belga com brownie.</p>
       </div>
       <div class="trio">
         <figure class="revela"><img src="img/churros-640.webp" srcset="img/churros-640.webp 640w, img/churros-1200.webp 1200w" sizes="(min-width:760px) 31vw, 92vw" width="1200" height="800" loading="lazy" alt="Pizza de churros com doce de leite e amendoim"><figcaption><b>Churros</b><span>Açúcar e canela na massa, doce de leite e amendoim crocante.</span></figcaption></figure>
         <figure class="revela"><img src="img/avela-morango-640.webp" srcset="img/avela-morango-640.webp 640w, img/avela-morango-1200.webp 1200w" sizes="(min-width:760px) 31vw, 92vw" width="1200" height="800" loading="lazy" alt="Pizza de chocolate de avelã com morangos"><figcaption><b>Avelã com morango</b><span>Chocolate de avelã, fios de creme de leite e morangos.</span></figcaption></figure>
         <figure class="revela"><img src="img/grand-gateau-640.webp" srcset="img/grand-gateau-640.webp 640w, img/grand-gateau-1200.webp 1200w" sizes="(min-width:760px) 31vw, 92vw" width="1200" height="938" loading="lazy" alt="Grand Gateau com calda de chocolate e morangos"><figcaption><b>Grand Gateau</b><span>Bolo de chocolate, calda de avelã, morangos e picolé à escolha.</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="pasta" id="pasta" aria-labelledby="t-pasta">
+    <div class="wrap">
+      <figure class="fotos revela">
+        <img src="img/massa-1-640.webp" srcset="img/massa-1-640.webp 640w, img/massa-1-1110.webp 1110w" sizes="(min-width:900px) 22vw, 46vw" width="1110" height="1387" loading="lazy" alt="Espaguete servido na frigideira ao lado de um preparo gratinado com molho de tomate e manjericão">
+        <img src="img/massa-2-640.webp" srcset="img/massa-2-640.webp 640w, img/massa-2-1110.webp 1110w" sizes="(min-width:900px) 22vw, 46vw" width="1110" height="1387" loading="lazy" alt="Salada de folhas com presunto cru, figo, queijo azul e nozes">
+        <figcaption>Pratos da Verace Pizza &amp; Pasta, fotos do Instagram da unidade.</figcaption>
+      </figure>
+      <div class="revela">
+        <p class="olho">Unidade IV</p>
+        <h2 id="t-pasta">Verace Pizza &amp; Pasta.</h2>
+        <p class="texto">No Recreio das Acácias, a Verace serve as pizzas da casa e também massas e pratos individuais da cozinha italiana. As massas são servidas no salão e ainda não entram no delivery. Reservas pelo Direct do Instagram ou pelo telefone (16) 3100-0230.</p>
+        <div class="acoes">
+          <a class="btn btn-escuro" href="tel:+551631000230" data-ev="ligar"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg>Reservar por telefone</a>
+          <a class="btn btn-linha" href="https://www.instagram.com/veracepizzaepasta/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-insta"/></svg>@veracepizzaepasta</a>
+        </div>
       </div>
     </div>
   </section>
@@ -501,6 +630,7 @@ body.pausa *,body.pausa *::before,body.pausa *::after{animation-play-state:pause
             <h3>Jardim Iguatemi</h3>
             <address>Rua Alfredo Benzoni, 61<br>Jardim Iguatemi</address>
             <p class="extra">Delivery e retirada no balcão.</p>
+            <p class="hora"><b>Horário</b>Ter. a sáb., 18h às 23h45<br>Dom., 18h às 23h15<br>Segundas também, até 25/1</p>
             <div class="links">
               <a class="forte" href="tel:+551634411102" data-ev="ligar"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg>(16) 3441-1102</a>
               <a href="https://www.google.com/maps/search/?api=1&amp;query=Verace+Pizza+Rua+Alfredo+Benzoni+61+Ribeir%C3%A3o+Preto" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-mapa"/></svg>Como chegar</a>
@@ -513,6 +643,7 @@ body.pausa *,body.pausa *::before,body.pausa *::after{animation-play-state:pause
             <h3>Nova Aliança</h3>
             <address>Av. Braz Olaia Acosta, 2240<br>Jardim Nova Aliança</address>
             <p class="extra">Espaço Kids com monitores e salão reservado para festas de até 130 pessoas.</p>
+            <p class="hora"><b>Horário</b>Ter. a sáb., 18h às 23h45<br>Dom., 18h às 23h15<br>Segundas também, até 25/1</p>
             <div class="links">
               <a class="forte" href="tel:+551640421777" data-ev="ligar"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg>(16) 4042-1777</a>
               <a href="https://www.google.com/maps/search/?api=1&amp;query=Verace+Pizza+Av+Braz+Olaia+Acosta+2240+Ribeir%C3%A3o+Preto" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-mapa"/></svg>Como chegar</a>
@@ -525,6 +656,7 @@ body.pausa *,body.pausa *::before,body.pausa *::after{animation-play-state:pause
             <h3>Campos Elíseos</h3>
             <address>Rua Capitão Salomão, 2306<br>Campos Elíseos</address>
             <p class="extra">Pedido também pelo WhatsApp da unidade.</p>
+            <p class="hora"><b>Horário</b>Ter. a sáb., 18h às 23h45<br>Dom., 18h às 23h15<br>Segundas também, até 25/1</p>
             <div class="links">
               <a class="forte" href="https://wa.me/5516997677108?text=Ol%C3%A1%2C%20Verace!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener" data-ev="whatsapp"><svg class="i" aria-hidden="true"><use href="#i-zap"/></svg>WhatsApp</a>
               <a href="tel:+551631000200" data-ev="ligar"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg>(16) 3100-0200</a>
@@ -537,7 +669,8 @@ body.pausa *,body.pausa *::before,body.pausa *::after{animation-play-state:pause
             <p class="num">Unidade IV</p>
             <h3>Recreio das Acácias</h3>
             <address>Av. José Herbert Faleiros, 230<br>Recreio das Acácias</address>
-            <p class="extra">Verace Pizza &amp; Pasta.</p>
+            <p class="extra">Verace Pizza &amp; Pasta, com massas no salão e Espaço Kids.</p>
+            <p class="hora"><b>Horário</b>Ter. a qui. e dom., 18h às 23h<br>Sex. e sáb., 18h às 23h45<br>Fechada às segundas</p>
             <div class="links">
               <a class="forte" href="tel:+551631000230" data-ev="ligar"><svg class="i" aria-hidden="true"><use href="#i-tel"/></svg>(16) 3100-0230</a>
               <a href="https://www.google.com/maps/search/?api=1&amp;query=Verace+Pizza+Av+Jos%C3%A9+Herbert+Faleiros+230+Ribeir%C3%A3o+Preto" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-mapa"/></svg>Como chegar</a>
@@ -545,7 +678,7 @@ body.pausa *,body.pausa *::before,body.pausa *::after{animation-play-state:pause
           </div>
         </article>
       </div>
-      <p class="horario">Abrimos a partir das 18h. O horário de cada unidade aparece no pedido online e no Google.</p>
+      <p class="horario">Horários do pedido online em 10/12/2026. De 7 de dezembro a 25 de janeiro, as Unidades I, II e III abrem também às segundas. Em feriados, confirme com a unidade.</p>
     </div>
   </section>
 
@@ -554,9 +687,10 @@ body.pausa *,body.pausa *::before,body.pausa *::after{animation-play-state:pause
       <div class="revela">
         <p class="olho">Festas e eventos</p>
         <h2 id="t-festa">Uma pizzaria inteira na sua festa.</h2>
-        <p class="texto">Aniversário, confraternização ou jantar de família: a Verace monta a festa na sua casa ou recebe você no salão reservado da Unidade II.</p>
+        <p class="texto">Aniversário, formatura, confraternização ou amigo secreto: as quatro unidades recebem eventos, e a Verace também monta a festa na sua casa.</p>
         <div class="opcoes-festa">
           <div><b>Festa em casa</b><span>Forno, pizzaiolos e garçons no seu endereço. A massa é aberta e assada na hora, com 4 horas de pizzas à vontade.</span></div>
+          <div><b>Pacote no salão</b><span>Buffet exclusivo para a sua mesa por 4 horas: você escolhe os sabores de pizzas salgadas e doces, as entradas e o pacote de bebidas, com opção de chope. A partir de R$ 75,90 por pessoa.</span></div>
           <div><b>Salão na Unidade II</b><span>Espaço reservado para até 130 pessoas, com pacotes de entradas, pizzas salgadas, pizzas doces e bebidas.</span></div>
         </div>
         <div class="acoes">
@@ -570,6 +704,24 @@ body.pausa *,body.pausa *::before,body.pausa *::after{animation-play-state:pause
       </div>
     </div>
   </section>
+  <section class="faq" id="perguntas" aria-labelledby="t-faq">
+    <div class="wrap">
+      <div class="cab">
+        <p class="olho">Perguntas frequentes</p>
+        <h2 id="t-faq">Antes de pedir.</h2>
+      </div>
+      <div class="perguntas">
+        <details><summary>A Verace abre às segundas?</summary><p>De 7 de dezembro a 25 de janeiro, sim: as Unidades I, II e III abrem às segundas, a partir das 18h. A Unidade IV, Pizza &amp; Pasta, fica fechada às segundas.</p></details>
+        <details><summary>Quanto tempo demora a entrega?</summary><p>Na Unidade I, o pedido online estima cerca de 30 minutos para entrega ou retirada. O tempo real depende do movimento e do endereço, e aparece no pedido antes de você confirmar.</p></details>
+        <details><summary>Pedir pelo site sai mais barato?</summary><p>A Verace dá desconto para quem pede pelo site e pelo app, e os combos e as promoções do dia ficam no próprio pedido online. <a href="https://www.xmenu.com.br/pedidos/index.html?loja=1102&amp;inicio=1&amp;camp=SITE" target="_blank" rel="noopener" data-ev="pedido">Abrir o pedido online</a>.</p></details>
+        <details><summary>Tem pizza vegana?</summary><p>Tem quatro: Caprese, Portuguesa, Shimeji e Rúcula, todas com mozzarella vegana e molho de tomate pelado italiano, em tamanho grande ou broto.</p></details>
+        <details><summary>Tem massa integral ou sem glúten?</summary><p>No pedido online da Unidade II, dá para trocar pela massa integral (R$ 7,90 a mais) ou pela massa sem glúten, só no broto (R$ 8,90 a mais). Nas outras unidades, confirme pelo telefone antes de pedir.</p></details>
+        <details><summary>Qual é a diferença entre grande e broto?</summary><p>O broto é a versão menor da pizza. Todos os sabores salgados, doces e veganos do cardápio saem nos dois tamanhos, e os preços de cada um estão no cardápio acima.</p></details>
+        <details><summary>Tem espaço para crianças?</summary><p>Tem. A Unidade II tem Espaço Kids com brinquedos, videogames e monitores, e a Unidade IV também tem o seu.</p></details>
+        <details><summary>Posso fazer minha festa na Verace?</summary><p>Pode. Há pacotes no salão a partir de R$ 75,90 por pessoa, com 4 horas de buffet na sua mesa, e a Festa da Pizza leva forno e equipe até a sua casa. <a href="https://wa.me/5516997898516?text=Ol%C3%A1%2C%20Verace!%20Quero%20um%20or%C3%A7amento%20para%20uma%20festa." target="_blank" rel="noopener" data-ev="whatsapp-festa">Pedir orçamento no WhatsApp</a>.</p></details>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer>
@@ -580,6 +732,7 @@ body.pausa *,body.pausa *::before,body.pausa *::after{animation-play-state:pause
     </div>
     <div class="linha">
       <a href="https://www.instagram.com/veracepizza/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true" style="margin-right:8px"><use href="#i-insta"/></svg>@veracepizza</a>
+      <a href="https://www.instagram.com/veracepizzaepasta/" target="_blank" rel="noopener">@veracepizzaepasta</a>
       <a href="tel:+551634411102">(16) 3441-1102</a>
     </div>
     <div class="linha">
